@@ -1,0 +1,3 @@
+Actual standalone Windows release: default Boot launched and normal close exit code 0 in isolated user data. No external test script executed; release template ignored the --script request. This does not establish a full release UI automation pass.
+
+Final pack comparison: 484 entries before and after; 0 entries added or removed; only expected ui/lingli_hud.gdc changed. Final pack equivalence check passed.

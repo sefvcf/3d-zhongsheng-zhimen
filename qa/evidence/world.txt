@@ -1,0 +1,7 @@
+Final world test selected lines; no error output reported.
+
+WORLD TELEPORT snow (-281.12, 120.9996, -2783.51) grounded=true
+WORLD FLY gain=7.00076293945313 grounded=true altitude=120.999732971191
+WORLD SPAWN ["wolf", "boss", "dummy"] count=10
+WORLD RESTORE original_count=7 hp=134 won=false started_at=(0.0, -0.00487, -12.0) player=(0.0, -0.00487, -12.0)
+WORLD TEST PASS

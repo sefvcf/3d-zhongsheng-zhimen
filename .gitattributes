@@ -1,0 +1,2 @@
+# Preserve source and media bytes for reproducible SHA-256 validation on Windows and other hosts.
+* -text

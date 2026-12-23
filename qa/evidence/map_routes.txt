@@ -1,0 +1,7 @@
+Historical map-route run; fixed simulation time, not realtime FPS.
+
+ROUTE old-road_bridge_loop points=233 horizontal_m=512.01 air_frames=0 physics_frames=4860 max_step_y=0.024 max_air_streak=0 max_support_gap_m=0.0
+ROUTE old-road_mill-door points=61 horizontal_m=135.03 air_frames=0 physics_frames=1276 max_step_y=0.041 max_air_streak=0 max_support_gap_m=0.0
+ROUTE bridge_loop_return points=233 horizontal_m=512.01 air_frames=0 physics_frames=4865 max_step_y=0.033 max_air_streak=0 max_support_gap_m=0.0
+ROUTE mill_door_return points=61 horizontal_m=135.06 air_frames=0 physics_frames=1277 max_step_y=0.032 max_air_streak=0 max_support_gap_m=0.0
+FIELDS samples=10056 blocked=0 max_delta=0.0

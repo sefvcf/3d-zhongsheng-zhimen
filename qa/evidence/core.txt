@@ -1,0 +1,34 @@
+Filtered core test assertions only. Exit 0.
+
+PASS defaults disabled
+PASS ordinary fire constrained
+PASS ordinary evade constrained
+PASS no damage
+PASS infinite dodge
+PASS infinite sprint
+PASS infinite spirit metal cast
+PASS ability metal
+PASS ability wood
+PASS ability water
+PASS ability fire
+PASS ability earth
+PASS ability spirit
+PASS ability space
+PASS ability life
+PASS ability mind
+PASS ability guard
+PASS ability creation
+PASS unknown ability not invented
+PASS ordinary damage restored
+PASS ordinary invalid ability
+PASS enter local sandbox
+PASS HUD autosave disabled
+PASS checkpoint skips writing
+PASS refill
+PASS cooldown reset
+PASS exit sandbox
+PASS original vital restoration
+PASS position restored
+PASS shared bag restored
+PASS shared UI slots restored
+PASS save gate restored

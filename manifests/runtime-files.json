@@ -1,0 +1,2858 @@
+{
+  "snapshot": "snapshot-2026-12-23",
+  "asset": "qinglan-source-models.zip",
+  "archive_size": 255681254,
+  "archive_sha256": "61b4ae7ab5d1a6199e84cd8a40fbbfa00034cd632563b5b87cdb1b23e38a9dde",
+  "files": [
+    {
+      "path": "outputs/Hamlet/Walk/Atlas.res",
+      "size": 3670705,
+      "sha256": "0f4d1b122659696805afd200ddecaa541cdf420999c70ef34b71ce4abb87c307",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/atlas_water.gdshader",
+      "size": 1715,
+      "sha256": "5f38d657f3853cc5b1c81fd870d3d0b6fa2050d233b932535b79fe0e5fa46562",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/atlas_water.gdshader.uid",
+      "size": 19,
+      "sha256": "cac17e14f6f37b40edced2322961983ed454717d03acf3152b5d068f73306de0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/AtlasItems.res",
+      "size": 637506,
+      "sha256": "72e0eecf27a8e4ea78d9104c8023f20bacc532de32d4cd6f4fa011fffe490195",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bankleaf.gdshader",
+      "size": 545,
+      "sha256": "f064383f354e38a9b64ee93369eb0d483332f12af035acbb81970b9157374588",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bankleaf.gdshader.uid",
+      "size": 20,
+      "sha256": "4b4fe64862e2e27d7f71a0b50b9434da81ff5d30eddabc080c92464ba43922e3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Banks.glb",
+      "size": 10396932,
+      "sha256": "6a3f9459e71cad9f5b8693391b15b5ac8b6c7fa08f3fd858565c80bdc395d355",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Banks.glb.import",
+      "size": 1182,
+      "sha256": "20f0e46ea35462b2468f3af094d15cd334a848ad775a3816800f84878bc1685c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/barley.gdshader",
+      "size": 520,
+      "sha256": "d87020a945e1ef14d72adb5ca59e9587602ffa6ce9d031a434002ddd74cf2610",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/barley.gdshader.uid",
+      "size": 20,
+      "sha256": "c69393b1b731a0c5bf9086cb6c7e28f20dde4af08db686fe93089181f22aaa40",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bearing.gd",
+      "size": 297,
+      "sha256": "be46dc64448c9f6d870a3dcef992e39e49ffb06b7e33637500b627bfbb8ebe6c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bearing.gd.uid",
+      "size": 20,
+      "sha256": "745ff4352f12e9f39b8379637b619c9816b3ac461452540580655d028858ab00",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bend.gdshader",
+      "size": 989,
+      "sha256": "a24c074b41ec8a4e5f36961ed82b43417b8d7ac27ceee18f92b50bd78baf1f30",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bend.gdshader.uid",
+      "size": 20,
+      "sha256": "9cd5d57b7eb4253e51e39fef383ddde0344a9f0f08c8314e0c3aaa8067b4e18b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Bend.glb",
+      "size": 9601428,
+      "sha256": "e0ff94bf4684d90e66e2fe3725955e5f42c2592d1ce57f2d3c1cffc94c335154",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Bend.glb.import",
+      "size": 1178,
+      "sha256": "b1d58d6a7a519399f6117c706a5ee054914669d1f28074cac796315e9e488181",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/bend.json",
+      "size": 51797,
+      "sha256": "43f01db08c59f3893a0279fca80744ed07153c88d944810900636e58d91fb024",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/block.json",
+      "size": 6527,
+      "sha256": "e61072c13a7aaa0917835f8b98b27a65bb5223d1a30b03398af0a10c58693b08",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Boot.tscn",
+      "size": 161,
+      "sha256": "e313ee1faac998dd5fed7275bd7ee21695496be4e6f583a2bcf167da3c17fcd8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/borough.gd",
+      "size": 5398,
+      "sha256": "c5a8a4fd142281265f124e48705bee883e572194f8dbe2ab2ef6d270a609781b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/borough.gd.uid",
+      "size": 20,
+      "sha256": "f9189bca52470e515bad7f844e169e7c9ee9b132d6d21ba04e7c199aef5c3092",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/borough.gdshader",
+      "size": 1209,
+      "sha256": "bd20c660144246cecb2f3cbcec52dc23b423f4e6cf837e468553bfebc94e3b76",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/borough.gdshader.uid",
+      "size": 20,
+      "sha256": "72d011f4d245cf4353070d28ab96906eaa0f5bb9ab3d344bbd81375ce9700861",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/botany.gd",
+      "size": 3916,
+      "sha256": "8aad54591227b580296de611ddc48297c7ecf7baa634817d8817062fa44d7b91",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/botany.gd.uid",
+      "size": 20,
+      "sha256": "cba0d08b4c97e150d1acc438eb075c2b9c947dfe46f8434be9f182df79899591",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/botany.gdshader",
+      "size": 655,
+      "sha256": "fe6228cff1a58f4148f44b04fa42c5f2ff64f955a1adbb0ff904cd919c1f6c37",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/botany.gdshader.uid",
+      "size": 20,
+      "sha256": "baa2c0016c593a032aaabcb65168b6fdc4440204f8341231136051f6c29ee547",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Bough.glb",
+      "size": 3516068,
+      "sha256": "36bc458b4b9a6d9657050633de54777a3d1cc21113edda9ef419562020ad0baa",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Bough.glb.import",
+      "size": 1181,
+      "sha256": "3cf3c23f21c1878f28c3ee407c97ba88c824d0190a69bb73fd1a1394f4793e00",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/boxes.json",
+      "size": 6385,
+      "sha256": "5c5805c0b986ad36ed127289830f195b7a8adb5497aa1f68a73ee10399aa8092",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Camphor.glb",
+      "size": 612060,
+      "sha256": "19365b5bfc01b7c083bec44354b912cb06d2f8ed2d54497826065bca10d302fc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Camphor.glb.import",
+      "size": 1188,
+      "sha256": "eb01885546bc0064794a837e434be6b3e01438b02fd645db82abebcbf9f39f2b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Cascade.glb",
+      "size": 15041660,
+      "sha256": "b2b51385c0165c9d9cb50d804af239068d7beda39cff0c32664b6d8e78bfa883",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Cascade.glb.import",
+      "size": 1187,
+      "sha256": "90e97b0cb99be191cd8c92856496ff1af1776b734010126692148a1340168d28",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/clouds.gdshader",
+      "size": 1369,
+      "sha256": "7f0b5917b3a27720f6bca91bb8bfba09647f54809293ad9aee9fafff226cf50c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/clouds.gdshader.uid",
+      "size": 19,
+      "sha256": "7c8341e880f1a8cadeef484657cad7f156b3091f772717cfa5a4e7606931f0b1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/commons.gd",
+      "size": 77142,
+      "sha256": "b256bef72000ffded9ec7b12224b6c16e31f7caff026d28348681272ce09a801",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/commons.gd.uid",
+      "size": 20,
+      "sha256": "49b1b7bcb041596b26bcad64c3287f20d17c44bf085a8bec5c612d7f72732750",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag0.glb",
+      "size": 143188,
+      "sha256": "27332b3b125348cbf681f064520e85b88d821d89491606f16ab4cf0963840846",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag0.glb.import",
+      "size": 1182,
+      "sha256": "77810ceb91cbf3ec6571dc9f75ef6e7bed3014ec5a0a5cef00c10ac9a1cfbe9b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag1.glb",
+      "size": 184092,
+      "sha256": "59434b849686ae0008a058319eeb9dca140ffa133950bb810b8f7668c6ec576a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag1.glb.import",
+      "size": 1182,
+      "sha256": "bb3865268bbc394b399c4a29875afa1c5d5e3d3f24e319929e23d4da8928ece9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag2.glb",
+      "size": 143196,
+      "sha256": "7701166fe986cb826f3d5c7aab39d2fe4cbe468c9db4d7ad8ed9c19d48ebeaf0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag2.glb.import",
+      "size": 1181,
+      "sha256": "07b167990b090b025c3da26a8897c1b587be3048296287ae5f3a4facb1276544",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag3.glb",
+      "size": 184092,
+      "sha256": "31e878d5a665fd0beb72388dd86427d02349083a26d7f8c7676b0fe8a3850957",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag3.glb.import",
+      "size": 1182,
+      "sha256": "6818814b726b8c3cbab483efa719788109505355620414b8dee5873146a9c025",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag4.glb",
+      "size": 143196,
+      "sha256": "3744cdb12a6f219a6a2836579d62da16e4b216dfa808e85faa92ff06b5079efd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Crag4.glb.import",
+      "size": 1181,
+      "sha256": "feb4201b980ed4fe4c7a6a09c4c1dee71174984a109988d55ef722ac217c4b45",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Divide.glb",
+      "size": 3215464,
+      "sha256": "3607d83369f09e524382e355395524c7c078d455518e56d671273d9e0fe3eade",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Divide.glb.import",
+      "size": 1185,
+      "sha256": "1e08a3139ad60c94af1210129691cf891ce97cb8b3b0cfcbade727ee37e09053",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/duel.gd",
+      "size": 40903,
+      "sha256": "1fcf88b821ad69605e738e5e240c83e0edefe8eca62b6ed6ae8ae81beca93076",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/duel.gd.uid",
+      "size": 20,
+      "sha256": "4dfbbc3c18894e14cc2374fd38996f1fef88f28fc5754582f4cbeb12db96d8fa",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Dwellings.glb",
+      "size": 175954240,
+      "sha256": "86796c54ce89fbcbb833c52419f6f5a0633f22aa806c02eef7c3180ed1825fa0",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Dwellings.glb.import",
+      "size": 1193,
+      "sha256": "3ff6efbbd1a864a80be1edfa56b6178fb398b6becea307013f92f307fd946f02",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/EastLane.glb",
+      "size": 5826640,
+      "sha256": "9356a707ae208dcaff570c9fd2bd59c27188392a6b064a27248e4bda5e920b9f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/EastLane.glb.import",
+      "size": 1190,
+      "sha256": "974a53f72f64f6de1a0eb704663345ada5de98f7adf053e04c1e18a54de755dc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/evening.gd",
+      "size": 1981,
+      "sha256": "4f7a5e0a3bbd37e5a1fa9f337e62064f78d11410caef2b7a804bc5cb96e5820a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/evening.gd.uid",
+      "size": 20,
+      "sha256": "724c4c7ff82181991aa9b1eae5117dcba1cefdd25a24bd3754877429463826d7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Fern.glb",
+      "size": 44436,
+      "sha256": "9f532fa40c3fcba16b35273bd8be1d4891f14179baef5c35f2283c2c5d447667",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Fern.glb.import",
+      "size": 1179,
+      "sha256": "0d456d150d18b0a682559127be857250b979f22fa17ff41e85027de2891c4405",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/field.gd",
+      "size": 4550,
+      "sha256": "d610ec554910198381991b4fb26407b2e7c8a2275bce60c0646d44aafd624c79",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/field.gd.uid",
+      "size": 20,
+      "sha256": "1f6bfe64a03533107a5fa349d7a47161dd8cc184a8ce0f01b790cf77ef882b04",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/forest.gdshader",
+      "size": 5500,
+      "sha256": "2d82bd8868b53ab6503f5c0736448a92253a5e153b57d5552bdf6a77b973c611",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/forest.gdshader.uid",
+      "size": 20,
+      "sha256": "15f3a6dab8f3399d6a9a0c51f7463e30281bb52c0424dd3657e9c30b4e067025",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove.gdshader",
+      "size": 3878,
+      "sha256": "d256067a8715258c20b67090b8bf6ca07130875da40244770346d59e11db784c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove.gdshader.uid",
+      "size": 19,
+      "sha256": "7e00e77e9c5e0db6df3cda29826e9c911ee81f2ec6dab7cb8ba59af0af120b5b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove_atlas_far.gdshader",
+      "size": 1437,
+      "sha256": "47b33efb224441799327039e0b10bd75cd82c5eb499af4848ab239dad575cbc2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove_atlas_far.gdshader.uid",
+      "size": 20,
+      "sha256": "f4c5f15b2da0fa60c64d1700f038bbcd5eb4e4b80c48edb71ccca5476fba4eae",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove_crown_lod.gd",
+      "size": 2515,
+      "sha256": "9712ba5f097310ef0525ed170f5885d6f7988435e1e4197dfe68a1afdb00645b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/grove_crown_lod.gd.uid",
+      "size": 19,
+      "sha256": "82bdb9c9998cb7c9606e082b6d902b7a8ce52f7d45e6a3f9fddbf5f36f7ea2cc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/houses.json",
+      "size": 2576,
+      "sha256": "549f290485450593efed1aa836abd5bd0f6f0d4e1ee1edcb0f026332a2bec6ad",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/jet.gdshader",
+      "size": 541,
+      "sha256": "60a674b560f700d4715667b08891b0002e8077244ad025bddbecbbd6d9fcde6b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/jet.gdshader.uid",
+      "size": 19,
+      "sha256": "4a76633513c911214a155433f2553a4eabfb53e9d809ff567b81e956f37de5cf",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Jian.glb",
+      "size": 21044,
+      "sha256": "49cb657aae18bb9a577abaeb5ac5af03508f584de50a6e1ce3b76672cf1a08ce",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Jian.glb.import",
+      "size": 1178,
+      "sha256": "b9e160bff9e9968a0740b9270235883e57f8f197a1abca8de2a79aca739d50dc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinChi.glb",
+      "size": 678196,
+      "sha256": "eecec4ef7396861abbbffeb6fb12fd515bf2d4dec675284729ddc781fff3fc6e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinChi.glb.import",
+      "size": 1185,
+      "sha256": "c05fb430b61fb27ba75ec670850c166d619aab0dde3a505a881ab8a9b495e739",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinDai.glb",
+      "size": 526504,
+      "sha256": "79e7054dda7087999116365cecdd745051cc2ce19dbdab68b5c0393d39d930ef",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinDai.glb.import",
+      "size": 1185,
+      "sha256": "2a7f5c357b5cd37971ad4f7a48ee0ba09c359ce78e0b92af346afe37f0044dba",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinLian.glb",
+      "size": 514184,
+      "sha256": "d0e870a084c6e75d399071e736aab90c7ffb4aacf9139fb3ce202246f01506c2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinLian.glb.import",
+      "size": 1188,
+      "sha256": "16a0f7bea67e2b5d6982d07ae59f3007ddd8909f3c9a606971d65fa64282c585",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinYan.glb",
+      "size": 585396,
+      "sha256": "ed46ff4defd1db6f488a02f03cf238186338aeea3948f00f5a7726d3fd14b4ff",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinYan.glb.import",
+      "size": 1185,
+      "sha256": "f32f2b753ac70180d4bc4fcacb1d0048f885ccc156eb5b466d70f06ba97b3aa9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinYue.glb",
+      "size": 868180,
+      "sha256": "0b24ae220971a721e04099cc6d790538c0c1e23d5744fc07607027f7af877750",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/JinYue.glb.import",
+      "size": 1185,
+      "sha256": "ee286a925d0a7eecaa1d6e27f4e22773f9c315ed588c6ad4916ccda00f65fd66",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/King.glb",
+      "size": 222676,
+      "sha256": "505205c70b200bf9b8621dd17a24ecb3a533d0013c305a3be177e546a6ef681b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/King.glb.import",
+      "size": 1179,
+      "sha256": "feeba4be2f92a8702c7ec2b64c3875c2592940db3542da79d8401e1b140fb43e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/land.gdshader",
+      "size": 4631,
+      "sha256": "4ecaa8a9a53ccd4458e28f662030cfcfdb2f2a818b85e56f1cf68fee4ee04214",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/land.gdshader.uid",
+      "size": 20,
+      "sha256": "e1fc2858eb7b6e54f019fccd58472ac230192d45c4cb4973625585f155eaeb06",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid.glb",
+      "size": 1223748,
+      "sha256": "647e361e496e1a9c6e7a9b41226abdfb469bb044ad6b9bca01159569b73c708c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid.glb.import",
+      "size": 1194,
+      "sha256": "24fe725971f31ba0477dfa4d92151d81ab6452d6fcbd7de61f832521cf845806",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid0.res",
+      "size": 205553,
+      "sha256": "06fe46452a87d863d157e0edebc0976bf538d49878ce5a897ddf2e4f94649338",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid0Form1.res",
+      "size": 205553,
+      "sha256": "ce7914343e9e7baf310cd880a38a3ec03d7437d400a3b88f23e7d0393472ea64",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid0Form2.res",
+      "size": 205553,
+      "sha256": "4f9d1ddec7b432f2a2d92efcc74d1be41c9a3b0bd3b82faae0c7ace6dd4029fb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid0Form3.res",
+      "size": 205553,
+      "sha256": "7e7a76af563e8bb497cd257915bd061fcbcccead7d23f1e16c3b1747a32f092a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid1.res",
+      "size": 224021,
+      "sha256": "993376c8cb98d44904e7d12b1910572421bb202a7bcd4b0ec48def6de5c2f803",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid1Form1.res",
+      "size": 224021,
+      "sha256": "9bdcb94a7bf1c261ef9bb4f1339e3c4af252acbf2c3ba72f628a34ecc7c1f802",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid1Form2.res",
+      "size": 224021,
+      "sha256": "90f8beb5827adde72da45b8de7de1f27b7b621f05dbf17867a7a98893de5064e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid1Form3.res",
+      "size": 224021,
+      "sha256": "93199d1868bd6fbcacbb1a1fcc28f5eac0c072fe363227f76b9d637f90fb44e0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid2.res",
+      "size": 206093,
+      "sha256": "39bb2ee6e23426078f32bb3149b09b6459359e91a70f5b3b9e70fa977c1d2e2e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid2Form1.res",
+      "size": 206093,
+      "sha256": "2a28e2dd3672985e88b4edda217b7fc59c5bd274938b92467a724f83b10681d5",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid2Form2.res",
+      "size": 206093,
+      "sha256": "380c7b4a1364cbb1e8b84882e01a5064f5bfdae420a10527954d29fb774350d7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid2Form3.res",
+      "size": 206093,
+      "sha256": "b8fd3d88f32a04ad333919c1d3063def1fe27e9e4aba99d6fb8f141bf5897f4b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid3.res",
+      "size": 241153,
+      "sha256": "ce2baae7dcc3f3c1f3d5b42d2af7a7dd6bf5a2b729e8c1dc057c5a2a579c6c5a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid3Form1.res",
+      "size": 241153,
+      "sha256": "b3c187722c79fc8f377e7bc022a043cbb4fcaee1941077f2026cca68808dc11e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid3Form2.res",
+      "size": 241153,
+      "sha256": "8fd6514e8552419f5f26d8ad563c9fa01162efcbb15443ba8d27e6956125e91c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelMid3Form3.res",
+      "size": 241153,
+      "sha256": "9a1ddca225ebdafe88a955a71c6244dff2710fe3b70c8053343537398cf893e8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear.glb",
+      "size": 5560732,
+      "sha256": "c6f4deba8f46f58b4d9536be1a7fd055ace021e294e4ebc46caa78fc4d9c8313",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear.glb.import",
+      "size": 1197,
+      "sha256": "aa2fdc0344ce2811cf7a50ecb325cd43fda7b135e9f49284b24bb62072c4113c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear0.res",
+      "size": 1003184,
+      "sha256": "f4566e48ce8f25599fde8e0997932481c8de0e9bf11068e6bd1d202d34e45609",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear0Form1.res",
+      "size": 1003184,
+      "sha256": "2bf2d8716b833b4542b5853816310e6e0b0d43acf901ef6f9e6927fffaab0e5c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear0Form2.res",
+      "size": 1003184,
+      "sha256": "d6f83f24cf41adb34073ff647e9d3d92d25e6cbf14a692d74bdccb226895c072",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear0Form3.res",
+      "size": 1003184,
+      "sha256": "feab8e5f608ce1b817935ef0e369cc49fec2fb436b442e5b103c8628035fa63a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear1.res",
+      "size": 1107864,
+      "sha256": "7f251cfad497e76fb18c5501dda5bcb4c1a3c312d80ead2f5b0a0020f4e8c9b7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear1Form1.res",
+      "size": 1107864,
+      "sha256": "ee508e6d2b87d4d152628922f1ee556bf755cfb2b319af3b76e3b63a2a0647e4",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear1Form2.res",
+      "size": 1107864,
+      "sha256": "10b731c7102b4d5de5202eb8b16d0d7f36ec524df11d49ce3cdee36ca2fefa99",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear1Form3.res",
+      "size": 1107864,
+      "sha256": "759efc70e650800d691b10f3f6d9b2f0d3b53832865d5d95a8abcfdb8593b1ec",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear2.res",
+      "size": 1015916,
+      "sha256": "7e473999c30fecf7be2d2996d27e98b5398182e9c4951514777e8b407b1da30d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear2Form1.res",
+      "size": 1015916,
+      "sha256": "4f430828767012cb1dccbb88d1506e8e6eab2f1fa3352af12cd133ff21b1b49d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear2Form2.res",
+      "size": 1015916,
+      "sha256": "847f96c8d8f5a95459016b44aed644f4d086c9946892aa53e79704fbdf39eca8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear2Form3.res",
+      "size": 1015916,
+      "sha256": "f930ff6108fe0fad6c36564c276b0d44106cf424d6580a116bb4f33551479330",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear3.res",
+      "size": 1196916,
+      "sha256": "92441021114a7d379fe703178538c698045a9de6c413e76963c71f694d9244e3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear3Form1.res",
+      "size": 1196916,
+      "sha256": "83660410e613f6e34a1f4fa638bc85943c62b342c06de7537aa3944de1ec8b46",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear3Form2.res",
+      "size": 1196916,
+      "sha256": "31b17f181407ef5bc21d1c1c6a02a8928dea6f92327943039324447d62506e67",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/LaurelNear3Form3.res",
+      "size": 1196916,
+      "sha256": "263534b37c2a5d75cd183485729a7e866e1d81df226bfbe051ed496121f55033",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/lichen.gdshader",
+      "size": 1015,
+      "sha256": "82d1d0dbcf2be898ba618393564ea74044695897f7c0d0f04b6db1c94e72afe4",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/lichen.gdshader.uid",
+      "size": 20,
+      "sha256": "349472fd1ab2c53f6023737241f4df208e1eb24b28980bbf05a80c60a85c8958",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Litter.glb",
+      "size": 10756,
+      "sha256": "03152bfb0c06b8958c67bd4ea928e89f18a3d424579e08470f8cdcc999c37d36",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Litter.glb.import",
+      "size": 1185,
+      "sha256": "e030052e6ae720723280548dd027d297f678de2dc55210b3156c9d876a069e76",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Main.tscn",
+      "size": 152,
+      "sha256": "abe803a4551b49772e3328d207d77b7334ac9cbcfe14e451fe86067d296e3abf",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/map_bankstones.gd",
+      "size": 3376,
+      "sha256": "66fbbb17fa17f7540326b9498cff2ae5f21fc89ef2a72bd1a73c02424487093d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/map_bankstones.gd.uid",
+      "size": 20,
+      "sha256": "3b7bf6dc4977f6a77b1f2a4f32c3ed4d77319f9ba7f70f55ad4ff22c1a4a15dd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/map_mill_distance.res",
+      "size": 7406,
+      "sha256": "2280004000b32fdf8c5b61e6c4f861acbf20b649c64d23bb41691b0f51c53889",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/map_wet_distance.res",
+      "size": 22907,
+      "sha256": "71d86d2399784a0c2e62dc733f5b0c6513960e776422b8d5a144d7d8acde9890",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/March.glb",
+      "size": 26178364,
+      "sha256": "2001f82aa5713f459c40652dfd75e999f9287fe57edfa5acfd2f34440c5a932d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/March.glb.import",
+      "size": 1181,
+      "sha256": "cbd31d2e61a663b72b8e77f44eab7471a22af124bb52e702353507f7961c755a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/March.tscn",
+      "size": 151,
+      "sha256": "38a9ceb4c0aa63dc6c00775b176d0b13fa62bf69f462c26407627559014cce04",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Mesa.glb",
+      "size": 1679292,
+      "sha256": "135743037a415a5ad0d6972c6abbe102b3b3f2432af54552e978f85ed50e0c50",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Mesa.glb.import",
+      "size": 1179,
+      "sha256": "af800a792d3d70a515a11d25f0873cb803c5ebaf72787ac748fd5f877c21e8af",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/moors.gdshader",
+      "size": 1769,
+      "sha256": "db2940653fb46800d6657b5c909b2b75fb538dd91cec71180d1d756205b8a634",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/moors.gdshader.uid",
+      "size": 19,
+      "sha256": "8747f1998b2c9f1d84601567dbd021c6d9823ff33ccca433451665d0e825ccde",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/nature.gdshader",
+      "size": 774,
+      "sha256": "1448a4ce8415e00c55ce8c2f3010080395ef83bba9ede473158b877f234d873d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/nature.gdshader.uid",
+      "size": 20,
+      "sha256": "710037896ff684a7df84ae8f25936118e94a436d22c0ae2d8fc1f22181cfc258",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid.glb",
+      "size": 1188656,
+      "sha256": "c8dde60c8dc616850242124a72c7662021e9d22a1ebfcf1e2d1cfa8987401a5e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid.glb.import",
+      "size": 1197,
+      "sha256": "77eda12da0c12a186828387205ad61e97be4732fa826b6723e715cde3a664639",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid0.res",
+      "size": 187377,
+      "sha256": "348a0ea214068557ad7e71cde18d95018075c144ec337e6c710a95c7a0e9e174",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid0Form1.res",
+      "size": 187377,
+      "sha256": "7da998debfb71847782f69913bd13053dbe0f12a8b70324388c208324e952311",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid0Form2.res",
+      "size": 187377,
+      "sha256": "4fb6879da6d967e77d77e0cec3a3d4fc7143604fe5681c3f964ff5764dc59904",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid0Form3.res",
+      "size": 187377,
+      "sha256": "904e7a6352ed8ab38801f07326dc34a11069e163af861092e14cb59f5d403a06",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid1.res",
+      "size": 251653,
+      "sha256": "3ecd84de43bb3ea3b65b458455b8f06bc0aeeb650cf3d8fd8efc9227800fa378",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid1Form1.res",
+      "size": 251653,
+      "sha256": "95c7b7b5e09aa6ebbe8df576b4f94244fca6d993bdf790e56534fbca1032e801",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid1Form2.res",
+      "size": 251653,
+      "sha256": "ab2199c9685853c27cdd779be5bed1db43da104c7e495d2cd2f0e003b4b2d8e8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid1Form3.res",
+      "size": 251653,
+      "sha256": "bd5de8ed53f85816bad460ad4ec359657d49de36e96b636785cadbcd41e550d2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid2.res",
+      "size": 187273,
+      "sha256": "188d26412b2b5c1beb848fdfa85541d5f36a1911bd0a3383c0dc146cd163f08e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid2Form1.res",
+      "size": 187273,
+      "sha256": "9b870f951a279daad975fb383c6cd6e29bb90b9b959b7577c8060f977b7d66cd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid2Form2.res",
+      "size": 187273,
+      "sha256": "b1968acb515b4451eaaa521ebc1e85dbd3c5293464e9b690f657acd5c3acfe88",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid2Form3.res",
+      "size": 187273,
+      "sha256": "78ebad860a937adc81aeaa0b838c563014a87aea9a4475f4d0567f57b789e29e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid3.res",
+      "size": 263553,
+      "sha256": "810211faba5d4546f6a96b4f257a77374c07837ed2f859d834381d78d5dcd653",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid3Form1.res",
+      "size": 263553,
+      "sha256": "3261149b3f4ea373def34813d95930ab409c814a55d0c56af8518e1d208a760f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid3Form2.res",
+      "size": 263553,
+      "sha256": "5e0808c53303fb49c3914a00638f205f14212feafd65b4c8e27ec3eede750b8e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesMid3Form3.res",
+      "size": 263553,
+      "sha256": "1a6e7616aa06b710c770012301c2f33c90df35b8afdb1723902afed2777e8611",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear.glb",
+      "size": 4693504,
+      "sha256": "2e50a7daa9b8e8a0f2bbcb84e004d8cd84caea10e70c24c857434db7e001ad9e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear.glb.import",
+      "size": 1199,
+      "sha256": "b8864a310e92501896e1b4c88695f2d1c9ddb427b6c116aaa43bf90297c75fa3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear0.res",
+      "size": 805404,
+      "sha256": "17b318dcd7e65a8d96f68038fdd2b5707c5c840d510dfa575d92d673afb50935",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear0Form1.res",
+      "size": 805404,
+      "sha256": "1e47d5f2a7dd02b92db4f5bd204f3b04e3a11801c2d6c34e8639535c93112a6f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear0Form2.res",
+      "size": 805404,
+      "sha256": "5ad426388a6bc8cd02710dbce51de88a887920e7a0b2a34ec45201fd094de74d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear0Form3.res",
+      "size": 805404,
+      "sha256": "096c1a4e0cfbffd48911b53109bd18551d72f5bcb740fb9e11ad57c4ef86f8cb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear1.res",
+      "size": 1036832,
+      "sha256": "5f73f6d363283ee6b375a6e9772e979bab25bb7e927f33db5b377877c08bb971",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear1Form1.res",
+      "size": 1036832,
+      "sha256": "5cb64bd6fc2f74fee1b2d31c86430956533cb2e9a6393c94b8e4a523eff4af0b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear1Form2.res",
+      "size": 1036832,
+      "sha256": "a3298e51fd7727d1bfb9fb594a9e5e596a795c37425b429d82b9e6d4e763f7b2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear1Form3.res",
+      "size": 1036832,
+      "sha256": "56b196cbd0b91e46a73cb714ca7a502fb8cbe0d6b43c48346b614aacd4fbe3bd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear2.res",
+      "size": 803900,
+      "sha256": "173e23335dadd26c9e8d4ed9b16631153423925e78ec7152f2aa5d08e00d009c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear2Form1.res",
+      "size": 803900,
+      "sha256": "101e94b2419f3f364c972f554707039f0c5b36457dbaaaeaa653b731c8511207",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear2Form2.res",
+      "size": 803900,
+      "sha256": "7c148af7e689be61d69b3a29838a7c44c82ab58d7cf66ef0af1901983179fb04",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear2Form3.res",
+      "size": 803900,
+      "sha256": "2e921c25a59e0c6e682597989f4ddff0665fd1386ef74a6ea018083e3cb107ee",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear3.res",
+      "size": 1104840,
+      "sha256": "f6427551b2b737cc729eb14c1aab8178ce3c37352f9780141b5ace8a69c7e184",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear3Form1.res",
+      "size": 1104840,
+      "sha256": "2d64f4fceefe01a368f1f3e84c717c00316f19d8ab8ecf2a70e9d878de6c8a4b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear3Form2.res",
+      "size": 1104840,
+      "sha256": "50e49eb065be993c65f1f20026907c60ecd174ca62ffa51d437321dcb0383574",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NeedlesNear3Form3.res",
+      "size": 1104840,
+      "sha256": "014db004b2abfde6a2e06694b7d93e7be3dc01ad9838d29e343e78e54cbfc950",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/NetTrial.tscn",
+      "size": 167,
+      "sha256": "a41d2e0011a5a42706d045cfa84bcb99413b75cbc2fe41f3511431137bc54bfb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/OldElm.glb",
+      "size": 279944,
+      "sha256": "bcbfeeafb5897ea22ad1b8b1e482cb81df7784ad334bea687724f92617a184da",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/OldElm.glb.import",
+      "size": 1185,
+      "sha256": "f4331299ba580f26844bc39768577347f18464e00a83f0484aa421aa4240b15e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/outcrop.gdshader",
+      "size": 2764,
+      "sha256": "60d6f50a94285b9a36997a07dcecbe3e5ebe312b812fea53d2ff182394a336db",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/outcrop.gdshader.uid",
+      "size": 19,
+      "sha256": "bdd83b5d1d115a73be7cc93c682b2b7edb5c8e566ec3a3ec0861822b7ce68fd9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/pasture.gdshaderinc",
+      "size": 494,
+      "sha256": "710e4a9ef6c3c6204f72ff4125a61a731f642a70b562b6a9b2b487165e89f497",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/pasture.gdshaderinc.uid",
+      "size": 20,
+      "sha256": "8690e0e2c6b83a946d3a7e5e83e462171b1917a811173911aed3b740b1945dcf",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/pasture_noise.res",
+      "size": 4194769,
+      "sha256": "5b1cf055282f31b8a669446f1e347280fb4d1524792f83fca3f426aea4b48dd1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/pine_progress.gd",
+      "size": 1914,
+      "sha256": "22428f11174c109b63b019a469ac5d531a2595c7d041db643e2033e40566399c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/pine_progress.gd.uid",
+      "size": 20,
+      "sha256": "e4fc283d981874a870673955e68948b0177bd931442fff674f270f8950ed5652",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineCourt.glb",
+      "size": 55180444,
+      "sha256": "5b4f91412abc70aeae05e10d0106445b20467162648744e306f0eb166cb58a7e",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineCourt.glb.import",
+      "size": 1194,
+      "sha256": "64b8198e6896ddccc94fee9b30b5daa23945749b09003f1ef3c75e1c8e2035f9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineCourt.json",
+      "size": 44906,
+      "sha256": "b51363b3601cfaab80c46af13d66a8996326bfb90a2e729849fc60ce70509608",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineFloors.glb",
+      "size": 81053068,
+      "sha256": "9e1b88c54da453651bf25ac49c054cf8067cf8c66e5ead079f173f6e42a5bdc2",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineFloors.glb.import",
+      "size": 1197,
+      "sha256": "7be0fd69baae02f04bfaaf52b27a605d1029dc6016e38563cc70f53ec18e4a78",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineFloors.json",
+      "size": 173249,
+      "sha256": "83e11d9157038e76d1d51f3792c0e3d43ecbcba6706a00e4b6afcb17e28200c5",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineFloorsFront.glb",
+      "size": 60691844,
+      "sha256": "c388bf594fff22e3a267b364759d2eca0243b49fd2d2471f5df3d8e14265949c",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/PineFloorsFront.glb.import",
+      "size": 1211,
+      "sha256": "4fb8085b4c072e9fe00cc826f521566c7d7c8bc6602addf7a03b0398253f2d16",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/project.godot",
+      "size": 299,
+      "sha256": "ee9e6898317ce877cb69b74c1df7903a11e211e5bacab80110eff4c7091e23f1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Qingshan.scn",
+      "size": 1298761,
+      "sha256": "8e2c8bfebae18014a7e21d66b996e17e73cb1e9d5a84d59e63cefc99726029a1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/quarter.gdshader",
+      "size": 4563,
+      "sha256": "1e7d153c1f9bac3c50a697256dd58c4de533c46ba442bfe1dd715d3e760e37af",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/quarter.gdshader.uid",
+      "size": 20,
+      "sha256": "fd2850bedb921f314aa3ea434d68b0a48130ad74b93b94d1a2af6a30681b9b9d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Quarter.glb",
+      "size": 127905092,
+      "sha256": "3378fa6217d37ac64549801637d7a148282e336ef42a309464fc78af52017149",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Quarter.glb.import",
+      "size": 1188,
+      "sha256": "ecc6436adb75e6db9bc899bc1bcb5469defaefed6bb4e2f1f1413327243240cb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/quarter.json",
+      "size": 2576,
+      "sha256": "549f290485450593efed1aa836abd5bd0f6f0d4e1ee1edcb0f026332a2bec6ad",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Range.glb",
+      "size": 254760092,
+      "sha256": "3f3c63ec30e96d1dd641ed84f2854de6c1587c351ba0d8e9e600c3d511abcb3a",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Range.glb.import",
+      "size": 1181,
+      "sha256": "9d7a090c9c3fa9e90ca48e8fe6458d9e081fd3cd6ead6542e53e73ec336946ef",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Ranger.glb",
+      "size": 99056,
+      "sha256": "8d63cbef76f7601f2789a973880aba4b32afb9c7b8a9c896bd91d73a2816f4ab",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Ranger.glb.import",
+      "size": 1185,
+      "sha256": "792269a146253ae2add369d20537326983f43b7e87dd21bad884c3c8edf4b464",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/RedDunes.glb",
+      "size": 61408296,
+      "sha256": "ed34aa5536c8a63a0e400baa76d720499d00cd636e1989f9a114f5bf03caf4f3",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/RedDunes.glb.import",
+      "size": 1189,
+      "sha256": "52c4b80047e7e973377d5051c15eace15b9285517dd237416eb73dce69c7711e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/RedDunes.json",
+      "size": 49517,
+      "sha256": "8ea684eeaa2c35666d4fb91712412394bcd9b11c5452bc5169d838407295c113",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ridge.gdshader",
+      "size": 1346,
+      "sha256": "c92560aa964cce1f95b5433cb3d11d0c6c811375b201ce604620e3efe5511743",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ridge.gdshader.uid",
+      "size": 20,
+      "sha256": "0ecf86c91ac81cb43e3fd8e7d60ad26bad096de35e9f98afcc9373fa83bfe9d6",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/rill.gdshader",
+      "size": 2799,
+      "sha256": "7d4a49b48cf4097e75137bab7e70b055df7aceda0da3e959b6e4321061e1c525",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/rill.gdshader.uid",
+      "size": 19,
+      "sha256": "dd76f0dfd643d3cfeaa362d216e2317b0bbb4a21ef14db96704576e33fcfecab",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Riverside.glb",
+      "size": 54970372,
+      "sha256": "5fe70c47cdab32d7147c6c6359fd128d324941d26c5211255cc993e62df25980",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Riverside.glb.import",
+      "size": 1193,
+      "sha256": "479cfbda51e92dca22d8ad338eb2bdff243fa0bb7ae089e0940410736f0ce72c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/rock.glb",
+      "size": 709644,
+      "sha256": "6c6acfd31462c2e3939d011bd27836869ea9a32e1c5fcf429bf7aca6fdbfa669",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/rock.glb.import",
+      "size": 1178,
+      "sha256": "05aca871509ba4595b5d5b8cda0fa799df70548f3df2a3ac37b622bdce289f91",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/rooms.json",
+      "size": 3603,
+      "sha256": "b3021e4b493e066874d9340b6bdb216247a01431790014232a166b1480374ee2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/almanac.gd",
+      "size": 1731,
+      "sha256": "da1eb11a938edcc77fff599fdd9007be73c25107f2ef4d81a78cb11484e30e05",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/anchors.gd",
+      "size": 1781,
+      "sha256": "e0e5721a99259f72d35744486a5d84cb1bf55c60352cb874b3d6e0754daaa68e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/arts.gd",
+      "size": 4642,
+      "sha256": "23204a3323d9ad452112a9790f88d129a62c6a35d9f3f3d90263cd9ea73ab5a5",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/blade_path.gd",
+      "size": 7130,
+      "sha256": "ccc5a685d9ec442ceee4063b59e74bcf1ad1de3f26390439a3c128ede93d43e7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/bloom.gd",
+      "size": 7384,
+      "sha256": "e2ca2c5ef347acaf1127d35af6af3c9a9604ef5474d8953e2f403d33a16bb3f4",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/boot.gd",
+      "size": 314,
+      "sha256": "4c0c522bf3d0160ebd9fcd6be0dc2cd163630ebad40ea647c7879cc3eceacbb6",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/borders.res",
+      "size": 640364,
+      "sha256": "2de13b2cedcaeb0d993b78b87c09bfcb1fed2b332a8873593368023fbfe562de",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/check_vitals.gd",
+      "size": 1292,
+      "sha256": "f0fd7269bf30491de7c3fa1c77a01bbfc1a4b88be48ed3acb08e8400b49264e9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/conduct.gd",
+      "size": 9863,
+      "sha256": "66494477b3dcdbd771d06d479aa95ac5d360ce8fb052f03093af3d259731a65c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/conduct_view.gd",
+      "size": 3535,
+      "sha256": "7edf7b2694fae90bc4d974d8f66cb1897d47b21a3fa9c691d9643cc0ceaa054b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/current.gdshader",
+      "size": 1580,
+      "sha256": "badd1143df12dd630d6e8ae3b8e939835eafaf68abb3322d1af14ed446acd976",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/dev_bench.gd",
+      "size": 3352,
+      "sha256": "e3bf2087d094e8c6dbadd6f16cc25a023fd10010ddd082e6cb70fb688ed598ca",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/dev_world.gd",
+      "size": 11016,
+      "sha256": "9dd36eed776198341cbc6ef7e89b13c30c6a26868698ca892d537a95f5bb430f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/earth_cover.gd",
+      "size": 2819,
+      "sha256": "0ed661d3d473901d8c733e88e2b000ba106b2be3730b328b3ccb9ae7a257a012",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/edge30.gd",
+      "size": 3500,
+      "sha256": "aeb792af1c971b6e3d41775a0eeb7569d295a2d56e8d4e365392940f8a572941",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/field_host.gd",
+      "size": 638,
+      "sha256": "b58bae9c2a80baa96ac3846fa9224c1b1080292e7c6ca73e2ef4216b7a04475d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/field_link.gd",
+      "size": 9796,
+      "sha256": "03fd77e9d3ca1cfd54538eb08b1c31baf3ef38c55a0e3834c5f9c26751b14484",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/field_wolf.gd",
+      "size": 3765,
+      "sha256": "8bcd30239aff85e9d1c1e30174fe3f2a5e529579033b8cd8e127517bbd695ea1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/flame.gd",
+      "size": 1817,
+      "sha256": "027597b06b2536ba7fe5f521efc2cf31cfc1879b90abc0c9e8ba5ece8ea3f0c8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/jade_shell.gdshader",
+      "size": 732,
+      "sha256": "8922beee0c98312958ebb09c141bff6ee32c720a49163476ca8e9b281270f652",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/journey.gd",
+      "size": 9463,
+      "sha256": "1eb8514e5f5eab964d8b293e35f852c3d4bc7461d78fba76e6c01b4dccc97fa9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/jump.gd",
+      "size": 1608,
+      "sha256": "d624433cfebf7e4883b5bded282bd24fd6840b77a97bbd82d729faed93a9731d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/land_chart.gd",
+      "size": 3034,
+      "sha256": "b2ddec977b39b951f8e27a3ab8422d4a0988ecd0e9215a43ee5cd1c6b1391d93",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/market.gd",
+      "size": 2066,
+      "sha256": "1a785c3b9dda046a7091fee4b50d903ed7d340e355cbf91d2de5247a07f12969",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/motion.gd",
+      "size": 2636,
+      "sha256": "6e6d0da3434a46f4cf46cfbca3f5ec17a1e2e5f52d9ac55d4d045a4a79f8b454",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/movement_server.gd",
+      "size": 16191,
+      "sha256": "b5ffc68aafb0f7faf04164dc30f7cf651533951d425d43630ab7a56785256182",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/net_trial.gd",
+      "size": 12462,
+      "sha256": "62d624f894f0b4cee9430ddd98cbbd33faebe1ea990bd2690bc2455225317a6b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/pause_art.gd",
+      "size": 1124,
+      "sha256": "9461b4264e1e3f6cd2f11c5e9b19a03594847315aaa8f2f95f87b767cd0b9282",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/pause_menu.gd",
+      "size": 23623,
+      "sha256": "7e4fa09e4c13d33465ad9dbc959167cf35ae6f2de67b84a96f8c9538d1d14391",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/plume.gd",
+      "size": 2217,
+      "sha256": "41b5c1d9ec0f4bbcd7e3b6740913ca530f9079b110ada119072de93ebaea0e8a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/plume.gdshader",
+      "size": 1430,
+      "sha256": "ff12876963a2f8633388dd3215351c1cc4ec565b482db70372f5df97872a8d43",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/qingshan.gd",
+      "size": 8369,
+      "sha256": "3146f85ce58c327fd713e7e21c9c6022af600b2dfce955fdb556b520751ed2ec",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/river_root.gd",
+      "size": 8314,
+      "sha256": "72d7d17e301d61e48dcce93f19b104e469722a07320e3a9a02a348ac7b264252",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/roaming.gd",
+      "size": 894,
+      "sha256": "cf4e11704f1d0257847bc2157f7ef5bc78507f37ca2507aafb007c21466da3f9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/rupture.gd",
+      "size": 3853,
+      "sha256": "27000d733149b45939df8020c81a0dbcf2ce3939c7ce60869d5663adc7e9d230",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/satchel.gd",
+      "size": 9089,
+      "sha256": "1df5ec189a5022d5d99f96b053f0f0b603d2ecbd5953770cc7cf1643f8ae5f19",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/shop_view.gd",
+      "size": 5718,
+      "sha256": "caa9f637d78dd44a282431eed7fec792b13b8db62ff3720e0a24355aa02f52c0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/showers.gd",
+      "size": 2587,
+      "sha256": "0ee81e6bc652a9f3fac5772570b6dc603eaf8f7bcb3fabdf712e0b1c16885fb6",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/strand.gd",
+      "size": 6803,
+      "sha256": "70b723debb4cd523f9d01558d2b418468570a4a30c372c79a992122ad9aa6172",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/territory.gd",
+      "size": 2247,
+      "sha256": "e7dea95f02e9d67cb7710e23e382d7d9d1657012c18430b122d4c6e16fd0b0f4",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/vitals.gd",
+      "size": 3957,
+      "sha256": "4c9886dfdee1fe0f24992148db9e7140de65ef7e91dff6c1faf8bb79056dcd9d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/weave.gd",
+      "size": 6246,
+      "sha256": "7c4e8c8fa9d158179419184a79874437fdb374028ae7649870c77c7d80716c55",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/runtime/zone_marker.gd",
+      "size": 1274,
+      "sha256": "f0fc7843d2177b164990d8d92dba2ab3121bf5580a0f36b9bcb33c257353ab5d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sandstone.gdshader",
+      "size": 882,
+      "sha256": "9568312f5b68b3a00a37bd3a2ae01827bde7a9549e94ddc6ef1e391dfad3783c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sandstone.gdshader.uid",
+      "size": 20,
+      "sha256": "930b9e7c18187969d67a3aa2363874560cf951545e7c71dd17f9f7adfedff4fa",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sapling.glb",
+      "size": 1457500,
+      "sha256": "48a9c241944814f6de0709d0b6ec58e9c869ada0d8dfa055d3ec6c6a2fc39e3f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sapling.glb.import",
+      "size": 1188,
+      "sha256": "b9241a52de30ed9e2933c03b82939bb670618d3a46014893d7318f29446c1f13",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist0.glb",
+      "size": 119328,
+      "sha256": "2e470ef023483b5a65b8f81aba91a356faa66567ea7035d013e5f66cae36a21e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist0.glb.import",
+      "size": 1188,
+      "sha256": "9ac474cf886d9ab395ed6985539650369b00523f23d4490df4d4e8cf58c6d24b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist1.glb",
+      "size": 119336,
+      "sha256": "192db8c9911727948d5bc2484abe6f88b290d15e4abfc3f992ec0ce72503f153",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist1.glb.import",
+      "size": 1188,
+      "sha256": "00badf4c76547fe24d95c7acba6965c1a2f7387ab8056071ae94915e8343bc2b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist2.glb",
+      "size": 119332,
+      "sha256": "7a1ecf890b2abafdacbf84a37aa6ca552ef87f9e11a41dbbc54c83411fa042f1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Schist2.glb.import",
+      "size": 1188,
+      "sha256": "6ee3268c82787383a606d3c9470880b46458a275e6ada5f533d38a5ed1316504",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sedge.gdshader",
+      "size": 454,
+      "sha256": "f6ff1d4051e5823b0f241f42b1a7e60ff611450251360b1240191cb5e181ba1b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/sedge.gdshader.uid",
+      "size": 19,
+      "sha256": "6d5610b3465c5efec81f8754f09d249bb9eb5a9a0f821110b7d24902f8b8a7e8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/silkgrass.gdshader",
+      "size": 4600,
+      "sha256": "589732c340927a48d0c38f77495701f1c32fb0c4aa37686552fcdb5cce1fb983",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/silkgrass.gdshader.uid",
+      "size": 20,
+      "sha256": "b9d289d4745c8282b463e6ea7c552830cbc057ab550aaa1a90c13b2be7e71a27",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/snowpass_relief.res",
+      "size": 3841,
+      "sha256": "3a28fbab3b9f7e9936df200865d6f43d8906f9d05a1622449418f3ed29df4e14",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/snowpass_rock.gdshader",
+      "size": 912,
+      "sha256": "e50f05a998d260b8b319a3a0e94a259cf0dc759722d80b814757a904628a9a1c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/snowpass_rock.gdshader.uid",
+      "size": 20,
+      "sha256": "022601c996923636a38604ef2cb99776dac2827fa5bb9de947ca43cc94dfb6a8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/snowpass_scree.gd",
+      "size": 3665,
+      "sha256": "e640b62d3aaf357ea923671c93d4ec3648062f9bac9f1a2ffac0f958d018113b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/snowpass_scree.gd.uid",
+      "size": 20,
+      "sha256": "1dc4c29052ac5a0dc6f5358f83470c1e5583dc36e6234180a624d2e6e259d2cf",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/spray.gdshader",
+      "size": 925,
+      "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/spray.gdshader.uid",
+      "size": 19,
+      "sha256": "7f8961053f2933353cc7b66003bf3af1d691f3de6768272d2b16f5c01515d430",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Sprig.glb",
+      "size": 2350300,
+      "sha256": "f53577c9f92494e954a3adb7d0d196af72361dae6156d58fad815fc31b3c3182",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Sprig.glb.import",
+      "size": 1182,
+      "sha256": "0d8b65861dc84c5212cc6aa875969ee7ebb58e70f9dffe6e28b93dc5af2c8ae1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear0.res",
+      "size": 805404,
+      "sha256": "5323274bc2803421731b087c95ee354ad9ea4e0316b2bc1b57bc49b73e50f195",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear0Form1.res",
+      "size": 805404,
+      "sha256": "34f879d9204dc5a8d058e88dfad433e4181b7a32c97f6844243bbeaaa58ebd60",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear0Form2.res",
+      "size": 805404,
+      "sha256": "5dc828907bd148a39d5495805d076172f900cad7ae425638c3850e548c4bdb86",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear0Form3.res",
+      "size": 805404,
+      "sha256": "180d8ad2328be6e3cf28b286c4a1bfc55f8bcef7f496deba7470513c016d1fb5",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear1.res",
+      "size": 1036832,
+      "sha256": "602ae5a138c4b413cb20383d9ee550316e93e3f5d331c44cf960007f0cb90032",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear1Form1.res",
+      "size": 1036832,
+      "sha256": "3a5a6b47a663f86984f4df4fa77afad9d02ea04c72b536ca84a6f1d0a96f64ab",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear1Form2.res",
+      "size": 1036832,
+      "sha256": "68fd32d6118dd2a4c972ebbde59b3e966feaec7f3ccaa95b8c5867a7c7cf487a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear1Form3.res",
+      "size": 1036832,
+      "sha256": "590d4c191a7a0e4821050648d258c896b5f19f49ff4b253b7a86abe02182d8c3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear2.res",
+      "size": 803900,
+      "sha256": "adc0ad30864a29c331478cfb9e775b48b06667fc067b28e9bc24d74aacfb3b5c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear2Form1.res",
+      "size": 803900,
+      "sha256": "7d055181aeef3a987e2aa1be5ba010f113a1b97196420e3afea912a8f0778d61",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear2Form2.res",
+      "size": 803900,
+      "sha256": "9ee44842ab7c1d6a9b7c13d7e77b5b285d1b134c2cb8d67ea93c944568bc350c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear2Form3.res",
+      "size": 803900,
+      "sha256": "00d3f1f8cf4c23c969086a5c213646ba219ee89201719bce8c11afdf436b9fcb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear3.res",
+      "size": 1104840,
+      "sha256": "c49cc9efcca54fd7a8fc3318aa2afaf5615d5dbf19a6eddee8de4077e2e90254",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear3Form1.res",
+      "size": 1104840,
+      "sha256": "6fbf2eaa7795d3206fa4f90bfe2771eeb07c8d2e594016299e733a919b47635a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear3Form2.res",
+      "size": 1104840,
+      "sha256": "4732de609e4e001b8026a4fc98c51286e0d3c27fc0dcc98d3cb37f1a79eee767",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SprigNeedlesNear3Form3.res",
+      "size": 1104840,
+      "sha256": "0615c53d4c2a42332627a9a3179a98059d1f42fffebd7deca80b5ce9543fddd7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/steppe.gdshader",
+      "size": 24880,
+      "sha256": "4c3f404e02ab29bb8955e6fee40f4f69540615a6b70c0d75af01a0630a4d450f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/steppe.gdshader.uid",
+      "size": 20,
+      "sha256": "b5f4f9dc75aba9a99035edfd299d8282a36e54ffd6697a8e8f8fb8d0f2c3dc95",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Street.glb",
+      "size": 28360984,
+      "sha256": "5bc986d3e0e70c7f9eec3415d5fc1d1c9095b91a97ea7ba36eac54b49e83166d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Street.glb.import",
+      "size": 1184,
+      "sha256": "13229b4c0cade56a469fb2c4015f55dd9c014b88fadfb3f5c31fd977eb533d22",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunFloors.glb",
+      "size": 115438924,
+      "sha256": "3ac0c6254c071c5ad5638ec35b155a8fe658ed319dfea93453984c389c3b1f6c",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunFloors.glb.import",
+      "size": 1194,
+      "sha256": "144400dfc4f93743175c0e33d4a0e9472d18aee924ffbd689d544e191779e18d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunFloors.json",
+      "size": 201316,
+      "sha256": "178b482208214408ff12488e2b975673d57bf5d3cb5b6d44342632d47a7283c8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunFloorsFront.glb",
+      "size": 34437720,
+      "sha256": "2114775e7eae84da5c33a5a5bfe8e68ad8367e43515da09559dc067910d71aa3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunFloorsFront.glb.import",
+      "size": 1208,
+      "sha256": "acdcf7953c7f8219bd2f9e8286cc40032f5bbf900faea2f7902c5959178273cd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunLintel.glb",
+      "size": 1479884,
+      "sha256": "b392d8fdfc49167ffb0062acc1faad8c51deef25eececc9bf5238721df52748b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/SunLintel.glb.import",
+      "size": 1193,
+      "sha256": "9fd9a4862923e9165d04f5423347447e7309603976ff3c1fe1e731a3bacdd49e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ThreeHouses.glb",
+      "size": 23080504,
+      "sha256": "4e7be7cac7c3be7e22cf88b51f6c75f40b944699bade72ba911b628c917e93f9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ThreeHouses.glb.import",
+      "size": 1199,
+      "sha256": "414dd7d9c14f28c51cbdf53598f7fa5cb3a746a2d208ae33db99eb3ba80e2834",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/timber.gdshader",
+      "size": 3300,
+      "sha256": "15396dd857024d587d7cf1a4739bb2aa1bac93f6e9ed8b9a946694323fa3d20b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/timber.gdshader.uid",
+      "size": 20,
+      "sha256": "bc7263b2ec1147456dcf4cb6c16949660dd90eac0f13016f643967c4bbc3c8a8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/tree.glb",
+      "size": 46050340,
+      "sha256": "ad2cf6e3bc1e2c3bbf72cf625d22f9c0415bca0e02ad8e5d0b5531915ece2144",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/tree.glb.import",
+      "size": 1179,
+      "sha256": "c3e926fd109958f6c2d4872376d1bea22ca19abf86e3bac3a6fec8701a130c6c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/creation.png",
+      "size": 12476,
+      "sha256": "5328cffae500dd53c25a723649dd1a2823c074915aca2969a1d21401c179c36a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/creation.png.import",
+      "size": 1050,
+      "sha256": "031e701108b8758e28b1e9cc1ef25669f853c31b1c40b4fc3f342b68a99d7582",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/earth.png",
+      "size": 10651,
+      "sha256": "92706083367362cde7069f5c9d36fc9b0c43e41f2a10f2ef1b6a4bb97262bfe1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/earth.png.import",
+      "size": 1040,
+      "sha256": "3daae1e37c85c10d1f4b6840a58ccb93544e2db9b0a8f60eca6beb932c9f768c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/fire.png",
+      "size": 11591,
+      "sha256": "6ffc8bd4c4b7b5b994f60062fe53dfc762f7637f957dd82d88ebd44eae863f08",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/fire.png.import",
+      "size": 1038,
+      "sha256": "740e90622410dfb2cbf78052ecfc7784791d99b6037f0521ec23bfc01c068e19",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/guard.png",
+      "size": 11659,
+      "sha256": "7fe6476e2358e0ee4b83d5dda426cc88bc0c3942cf2e5191031eb45b91ad2984",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/guard.png.import",
+      "size": 1041,
+      "sha256": "4d6a4c77973c50284bb4eec731d56b0a54ae3b6f0513d90d66143dc24dd6ff20",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/life.png",
+      "size": 11813,
+      "sha256": "2882c70111ee8526a8d851bce877acc30df441771a5fbc878eed209f3056fb3f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/life.png.import",
+      "size": 1037,
+      "sha256": "17c4ebf10b56e542cb60465d43bbc0c79907fa5d5622309ecca0dd6849ac013d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/lock.png",
+      "size": 10520,
+      "sha256": "ae865160070c48b0415abf12da83bf4d6bd4106a6df464e3fdb9fe9961d79594",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/lock.png.import",
+      "size": 1038,
+      "sha256": "35ff051a6a4b55c160429739c99d5df5b924ccdb8d1416cd30dd104f0080b77b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/metal.png",
+      "size": 13069,
+      "sha256": "be43dc0f3a9939d6f0e8fe4121849627fed3c411faa8963d9f834d7e3af8b22b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/metal.png.import",
+      "size": 1041,
+      "sha256": "77c85cdb4557b8542849a1a6bce5e6a92c34cd89f7db6884cd6946a215af5590",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/mind.png",
+      "size": 12140,
+      "sha256": "77a5157af9c971f07043ecfbefa2a166bba8496e71f94e5e76aabc28bdccfe57",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/mind.png.import",
+      "size": 1038,
+      "sha256": "4330194cc46c5b749e87dc8ded913a11830a7e33b93d6f1c36c3557a7856b025",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/space.png",
+      "size": 12740,
+      "sha256": "5fae175e7550a936b9e23e941fdb0b62f34989d54b3bd3ed5e67942dfaa8536f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/space.png.import",
+      "size": 1041,
+      "sha256": "b7bf27a72884b32167e3b892263266f1cc248d782962a344dc1c74ffb62a4b27",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/spirit.png",
+      "size": 11235,
+      "sha256": "11b082132467bd100df3324c398408e6ffa145696fec30d2d553e24159187455",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/spirit.png.import",
+      "size": 1044,
+      "sha256": "a4dabddca205c7c5705db7776e175981b0f69cb96744ad2b34bb1fa2b1c898ab",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/water.png",
+      "size": 12662,
+      "sha256": "8459ee5b2a396f3d37d7920f022a2765a06be700bd95a48632bc44d73b77c97b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/water.png.import",
+      "size": 1041,
+      "sha256": "a95a9923e320f76fe2aa38b19ed4cd83bf85900d2d2ce031100b6622f1b2bdba",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/wood.png",
+      "size": 10492,
+      "sha256": "ea6ff32d8a755fcdb683dcd0c20112f55437746166b7161a756c6fb5ff3a4d9e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/badges/wood.png.import",
+      "size": 1037,
+      "sha256": "8a3f173b3e3f6c85329907090ddbca4c601f7dc15b4f60491600584b26125471",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/creation.png",
+      "size": 6254,
+      "sha256": "7246f2243a85d8772fd12f49a184f65758538b628b3f596220661be08105d3a1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/creation.png.import",
+      "size": 1047,
+      "sha256": "4d408a4fd930707be081684d1d9fda42b036cbfa72f76cf43ee20d0c01b0879c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/earth.png",
+      "size": 3705,
+      "sha256": "18a5ec0c2a0cda8cb89e221724f49e837aebba931de79a1152632741e2a7bb59",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/earth.png.import",
+      "size": 1039,
+      "sha256": "4e0871d3f62ee00f49f98ead93587b6b09d8d23e96250ffcdc888f49cedf7743",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/fire.png",
+      "size": 5066,
+      "sha256": "2b315b103f0ceb146313281a84f73bacaa88470540c2f9d73fb6f816df27034f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/fire.png.import",
+      "size": 1036,
+      "sha256": "f568dbfb031fde7b195c3e7ddbee0aac0788898bfc7c7f7c9af31e35e2d8ce5c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/guard.png",
+      "size": 5219,
+      "sha256": "7a808192a7242482345d46c658cc4b3c3fc3b2b656c0f79191139e2a2d2c8790",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/guard.png.import",
+      "size": 1039,
+      "sha256": "d26f3eae3bef6ef39d0b0b937df0d3a77f63e41c8e6df33ffb348d0742408aff",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/life.png",
+      "size": 5873,
+      "sha256": "6d39a371273d0058546a09583b645ea3d5b44c5baaec623c3e6379b4ef83fe98",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/life.png.import",
+      "size": 1036,
+      "sha256": "67e47b1451011337ccd5d1f12ea1a0878fbbb1e20e23948957aa6a71bf26ea97",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/lock.png",
+      "size": 3462,
+      "sha256": "0b4fb1cd706f7444fb3dc7f85d654e6c3c92ba1c274d29f4b7ee17619b3c4bfd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/lock.png.import",
+      "size": 1036,
+      "sha256": "6420943417875c9c2e48ac1834839b1a55e0a6052f7bef208770dd76b6d6bb84",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/metal.png",
+      "size": 7129,
+      "sha256": "037095dc84f628b0f7343407906306eefffb37c51781c798dc9674474815feba",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/metal.png.import",
+      "size": 1039,
+      "sha256": "b7f074cfca33a9f731b371b13c4893f6295477e86abc9e6583ec9f563fe2d886",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/mind.png",
+      "size": 5647,
+      "sha256": "00d28e6351474526c015ee906c5a7cd5b341a18c2daf94d443d60fed8df19b2b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/mind.png.import",
+      "size": 1035,
+      "sha256": "fba94da26ab25cff1779ac4369eb5c16836ba2d0a4ff301d534662a691a862f1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/space.png",
+      "size": 6632,
+      "sha256": "923a5d09b4cf2ef7efe436e669ecb93e098f47a35bfb5db6e2a078c67fe4bae0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/space.png.import",
+      "size": 1038,
+      "sha256": "56b3377dcdb954b5570bfcc406d744dda6485ea7a250f5f258190a59eaef9b2c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/spirit.png",
+      "size": 5023,
+      "sha256": "13e2afeeb75f4a80f10553a960b7d9d12954eed47bc312b8b755248726f98642",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/spirit.png.import",
+      "size": 1042,
+      "sha256": "959045dce242a837a08aa03005ff134ad2482511f7d9fdce87ca94886f02770f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/water.png",
+      "size": 6405,
+      "sha256": "af1126f0299b9896c019e0eb89e1f5eb0cfe10c1c60c83e18fab9331f07a908e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/water.png.import",
+      "size": 1039,
+      "sha256": "09d81d7f70b04447188b2144c8bc7b35c14eb13007a16d0ac124c9398b7a5157",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/wood.png",
+      "size": 4440,
+      "sha256": "e5decf01a948850de22e2ea7fc2f6454d822bc3780080e1d3b66bf1266a945a8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/dark/wood.png.import",
+      "size": 1036,
+      "sha256": "cd74640e12b1ade2d222ab8d25e40025d0df3d73d05179b06dd318bd19a23cd0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/world_map.jpg",
+      "size": 347813,
+      "sha256": "5626b146bceebfed3e083f4762a1aad5c6f50a5e17cadb1cddc5b377aab4a580",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/world_map.jpg.import",
+      "size": 1046,
+      "sha256": "05092bcacb8a75d921376ebc76b85c5d7591febba21d972daacc925baa8ffe32",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/earth_base.png",
+      "size": 13354,
+      "sha256": "1cfc39c8489b3b055de5a6eb6c6d8894166c152a26f6778785a99be80e1012b9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/earth_base.png.import",
+      "size": 1055,
+      "sha256": "66074e746241c0b8d63c79e6efc471ac7f5279fbe135a8eb9210b0d6561949bd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/earth_shards.png",
+      "size": 4310,
+      "sha256": "39d0b6b440e43b2e9a155e84063dfed8cee1ca1d64ac6c579a6a5db1a0aac150",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/earth_shards.png.import",
+      "size": 1062,
+      "sha256": "9a9442d22d651b57eacdb99d9888e987481de52614d6322e102b42b5d2c93ff8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_base.png",
+      "size": 17094,
+      "sha256": "96294a2edf66630d0c19e55a457a82d5be12b9ec57d6c4524526d16487f0e885",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_base.png.import",
+      "size": 1053,
+      "sha256": "bcf640fb36aea20ec76283dc39c76bb54d7a1f72c2fe50078f4b989465fbe058",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_embers.png",
+      "size": 6267,
+      "sha256": "8ba669c77b4085830d8998d23bb1ef2105ca3d299de84d37983f10dd1b5102f3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_embers.png.import",
+      "size": 1058,
+      "sha256": "8e236e081323b9aeb18bd43a838a2753be17f9d45476194150b25a6793f4ab0e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_swoosh.png",
+      "size": 12441,
+      "sha256": "728146730318c64d2243f3d8cc20310890e7fc1dfd51c55abed53f70828826ba",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/fire_swoosh.png.import",
+      "size": 1059,
+      "sha256": "0ab2aace3e0e88e2242b82ac7555e108943698bb6ad946c6ceb445e8b39a376c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_base.png",
+      "size": 16761,
+      "sha256": "15df6d3719954c17df7af8e2f983b121205765cb84d75e0a87079be9525cfcac",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_base.png.import",
+      "size": 1056,
+      "sha256": "0687228563cee979b8c94d39391bc46923b58d86c30bceb7dd5e1df15976aa9c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_coin.png",
+      "size": 4452,
+      "sha256": "a6260c1ccf42116715cc6bb160828b643321f0c95e1418a4a70c75d7dcfad440",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_coin.png.import",
+      "size": 1056,
+      "sha256": "6ebffe221f57dbff800b2d616d608cfcf8a8b3e1aecdbd8422d7f1b87ff08e4d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_sparkles.png",
+      "size": 3526,
+      "sha256": "3e3dd8c97e1ca79be0a52f3a298b7b139baa481b77ce2ba38471d5517b629d3d",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/metal_sparkles.png.import",
+      "size": 1067,
+      "sha256": "c1f88dcd14d864aa28ad0353efe04dd8d7e3798abaccb7065b85ded2253e3a18",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/water_base.png",
+      "size": 11431,
+      "sha256": "9708f2111bd431ab0aecb227d993f88c24d6f97ca99be5ce0c0178590de99e0c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/water_base.png.import",
+      "size": 1056,
+      "sha256": "8daf89716485afc41cba1fddbc944011f6f54560967a2a97c6c196225f681eac",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/water_splash.png",
+      "size": 23603,
+      "sha256": "54fa9c7a6e32da4e586b4f294d6708be88efe7825abddd9d04bf084929354b4c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/water_splash.png.import",
+      "size": 1062,
+      "sha256": "83213274fea560ec18ba965aebf6b466384ded59f0ea6190ea990213b3f78810",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_base.png",
+      "size": 13439,
+      "sha256": "13ee6f8624840d2bc3535ca03e5ed3e2d5b52882b10afadbaee2dbe6c9e20d8e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_base.png.import",
+      "size": 1052,
+      "sha256": "e1707f3b03c93d9532a333f6681fe0da3aa0f90983fcdf3d54279dc185192db3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_flower1.png",
+      "size": 3351,
+      "sha256": "308ccb57331757fea06827203fdd3be7bd7fe64d79d8c6659e53f773c672dc1b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_flower1.png.import",
+      "size": 1061,
+      "sha256": "2cb797a4aa4b4713f4d01c90b0f81f5f6d7ae9fa362c1b4ba5f28c0bfc720a9f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_flower2.png",
+      "size": 1774,
+      "sha256": "e009023962b1b8afbb3e811e4a92146a761c58c1620cdc872af4bf06672e7412",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_flower2.png.import",
+      "size": 1062,
+      "sha256": "621671c9fb4eb4b2ee6422ab3d67fcb4cb0347b714971da72f493a0a7548b738",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_full.png",
+      "size": 27256,
+      "sha256": "eeb96e1ba0f37f1e528917175cea2fae6cc9ddc98ab023c8894253bddca5aa27",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_full.png.import",
+      "size": 1053,
+      "sha256": "e5de40df8ebcfe46576dbbfc0f1fbc9d0f40e8e3d2d2a62e5f01b536dd953407",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf1.png",
+      "size": 3166,
+      "sha256": "08ce3a6213fe105ece60d83f34c72520614aced34291e1791cfde8910397dd0e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf1.png.import",
+      "size": 1056,
+      "sha256": "33fe87d0c36b9c9919d4538da4468645f3598a1c05ae522a06883ba64072dab6",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf2.png",
+      "size": 3226,
+      "sha256": "e2e77fd1084d58aa48810f29f864ee6bb5d49e2ec8e5caac37dc87d8201e328f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf2.png.import",
+      "size": 1056,
+      "sha256": "41a02625af0620c22e82b52ba02e52660285df52644afbc3fef2f78ac65346df",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf3.png",
+      "size": 1323,
+      "sha256": "33c89cd46d8021f6b6d1fd94ca8535837f2f057ee02a7bee78837ac73d9f268a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_leaf3.png.import",
+      "size": 1056,
+      "sha256": "de7553b632974e2dc24bf09fae03a85406079ed533909ab73aced4989cdd2f9f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_vine.png",
+      "size": 11973,
+      "sha256": "73a386a2ad22aabe2388a66050544300a36c21cd214b2e30b10d7e9d6e23096a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/assets/wuxing/wood_vine.png.import",
+      "size": 1053,
+      "sha256": "48eba3e64b63fed7dab470bad0da31b0c0262f31d4be59c31530b2550115a2a8",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_atlas_panel.gd",
+      "size": 48030,
+      "sha256": "ca561cb902770a84cf04f63144ef4bda825cf744500b61b7ffef07b005b18b13",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_atlas_panel.gd.uid",
+      "size": 19,
+      "sha256": "d8fa05b669ee389584ac8aaaf466a93d47eba2b7650165d7d50f146ceb1fa579",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_build_modal.gd",
+      "size": 21422,
+      "sha256": "ebb67a0bc4c7cba2bbc6ace0163a2f1fe53d40fa10a1b51f8df219991242f023",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_build_modal.gd.uid",
+      "size": 20,
+      "sha256": "fa5ae9b7af594e49d45574a7a20089052dfa6cf900fe4909651981c4282fb04b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_data.gd",
+      "size": 26256,
+      "sha256": "8a948f7a97141cb46bd7b6a08050c26190661ba4752c77d394313857968e915b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_data.gd.uid",
+      "size": 20,
+      "sha256": "7b46e4cbe07a289c4640a0593eb466a40076bc19421bc443f9d05b7572576e46",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_hud.gd",
+      "size": 18792,
+      "sha256": "faf3a2d9234f72de1bfff0ab25d85178de5b6b41660a0bccbb43727c5f2783eb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_hud.gd.uid",
+      "size": 20,
+      "sha256": "2d9ce349dfb67b7d323cc9aa795898fae101d9b1b54344b82168fa93700d7320",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_widgets.gd",
+      "size": 42167,
+      "sha256": "1adb7e5ecc54ce3b03be801ab5f600aa48f79163592635efe7ca8dc506f78bdb",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/ui/lingli_widgets.gd.uid",
+      "size": 20,
+      "sha256": "dd91ad312c63b85f686dd2297a6b8bd44840556537f1e8cdbccf3a4885f6aa1c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Valley.glb",
+      "size": 53514360,
+      "sha256": "0ebfc5fa0465a3a3350ee4511f690e6c1a1ac3d7d4bfd9eba786bd83f9792b0a",
+      "storage": "release"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Valley.glb.import",
+      "size": 1185,
+      "sha256": "1ac1cab88808183089d99188a4c43f31550d06ef39219fc46f58e6b738bc5a05",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/verge.json",
+      "size": 350,
+      "sha256": "96b0c11f0d36339131959b0d61c6639d9f24ee6dcc05cec6438f5ba0502b660e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/walk.gd",
+      "size": 36374,
+      "sha256": "ce600b47cc8ea2735288626a78b8faa757f35c1bcfd9f563dd1c4785361a4221",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/walk.gd.uid",
+      "size": 20,
+      "sha256": "caf17a26f9d440baf5faa25c5a3acfa90ade3e65d15e556e656e6c6e1efca406",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/walls.json",
+      "size": 68740,
+      "sha256": "101f6a16faed848892b024284d9aca48a69f2edca677d7089a281066308a4609",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/water.gdshader",
+      "size": 2459,
+      "sha256": "89ebf0249120dd8cb06adf606d794a13f785fa5c2bd5a50e07f14612c30d6123",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/water.gdshader.uid",
+      "size": 20,
+      "sha256": "9896d39deb75573b5843b5ff9d5357d52cb5b06f607884e751aed3977dc336fc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/waymark.gd",
+      "size": 17845,
+      "sha256": "58e0e3a71ef73603c1fe230808a3eb683f79fc9ec9e33f492da510ee96a6e964",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/waymark.gd.uid",
+      "size": 19,
+      "sha256": "d4f184f6d88495c587b0147cca0830554363a88b84b6de78d8386b9e66af8a57",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/waymark.gdshader",
+      "size": 1316,
+      "sha256": "121717615483bd20c8f6cd4a9ef0e3ac0a115acf9791dcdb1a296318d79cf354",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/waymark.gdshader.uid",
+      "size": 19,
+      "sha256": "985b283d1090db3983813c2b5da42466edb4f88cde01b0588f86b9d88e44cec7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/weathering.gdshader",
+      "size": 905,
+      "sha256": "6ceeaf7309e5590121f7b287a8d52ca680217ebbbb699a253bf98343254bafe3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/weathering.gdshader.uid",
+      "size": 20,
+      "sha256": "bef667eeae18952d4cf09f1891965b3dd0357370b35b73a7b3baaedd1e438ba0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west.gd",
+      "size": 25219,
+      "sha256": "a81d7a74a2b00fdb2d8db835f77de9388f3b9e6bf0343747f23b4ace1145063a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west.gd.uid",
+      "size": 20,
+      "sha256": "6d029aefbe0a57e288fe1ddcef22ae08d1e20227c54aa9635418457c234f4f08",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_cliff.gdshader",
+      "size": 6542,
+      "sha256": "b89eebf2b54d9ee843df65043d481a9c09b3ac7649c30ba3981111fc7fb290bd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_cliff.gdshader.uid",
+      "size": 20,
+      "sha256": "3a312cbc62fb7479e1c9713f2bd7f3d6f0423fa69423d130db75bf04f578df36",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_falls.gdshader",
+      "size": 1868,
+      "sha256": "0d4f12b3adca9573f1a6b911871c2f774e88c89bd363b65de4d88d950eecf485",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_falls.gdshader.uid",
+      "size": 20,
+      "sha256": "c95eb79d93b8b6828c59e1e7f203ff90a720fa9d0474ba6ab23227c562669b08",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_river.gdshader",
+      "size": 2076,
+      "sha256": "03cd8b134174faa694a5f2d463e89e1bd8f9eb804d77c84fc9f55ab9b0458cb1",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_river.gdshader.uid",
+      "size": 20,
+      "sha256": "3dc79ebba3b69f4da4007d172f61bb1eba7c36a69c80e03210a31325dd97f86e",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_albedo.png",
+      "size": 786320,
+      "sha256": "e07aef37c6145800a88adf456c123b005600922628c5ee63cf4441d3db1d14ba",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_albedo.png.import",
+      "size": 1057,
+      "sha256": "b72b212744711be52808c4264deff8298782a4f0bfc6493abd33ce26cec86337",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_arm.png",
+      "size": 561602,
+      "sha256": "daecf13f31c74cd2e135a82ce93733eb752ee922aa7d4c8be8fac67f7dd14126",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_arm.png.import",
+      "size": 1048,
+      "sha256": "23ba0cae44441cd9d7bd8fff0d2f24c4c5f599cbfbd3d6c1194369a73bba57d9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_normal.png",
+      "size": 1575328,
+      "sha256": "1149f2a80b9681b2e422bc5dbf93bf9b0e285d0e93756fedeb964b66b59eb091",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_rock_normal.png.import",
+      "size": 1056,
+      "sha256": "4fb2ab3214e5649c278527f0ce87de0866fc1897572cfaca9b488cb39ef1bf79",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_spray.gdshader",
+      "size": 1299,
+      "sha256": "87c83189af51cbffe1277df3f3e76309be23c71e401f3f0e6234188666d587a7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/west_spray.gdshader.uid",
+      "size": 19,
+      "sha256": "bfecce6afd274421e4a09df59b012dd892914ca54413af8153d49b75d38a5ea2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder0.glb",
+      "size": 21696,
+      "sha256": "19994d43b238dce78ab05cc8051136aca4f316970cc382f98b41c860e97cec51",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder0.glb.import",
+      "size": 1203,
+      "sha256": "e6490b180da67ec1716318d34c3cfafecb35c216496630d2128eafeed97516c3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder1.glb",
+      "size": 21960,
+      "sha256": "ca20953abc456c2855fc6d412b6d0dd3b02ccca3ec81a9718d7f13f427952773",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder1.glb.import",
+      "size": 1203,
+      "sha256": "9ab1ca7d2a7986129c96939036d4e383dbdaf36c3fb9cdb26ea7712cdc76c3b0",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder2.glb",
+      "size": 19188,
+      "sha256": "9ddbf271cdc5ad28b44d62b99fb7d87fd0ad0f79b01a200491cd4b7cc12a37f2",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder2.glb.import",
+      "size": 1203,
+      "sha256": "4cc5047d32de96db659686930f1aa45624c27bc8c2bcd85630ff4a8ab355eb53",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder3.glb",
+      "size": 20772,
+      "sha256": "4b9b9c2019014e8c4d731ab1fcce1552e943f61c49c9332fd724a90990f72740",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestBoulder3.glb.import",
+      "size": 1203,
+      "sha256": "4bee1789b8cd87399e706e7dc6609a51a2cfa691768473d537fe77b93e3a4228",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff0.glb",
+      "size": 34452,
+      "sha256": "d7eb4c34468aae400b1bb616f3f732ed7b0920d019c49d6f76058bd8c8ae1b87",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff0.glb.import",
+      "size": 1196,
+      "sha256": "82b07ce2a3ff1c5b8060f4ec0dea2870b9055b90a21663d4684cf9bb4fdc61b9",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff1.glb",
+      "size": 33968,
+      "sha256": "3c3ac0a4d47906cfe89e7f75d0f4e0906eca2ec969b3cdd6179348e1eb8bcb12",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff1.glb.import",
+      "size": 1197,
+      "sha256": "8242976cbefaf500fd2674ee9d488bbcca90eb285e926ce8914e44af3d5611c7",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff2.glb",
+      "size": 36240,
+      "sha256": "9c9e8c9142ca88b5a251c075f4116a3bd474f233c978dbd4ff89e1498864cc6b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff2.glb.import",
+      "size": 1197,
+      "sha256": "6ad4a59b56a84579190baee4cf6fa6338cf35284e4c8ff6c6297fabd0c8a01b3",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff3.glb",
+      "size": 32272,
+      "sha256": "11782f3ed288ffe1d530589f38592af4e0c2906513a1a1ecbe6a4f7381270479",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff3.glb.import",
+      "size": 1197,
+      "sha256": "007cbabeccd46e5e7b923fa283fd967db8217284b424c8eed207fb304b8a8c93",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff4.glb",
+      "size": 33308,
+      "sha256": "4c713c27051652a80ee06591c25d393e9e84200c6649facd83d65b5d8f58fe32",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff4.glb.import",
+      "size": 1196,
+      "sha256": "d83bbe03029536120b75b53b875d098e90510564cea3750b26b8ef327cf51384",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff5.glb",
+      "size": 36472,
+      "sha256": "1745dc77c7c3c8e51e8080eec552a1aa601d152711ed7ed9412a5a2d1145af3c",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WestCliff5.glb.import",
+      "size": 1197,
+      "sha256": "317b35303f59261b54d3dd4088073443ee3a734e1331b39c29135a49a0e8cf2b",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/windarch.gdshader",
+      "size": 826,
+      "sha256": "42ed7451deb46f7cebeb327581362a0adbaff3c47effb5bfaf9a88ecdf664ef5",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/windarch.gdshader.uid",
+      "size": 20,
+      "sha256": "ab31306533c1bc17f32115d75bd2a0408dbae84dbe466013af2b231303246acc",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Windarch.glb",
+      "size": 552436,
+      "sha256": "2599a8ba3e395117adf5ee6d577c514aa4113130e4c7a83c1e6b4ab410a47acd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Windarch.glb.import",
+      "size": 1191,
+      "sha256": "2481275c6ab5b5ce6529bc51094c5b3de794997194fa3352fa301fc782ba5e4f",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WindFir.glb",
+      "size": 829652,
+      "sha256": "f2bf205c579a2d230bfc5a0fbec3d0f73ff59c71a8d2589057d1b09bc20f3acd",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/WindFir.glb.import",
+      "size": 1187,
+      "sha256": "53097670e4aa9afdc5ef8b14044878b5bb7d1ef319c0862e1f8d85a9329612ea",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Wolf.glb",
+      "size": 205620,
+      "sha256": "4b4c4fed0607adff3c16c3ffc20b0e6b08d9c59a66d56c0a713e28c8c30c1489",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/Wolf.glb.import",
+      "size": 1179,
+      "sha256": "bdb0c7a3d069555018872f59e96eaa0926c9025d75cad34fb1099dd67a691020",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/woodfar.gdshader",
+      "size": 1468,
+      "sha256": "c335256d1353d1fb5ffb03929816e957bc92fdc708dd58043bae3e236f3df42a",
+      "storage": "git"
+    },
+    {
+      "path": "outputs/Hamlet/Walk/woodfar.gdshader.uid",
+      "size": 20,
+      "sha256": "8ebbe6da12a97d420d71c03f2c9e98d51556f47533201b2d272d364a7dd7e654",
+      "storage": "git"
+    }
+  ]
+}

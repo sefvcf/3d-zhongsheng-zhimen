@@ -1,0 +1,8 @@
+Historical snow-route run; fixed simulation time, not realtime FPS.
+
+ROUTE saddle_ascent points=204 horizontal_m=608.76 air_frames=0 physics_frames=5852 max_step_y=0.02 max_air_streak=0 max_support_gap_m=0.0
+ROUTE saddle_descent points=204 horizontal_m=608.76 air_frames=0 physics_frames=5491 max_step_y=0.027 max_air_streak=0 max_support_gap_m=0.0
+RELIEF changed_grid=818 max_abs_m=34.7266693115234 road_vertices_changed=0 outside_patch_changed=0
+CORRIDOR samples=1010 width_m=12 max_delta_original=0.0 ray_obstructions=0 max_collision_delta_m=0.00005115180585
+TALUS colliders=54 exposed_top_hits=54 locations=3
+FIELDS samples=10056 blocked=0 max_delta=0.0

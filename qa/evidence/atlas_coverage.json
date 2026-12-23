@@ -1,0 +1,22 @@
+{
+  "meters": 5000,
+  "bounds_x_d": [
+    -2500,
+    -1702,
+    2500,
+    3298
+  ],
+  "north": "up / increasing d=-z",
+  "tile_count": 25,
+  "pixels": [
+    5120,
+    5120
+  ],
+  "m_per_pixel": 0.9765625,
+  "overlap_source_pixels": 64,
+  "mean_overlap_delta": 3.106,
+  "reference_luminance_correlation": 0.99109,
+  "covered_registered_sites": 8,
+  "covered_reserved_fields": 8,
+  "input_assets": "March.tscn full world including SnowPass and MapPass"
+}

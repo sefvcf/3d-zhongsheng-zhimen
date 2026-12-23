@@ -1,0 +1,99 @@
+Filtered scene test assertions only.
+
+PASS Main real local live runtime
+PASS Main initially not in test
+PASS Main defaults all disabled
+PASS baseline checkpoint succeeds
+PASS valid role baseline
+PASS valid UI baseline
+PASS Main enter test
+PASS Main save gate engaged
+PASS Main real gameplay flags (all arts only in March)
+PASS Main actual local enemy attack immune
+PASS Main ordinary local attack applies
+PASS Main local enemy/player cooldown reset
+PASS Main actual dodge consumes no stamina
+PASS Main actual running consumes no stamina
+PASS Main real refill
+PASS Main UI save suppressed
+PASS Main periodic role checkpoint suppressed
+PASS Main pause manual save suppressed
+PASS Main test gate cleared
+PASS Main exact resource restoration
+PASS Main position restored
+PASS Main inventory and UI restored
+PASS Main test exit doesn't rewrite prior saves
+PASS Main verified
+PASS scene transition clears HUD save gate
+PASS scene transition leaves prior active test saves unchanged
+PASS March real local live runtime
+PASS March initially not in test
+PASS March defaults all disabled
+PASS baseline checkpoint succeeds
+PASS valid role baseline
+PASS valid UI baseline
+PASS March enter test
+PASS March save gate engaged
+PASS March real gameplay flags (all arts only in March)
+PASS March genuine take_hit ignores damage
+PASS March ordinary hit applies when disabled
+PASS March actual cast while spirit insufficient
+PASS March real ability cooldown reset
+PASS March overheat reset
+PASS March temporarily unlocked metal
+PASS March temporarily unlocked wood
+PASS March temporarily unlocked water
+PASS March temporarily unlocked fire
+PASS March temporarily unlocked earth
+PASS March temporarily unlocked spirit
+PASS March temporarily unlocked space
+PASS March temporarily unlocked life
+PASS March temporarily unlocked mind
+PASS March temporarily unlocked guard
+PASS March temporarily unlocked creation
+PASS March actual dodge consumes no stamina
+PASS March actual running consumes no stamina
+PASS March actual blade resource path
+PASS March real refill
+PASS March UI save suppressed
+PASS March periodic role checkpoint suppressed
+PASS March pause manual save suppressed
+PASS March test gate cleared
+PASS March exact resource restoration
+PASS March position restored
+PASS March inventory and UI restored
+PASS March test exit doesn't rewrite prior saves
+PASS March real local live runtime
+PASS March initially not in test
+PASS March defaults all disabled
+PASS baseline checkpoint succeeds
+PASS valid role baseline
+PASS valid UI baseline
+PASS March enter test
+PASS March save gate engaged
+PASS March real gameplay flags (all arts only in March)
+PASS March genuine take_hit ignores damage
+PASS March ordinary hit applies when disabled
+PASS March actual cast while spirit insufficient
+PASS March real ability cooldown reset
+PASS March overheat reset
+PASS March temporarily unlocked metal
+PASS March temporarily unlocked wood
+PASS March temporarily unlocked water
+PASS March temporarily unlocked fire
+PASS March temporarily unlocked earth
+PASS March temporarily unlocked spirit
+PASS March temporarily unlocked space
+PASS March temporarily unlocked life
+PASS March temporarily unlocked mind
+PASS March temporarily unlocked guard
+PASS March temporarily unlocked creation
+PASS March actual dodge consumes no stamina
+PASS March actual running consumes no stamina
+PASS March actual blade resource path
+PASS March real refill
+PASS March UI save suppressed
+PASS March periodic role checkpoint suppressed
+PASS March pause manual save suppressed
+
+All listed assertions passed. Engine later failed with OOM during shutdown; independent QA file byte comparison after shutdown matched the expected synthetic baseline. Do not interpret this as a successful normal exit or direct release UI test.

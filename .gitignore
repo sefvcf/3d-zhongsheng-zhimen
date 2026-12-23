@@ -1,0 +1,28 @@
+# Generated and local-only
+.godot/
+.import/
+*.tmp
+*.log
+*.bak
+*.blend1
+__pycache__/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.exe
+*.pck
+# Large, immutable originals are restored from the private release by tools/restore_assets.py.
+/outputs/Hamlet/Walk/Dwellings.glb
+/outputs/Hamlet/Walk/PineCourt.glb
+/outputs/Hamlet/Walk/PineFloors.glb
+/outputs/Hamlet/Walk/PineFloorsFront.glb
+/outputs/Hamlet/Walk/Quarter.glb
+/outputs/Hamlet/Walk/Range.glb
+/outputs/Hamlet/Walk/RedDunes.glb
+/outputs/Hamlet/Walk/Riverside.glb
+/outputs/Hamlet/Walk/SunFloors.glb
+/outputs/Hamlet/Walk/Valley.glb
