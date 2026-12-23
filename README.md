@@ -9,9 +9,9 @@
 - [Windows 构建、导出与验收](docs/build-windows.md)
 
 ## 下载与恢复
-- **只想玩：** 在 [私有发行页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23) 下载 `qinglan-windows-x64.exe`（Windows 64 位；内嵌游戏数据）。不需要安装 Godot。
+- **只想玩：** 在 [私有发行页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23) 按「玩游戏」说明下载经过校验的当前版 EXE（Windows 64 位；内嵌游戏数据）。不需要安装 Godot。
 - **开发工程：** 克隆本仓库并运行以下还原命令。10 个大型源模型随同一私有 Release 归档，不占 Git LFS 配额；它们不是可略过的缓存。脚本会检查 475 个原工程文件的大小和 SHA-256，拒绝覆盖现有的不同版本。
-- [运行文件校验清单](manifests/runtime-files.json) · [测试证据](qa/README.md) · [资产与权利说明](docs/asset-rights.md)
+- [运行文件校验清单](manifests/runtime-files.json) · [测试证据](qa/README.md) · [当前版交付与校验](docs/current-version.md) · [资产与权利说明](docs/asset-rights.md)
   
 ```powershell
 gh auth login   # 若已经用有访问权的 GitHub 账号登录，可跳过
