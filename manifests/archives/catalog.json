@@ -67,7 +67,15 @@
       "qinglan-windows-x64.exe.part008"
     ],
     "recovery_manifest": "CurrentExe-SplitManifest.json",
-    "recovery_tool": "Restore-CurrentExe.py"
+    "recovery_tool": "Restore-CurrentExe.py",
+    "direct": {
+      "file": "Zhongsheng-Zhimen-Windows-x64.exe",
+      "asset_id": 932708953,
+      "size": 781721032,
+      "sha256": "ec62a93f73eb9cba6f985ea697424eeddd93d23fe65e0eb5dabd9874904f938b",
+      "category": "playable-windows-direct",
+      "same_bytes_as_split": true
+    }
   },
   "withheld": [
     {
@@ -89,5 +97,28 @@
   "media_download_catalog": "manifests/archives/download-catalog.json",
   "media_history_catalog": "manifests/archives/media/MapMediaCatalog.json",
   "media_verified_indexed_assets": 189,
-  "media_verified_indexed_bytes": 14194727097
+  "media_verified_indexed_bytes": 14194727097,
+  "download_catalog_latest": {
+    "file": "Download-Catalog-Latest.json",
+    "release": "snapshot-2026-12-23",
+    "asset_id": 932727339,
+    "sha256": "85fc64710e896728f64fd44489ffe63eb6fb3c503ccc5699bdf413e30a93b232",
+    "indexed_assets": 207
+  },
+  "verified_release_totals": {
+    "snapshot-2026-12-23": {
+      "files": 16,
+      "bytes": 2367335787
+    },
+    "archive-2026-12-24": {
+      "files": 2,
+      "bytes": 4345431
+    },
+    "media-history-2026-12-24": {
+      "files": 190,
+      "bytes": 14194787343
+    }
+  },
+  "all_verified_release_assets": 208,
+  "all_verified_release_bytes": 16566468561
 }

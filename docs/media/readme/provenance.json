@@ -1,0 +1,62 @@
+[
+  {
+    "file": "docs/media/readme/wetland.jpg",
+    "original_project_path": "outputs/World25/MapPass/Wet_live.jpg",
+    "caption": "湿地林地真实玩家走查画面",
+    "sha256": "6c59288f312b415b6bbf873c9cc0ad4bb01868311f9941e3be1eadcf67204f2f",
+    "size": 779515,
+    "width": 1920,
+    "height": 1080,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  },
+  {
+    "file": "docs/media/readme/windmill.jpg",
+    "original_project_path": "outputs/World25/MapPass/Mill_live.jpg",
+    "caption": "磨坊农田真实玩家走查画面",
+    "sha256": "0902c936c128344afdd6fac116d67210155b97e9c9baec2fba842f7828e30ec2",
+    "size": 419575,
+    "width": 1920,
+    "height": 1080,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  },
+  {
+    "file": "docs/media/readme/western-route.jpg",
+    "original_project_path": "outputs/World25/MapPass/West_live.jpg",
+    "caption": "西部地图路径真实走查画面",
+    "sha256": "e6e5d87a6032ef332df746415df202bd1c906f0d38bd6b4f2f46c2fd98685d62",
+    "size": 571984,
+    "width": 1920,
+    "height": 1080,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  },
+  {
+    "file": "docs/media/readme/snow-ridge.jpg",
+    "original_project_path": "outputs/World25/SnowPass/Crest_live.jpg",
+    "caption": "北部雪山山脊真实走查画面",
+    "sha256": "5208fa897eda1f7545c5d81af77242dfb5871ac394985310c65414c7cd724e11",
+    "size": 595564,
+    "width": 1920,
+    "height": 1080,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  },
+  {
+    "file": "docs/media/readme/pine-town.jpg",
+    "original_project_path": "outputs/World25/AtlasRender/Views/PineTown.jpg",
+    "caption": "青松城实际引擎导览画面",
+    "sha256": "f481ad043edc687d9d8a6dccdef7a99e4f08ff936c5b5611b405ad4b1c740f50",
+    "size": 659629,
+    "width": 1600,
+    "height": 900,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  },
+  {
+    "file": "docs/media/readme/sun-town.jpg",
+    "original_project_path": "outputs/World25/AtlasRender/Views/SunTown.jpg",
+    "caption": "赤沙城实际引擎导览画面",
+    "sha256": "a6e70131de1329688094633137e01811c3d2ff31a236de70561ed98c42363eea",
+    "size": 623964,
+    "width": 1600,
+    "height": 900,
+    "note": "Byte-identical project screenshot already in public media archive; no reconstruction or generated visual."
+  }
+]

@@ -4,15 +4,17 @@
 
 ## 1. 版本与下载
 
-- [正式 Windows 下载页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23)：固定源提交 `6d5fd2de50f5f925e0ee2e1e9d691c12289216ad`；游戏完整合并 EXE 为 781,721,032 字节，SHA-256 `ec62a93f73eb9cba6f985ea697424eeddd93d23fe65e0eb5dabd9874904f938b`。
+- [正式 Windows 下载页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23)：优先[直接下载完整 EXE](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/download/snapshot-2026-12-23/Zhongsheng-Zhimen-Windows-x64.exe)，无需合并；固定源提交 `6d5fd2de50f5f925e0ee2e1e9d691c12289216ad`；游戏完整合并 EXE 为 781,721,032 字节，SHA-256 `ec62a93f73eb9cba6f985ea697424eeddd93d23fe65e0eb5dabd9874904f938b`。
 - main 保存与正式版一致的运行工程及最新分类文档。原始标签不移动。
 - [最近开发源码分支](https://github.com/sefvcf/3d-zhongsheng-zhimen/tree/development-2026-12-24)，提交 `09fcd2d1a85c7fb17b4cf3c3f942e17f02492a46`。475 文件均实际恢复及再次哈希验证；其中只有六个脚本与正式打包版不同。不是已重新导出的 EXE。
 - [分类补充归档页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/archive-2026-12-24)，只供项目归档，不是最新的可玩版本。
 - [机器可读总清单](../../manifests/archives/catalog.json) 列出了每包真实 GitHub 文件名、资产 ID、SHA 和大小；分片详细清单为正式发行附件。每份历史归档均包含或附有逐文件表。
 
-## 2. 恢复可玩版本
+## 2. 获取可玩版本
 
-下载正式发行页中的 EXE 八片及 `CurrentExe-SplitManifest.json`、`Restore-CurrentExe.py`，在文件所在目录：
+**首选：[直接下载完整 Windows x64 EXE](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/download/snapshot-2026-12-23/Zhongsheng-Zhimen-Windows-x64.exe)。** 下载后在 PowerShell 用 Get-FileHash -Algorithm SHA256 -LiteralPath .\Zhongsheng-Zhimen-Windows-x64.exe 对照第1节完整文件摘要；无需 Godot/Python/PCK。
+
+**分片备选：** 如果直接下载失败，下载正式发行页中的 EXE 八片及 `CurrentExe-SplitManifest.json`、`Restore-CurrentExe.py`，在文件所在目录：
 
 ```powershell
 python Restore-CurrentExe.py --verify-only
@@ -97,3 +99,5 @@ python tools/restore_development_tools.py --archive "D:\Downloads\Qinglan\catego
 保留原始独立来源未核实的概念图 outputs/Qinglan.png（3,921,475 B）和外部原型，不新增公开私人存档、凭据、本机路径、原始网络日志、安装缓存、冗余中间帧。18张仅图片元数据涉及隐私的地图图已经无损剥除元数据并留存像素等同副本。详见[逐成员地图目录](../../manifests/archives/media/MapMediaCatalog.json)的精确排除和同SHA引用。早期区域大ZIP的损坏容器不直接发布；从有用原始成员重建分类小ZIP。
 
 用户可使用下载清单一次选择多类，核验总字节及SHA，无需重复取旧版本数据。所有历史源只用于独立项目比对，禁止覆盖当前工程；仓库可见不等于授予所有素材再分发许可。
+
+[最新按类别下载总清单](../../manifests/archives/download-catalog.json) 追加完整单EXE（playable-windows-direct），原 playable-windows 仍为8分片备选。最新清单共207条索引，连最新清单自身三个发行共208件有效附件，旧时点清单不被替换。

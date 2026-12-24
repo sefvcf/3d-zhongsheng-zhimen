@@ -1641,8 +1641,25 @@
       "sha256": "f8269909ddff9298495565b032ab449ae7212e33d5ae2986f90bfc1392aa7b67",
       "release": "media-history-2026-12-24",
       "id": 932631905
+    },
+    {
+      "category": "playable-windows-direct",
+      "name": "Zhongsheng-Zhimen-Windows-x64.exe",
+      "release": "snapshot-2026-12-23",
+      "size": 781721032,
+      "sha256": "ec62a93f73eb9cba6f985ea697424eeddd93d23fe65e0eb5dabd9874904f938b",
+      "id": 932708953
+    },
+    {
+      "category": "media-manifests",
+      "name": "Download-Catalog.json",
+      "release": "media-history-2026-12-24",
+      "size": 60246,
+      "sha256": "cb0574b1c082734a70aa9915f485ad05a12172700f34e0c7787f6b4d9c4d3a97",
+      "id": 932632852
     }
   ],
   "media_release": "media-history-2026-12-24",
-  "note": "All listed assets state=uploaded and verified GitHub SHA256 vs local reviewed manifest. The download catalogue itself is omitted to avoid recursive self-hash."
+  "catalog_updated": "2026-12-24 (complete official EXE added, original eight split items retained)",
+  "note": "All 207 listed assets are uploaded and size/SHA verified; current Download-Catalog-Latest.json itself excluded to avoid recursive self-hash. Previous historical Download-Catalog.json retained as earlier snapshot. playable-windows-direct is complete standalone EXE; playable-windows is optional split fallback."
 }

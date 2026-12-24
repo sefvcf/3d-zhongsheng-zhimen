@@ -10,23 +10,24 @@
 
 ## 推荐：按类别自动下载并逐文件校验
 
-从媒体发行页下载 `Fetch-ProjectArchives.py` 与 `Download-Catalog.json` 到任意目录，安装或使用已有 Python 3.9+。终端在这两个文件所在目录：
+从[媒体发行页下载 Fetch-ProjectArchives.py](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/download/media-history-2026-12-24/Fetch-ProjectArchives.py) 与[正式发行页下载最新 Download-Catalog-Latest.json](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/download/snapshot-2026-12-23/Download-Catalog-Latest.json)，放同一目录，使用 Python 3.9+。媒体发行原 Download-Catalog.json 是旧时点快照，继续保留。终端在这两个文件所在目录：
 
 ```powershell
-python Fetch-ProjectArchives.py --catalog Download-Catalog.json
+python Fetch-ProjectArchives.py --catalog Download-Catalog-Latest.json
 ```
 
 先列出可选分类和精确总字节，不会下载。选择需要的分类，例如：
 
 ```powershell
-python Fetch-ProjectArchives.py --catalog Download-Catalog.json --category atlas470 --dest "D:\Qinglan-History\Atlas470"
+python Fetch-ProjectArchives.py --catalog Download-Catalog-Latest.json --category atlas470 --dest "D:\Qinglan-History\Atlas470"
 ```
 
 断点中断时重跑同一个命令即可。已在目标中且 SHA 一致的文件跳过；不同文件不覆盖。下载工具会验证每个文件字节数与服务器已核验摘要。若只需核验已有目录，添加 `--verify-only`。大体积影像不要一次全选，先确认磁盘空间。
 
 | 分类代码 | 含义 |
 |---|---|
-| playable-windows | 12/23正式版 EXE 八个分片和恢复附件 |
+| playable-windows-direct | 12/23同一正式版单个完整 EXE（推荐，无需合并） |
+| playable-windows | 正式版八片及恢复附件（仅备用） |
 | runtime-models | 10个大GLB完整源模型包，正式/后续开发共同使用 |
 | art-source | 既有历史美术建造源档 |
 | gameplay-source-stills | 既有早期玩法源码与静态图 |
@@ -73,7 +74,7 @@ python Restore-Qinglan470.py
 [MapVideoPartsManifest.json](../../manifests/archives/media/MapVideoPartsManifest.json) 列34部地图实机视频、原相对路径、完整原文件字节和SHA、82分片或单文件附件。
 [MapArchivePartsManifest.json](../../manifests/archives/media/MapArchivePartsManifest.json) 列4个旧图像档（23分片，共1,976,562,424 B），含前后对照及三个独有未成片序列共2400帧。
 
-先把 `media-manifests` 恢复工具、清单与相关分类一起下载到**同一个**目录，例如 `python Fetch-ProjectArchives.py --catalog Download-Catalog.json --category media-manifests --category world25-videos --dest "D:\Qinglan-History\World25"`，切换到该目录再运行以下示例。例：单独恢复一部小视频：
+先把 `media-manifests` 恢复工具、清单与相关分类一起下载到**同一个**目录，例如 `python Fetch-ProjectArchives.py --catalog Download-Catalog-Latest.json --category media-manifests --category world25-videos --dest "D:\Qinglan-History\World25"`，切换到该目录再运行以下示例。例：单独恢复一部小视频：
 
 ```powershell
 python Restore-MapMedia.py --manifest MapVideoPartsManifest.json --parts-dir . --list
@@ -90,8 +91,8 @@ python Restore-MapMedia.py --manifest MapVideoPartsManifest.json --parts-dir . -
 选择已下载的一个ZIP，例如：
 
 ```powershell
-python Restore-MapStills.py --catalog Download-Catalog.json --archive-dir . --asset map-stills-world25-001.zip --verify-only
-python Restore-MapStills.py --catalog Download-Catalog.json --archive-dir . --asset map-stills-world25-001.zip --dest "D:\Qinglan-History\Restored"
+python Restore-MapStills.py --catalog Download-Catalog-Latest.json --archive-dir . --asset map-stills-world25-001.zip --verify-only
+python Restore-MapStills.py --catalog Download-Catalog-Latest.json --archive-dir . --asset map-stills-world25-001.zip --dest "D:\Qinglan-History\Restored"
 ```
 
 支持重复传入 --asset；如整个分类已下载，可按 `--list` 找到精确ZIP名。在本机已对第1包重建并恢复66个图像路径、每项SHA完全一致。所有后续ZIP也由上传前逐成员校验、服务器摘要验证。旧的损坏大区域ZIP不作为附件直接传播，已从仍存在的有效原始图像/归档成员按新小ZIP重建同类历史素材。
@@ -116,6 +117,6 @@ python Restore-MapStills.py --catalog Download-Catalog.json --archive-dir . --as
 
 1. **确定版本。** 若复现上一个可玩版，固定标签 snapshot-2026-12-23；若继续本机12月24日源码，切换 development-2026-12-24。两者6个脚本不同，不把旧成片当当前功能。
 2. **理解项目。** 先读仓库 docs/handoff.md、开发分支 docs/development-2026-12-24.md 和 qa/README.md。运行工程固定 outputs/Hamlet/Walk，入口 Boot.tscn。世界25km²，分区和预留场地以现行设计说明为准。
-3. **先还原最小运行工程。** 只下载 runtime-models，用工具恢复10个大GLB并核验475项。官方Godot4.8导入并隔离测试档运行。需要可玩程序时选 playable-windows，不必下载十余GB历史。
+3. **先还原最小运行工程。** 只下载 runtime-models，用工具恢复10个大GLB并核验475项。官方Godot4.8导入并隔离测试档运行。需要可玩程序时首选 playable-windows-direct，不必下载十余GB历史。
 4. **按当前任务取历史资料。** 地图施工先取 procedural-map-history，视觉参考按 World25/Hamlet 的视频或图包，角色/美术查看 art-source/既有玩法档，开发过程查看 development-tools/historical-geometry。先验证SHA，在工程外的新目录还原；不要一键运行历史脚本或覆盖其他人的新分支。
 5. **用实际游戏验证。** 从正常入口复测相关场景、碰撞、反馈和真实运行性能，再写变更记录；历史验收、原地图图册与源哈希不等同现版本新构建或全稳定性测试。禁止把单机开发者模式视为联机生产能力。保持真实存档、用户配置、凭据与缓存不进入版本库。
