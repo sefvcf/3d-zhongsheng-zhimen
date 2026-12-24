@@ -1,54 +1,56 @@
 # 3D 众生之门 · Qinglan
 
-一个基于 Godot 4.8 的三维开放世界地图与单机玩法原型。项目保留 25 km² 实际可行走原野、两座城、森林、湿地、沙地、湖盆、峡谷及北部雪山等地形。目前为开发中版本，不代表正式联网游戏或多人容量已经完成。
+基于 Godot 4.8 的 25 km² 三维开放世界开发项目。这里汇集可玩 Windows 版、源工程、地图及程序化生成资料、美术与玩法迭代历史、开发设计和验收记录。**开发中版本不代表所有功能或多人服务已经完成。**
 
 ![25 平方公里实景地图（北朝上）](docs/media/world-map-5120.jpg)
 
-- [完整分区实景图册（PDF，19 页）](docs/media/world-atlas.pdf)
-- [项目结构、地图与后续开发交接](docs/handoff.md)
-- [Windows 构建、导出与验收](docs/build-windows.md)
+[19 页实景地图图册](docs/media/world-atlas.pdf) · [AI/开发者交接](docs/handoff.md) · [构建与验收](docs/build-windows.md) · [完整分类清单及恢复指南](docs/archives/index.md)
 
-## 下载与恢复
-- **只想玩：** 在 [私有发行页](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23) 按「玩游戏」说明下载经过校验的当前版 EXE（Windows 64 位；内嵌游戏数据）。不需要安装 Godot。
-- **开发工程：** 克隆本仓库并运行以下还原命令。10 个大型源模型随同一私有 Release 归档，不占 Git LFS 配额；它们不是可略过的缓存。脚本会检查 475 个原工程文件的大小和 SHA-256，拒绝覆盖现有的不同版本。
-- [运行文件校验清单](manifests/runtime-files.json) · [测试证据](qa/README.md) · [当前版交付与校验](docs/current-version.md) · [资产与权利说明](docs/asset-rights.md)
-  
+## 选版本
+
+| 使用目的 | 入口 | 状态 |
+|---|---|---|
+| 下载游戏直接玩 | [2026-12-23 Windows x64 正式版](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/snapshot-2026-12-23) | 已导出；8片按 SHA 校验合并为桌面正式 EXE |
+| 修改已打包版本 | [2026-12-23 源码标签](https://github.com/sefvcf/3d-zhongsheng-zhimen/tree/snapshot-2026-12-23) | 475项原运行文件，可复原 |
+| 接手最近开发 | [development-2026-12-24](https://github.com/sefvcf/3d-zhongsheng-zhimen/tree/development-2026-12-24) | 后续6个脚本迭代，475项源文件恢复校验；无新 EXE 或完整新版运行回归 |
+| 下载分类补充历史资料 | [2026-12-24 项目资料归档](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/archive-2026-12-24) | 开发工具/设计及程序化地图源；不是新可玩版本 |
+
+## 分类目录
+
+- **01 游戏工程**：`outputs/Hamlet/Walk/`，Godot入口 `Boot.tscn`；从村庄 Main 或原野 March 正常进入游戏。需要发行页的10个大模型原件。
+- **02 Windows 可玩版**：12月23日发布页有8个 EXE 分片、校验和恢复工具。正式 EXE 内嵌游戏数据，无需安装 Godot。
+- **03 地图和设计**：`docs/media/` 的全图和19页分区图册；`docs/handoff.md`；补包 Procedural-Map-History.zip 保存地形/植被/岩石/水面/道路的建设脚本、配置与过滤测量历史。
+- **04 美术制作源**：Game-Art-Source-Archive.zip（12月23日发布页），包含历史 Blender/生成器等；与运行工程相同的项目文件只记引用，详见 [索引](docs/archives/existing-archives.md)。
+- **05 玩法过程**：GameplayHistory-SourceAndStills.zip（12月23日发布页），早期源码与实机静态图；并不承诺早期所有功能已经完成。
+- **06 开发工具及设计**：categorized-development-tools-and-design-v2.zip（12月24日归档页），404份历史开发脚本/相关设计，含新阶段测试摘要。不得直接在现在正式工程上运行旧回退、生成或网络测试脚本。
+- **07 测试、构建、许可证**：`qa/README.md`、`qa/scripts/`、`qa/evidence/`；`docs/build-windows.md`、`docs/current-version.md`、`docs/asset-rights.md`、`docs/third-party/`。
+
+## 快速开始
+
+**只想玩：** 在 12月23日发布页下载8个 `qinglan-windows-x64.exe.part001` 至 `part008`、`CurrentExe-SplitManifest.json` 和 `Restore-CurrentExe.py`，放同一个文件夹。打开该文件夹的终端，运行：
+
 ```powershell
-gh auth login   # 若已经用有访问权的 GitHub 账号登录，可跳过
-gh repo clone sefvcf/3d-zhongsheng-zhimen
+python Restore-CurrentExe.py --verify-only
+python Restore-CurrentExe.py
+```
+
+没有 Python 时可用 Windows 自带 PowerShell：从本仓库获取 `tools/Restore-CurrentExe.ps1` 执行 `-PartsDirectory` 选项，详情见 [恢复指南](docs/archives/index.md)。
+合并后双击程序即可从 Boot 进入。不要覆盖不同的旧 EXE。
+
+**接手开发：** 推荐普通版官方 Godot `4.8.stable.official.6b1d9928d`（GDScript，不需要 .NET）。Git 和 Python 3.9+。
+
+```powershell
+git clone https://github.com/sefvcf/3d-zhongsheng-zhimen.git
 cd 3d-zhongsheng-zhimen
-python tools/restore_assets.py
-```
-如已从发行页下载源模型包，最后一步也可使用 `python tools/restore_assets.py --archive path/to/qinglan-source-models.zip`（Python 3.9+，不依赖额外包）。整个项目可在离线下载之后还原。
-
-## 快速运行
-
-推荐官方 **Godot 4.8.stable.official.6b1d9928d**（GDScript/普通版，不需要 .NET）。从仓库根目录：
-
-```powershell
-$Godot = 'godot'
-& $Godot --version
-& $Godot --path 'outputs/Hamlet/Walk' --editor
+python tools/restore_assets.py --archive "<下载的qinglan-source-models.zip>"
+python tools/restore_assets.py --verify-only
+godot --path outputs/Hamlet/Walk --editor
 ```
 
-在编辑器打开项目后等待资产导入，按 F5（运行项目），入口 `Boot.tscn` 会读取本地正常旅途存档并进入村庄或原野；新档默认从村庄开始。命令行运行：
+此命令默认恢复 main 对应的已打包版本。需要继续最新开发时，建议**另开一个 checkout**，在恢复模型前执行 `git switch --track origin/development-2026-12-24`；若本地已建该分支，使用 `git switch development-2026-12-24`。把引号内的占位路径换成真实文件；如系统已安装并认证 gh，也可省略 --archive 自动下载。导入完成按 F5。正式开发前按验收说明使用隔离测试档。
 
-```powershell
-& $Godot --path 'outputs/Hamlet/Walk' --editor --headless --import
-& $Godot --path 'outputs/Hamlet/Walk'
-```
+**操作：** WASD 移动、空格跳跃、Alt 闪避、Shift 疾跑、Ctrl 慢走、Esc 暂停及键位指南。开发者模式仅供本地单机开发测试。
 
-如 Godot 未加入 PATH，将 `$Godot` 指向所安装的官方 Godot 可执行文件。仅修改资源/地图时，不要直接运行早期地形生成历史脚本覆盖正式资源。
+## 资料使用边界
 
-## 操作
-
-WASD 移动、空格跳跃、Alt 闪避、Shift 疾跑、Ctrl 慢走；Esc 调出暂停菜单，详见菜单「键位指南」。野外包含地图、技能与敌人测试功能。
-
-开发者模式（Esc → 开发者模式 → 进入离线测试）仅可用于本地单机测试。临时角色状态、飞行、位置、测试敌人和能力解锁与正式存档隔离；联机不使用这些测试能力。进入正式日常游玩前，请先结束测试并恢复状态。开发测试树不等于完成所有技能内容；只解锁既有可用能力。
-
-## 仓库交付约定
-
-- 可运行工程与资源在 `outputs/Hamlet/Walk/`。图册只记录实际场景外观，不是运行时地图。
-- 截图、开发中间缓存、安装下载、调试临时文件、存档与本机配置不纳入版本管理。
-- 按 [交接文档](docs/handoff.md) 的地图设计边界维护；按 [构建指南](docs/build-windows.md) 复测实际运行及 Windows 独立 EXE。
-- 私有协作源代码，不声明开放素材授权或正式商业发行许可。
+版本标签/分支和各清单均有固定 SHA。历史资料并非运行依赖，不应覆盖正式工程。仓库可公开下载并不等同全部游戏代码、美术授予开源、再分发或商业许可；原型 UI、角色 rig 和部分模型权属证明尚需完善。新增尚未有公开再分发权依据的画面/外部原型、用户存档、凭据、个人路径、原始网络日志、安装器/缓存与无用重复帧不追加公开；保留原文件。详见 [资产与权利](docs/asset-rights.md) 及 [各类归档和未公开内容](docs/archives/index.md)。

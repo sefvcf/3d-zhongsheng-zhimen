@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Restore immutable art originals from the private release (Python 3.9+)."""
+"""Restore immutable art originals from the versioned release (Python 3.9+)."""
 import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile
 from pathlib import Path,PurePosixPath
 ROOT=Path(__file__).resolve().parents[1]; M=json.loads((ROOT/'manifests/runtime-files.json').read_text('utf8'))
@@ -18,7 +18,7 @@ def main():
   with tempfile.TemporaryDirectory(prefix='qinglan-art-') as t:
    arc=a.archive
    if not arc:
-    if not shutil.which('gh'):raise SystemExit('Install/authenticate GitHub CLI, or download the private release asset and supply --archive PATH.')
+    if not shutil.which('gh'):raise SystemExit('Install/authenticate GitHub CLI, or download the versioned release asset and supply --archive PATH.')
     subprocess.run(['gh','release','download',M['snapshot'],'--repo','sefvcf/3d-zhongsheng-zhimen','--pattern',M['asset'],'--dir',t],check=True)
     arc=Path(t)/M['asset']
    if not arc.is_file() or arc.stat().st_size!=M['archive_size'] or sha(arc)!=M['archive_sha256']:raise SystemExit('Archive size or SHA-256 mismatch; no files restored.')

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "stable_release": "snapshot-2026-12-23",
+  "stable_source_commit": "6d5fd2de50f5f925e0ee2e1e9d691c12289216ad",
+  "development_branch": "development-2026-12-24",
+  "development_commit": "09fcd2d1a85c7fb17b4cf3c3f942e17f02492a46",
+  "archive_release": "archive-2026-12-24",
+  "archive_contents": [
+    {
+      "class": "runtime-original-models",
+      "file": "qinglan-source-models.zip",
+      "release": "snapshot-2026-12-23",
+      "id": 928319213,
+      "size": 255681254,
+      "sha256": "61b4ae7ab5d1a6199e84cd8a40fbbfa00034cd632563b5b87cdb1b23e38a9dde",
+      "manifest": "manifests/runtime-files.json"
+    },
+    {
+      "class": "art-source",
+      "file": "Game-Art-Source-Archive.zip",
+      "release": "snapshot-2026-12-23",
+      "id": 928325402,
+      "size": 437702809,
+      "sha256": "4bfc7f3e04ea189aabc7d8e3b38b29ba8c0511a5ecff02944bea01d88dcfcac3",
+      "manifest": "manifests/archives/ExistingArchiveIndex.json"
+    },
+    {
+      "class": "gameplay-source-and-stills",
+      "file": "GameplayHistory-SourceAndStills.zip",
+      "release": "snapshot-2026-12-23",
+      "id": 928321515,
+      "size": 110444780,
+      "sha256": "27a1bac92a25b4885dea3ef5a69f1b693ed66af7b4bae9a8723d07a141e82ea4",
+      "manifest": "manifests/archives/ExistingArchiveIndex.json"
+    },
+    {
+      "class": "development-tools-and-design",
+      "file": "categorized-development-tools-and-design-v2.zip",
+      "release": "archive-2026-12-24",
+      "id": 932422041,
+      "size": 2320437,
+      "sha256": "860afdf5690fd5f7d2fab8866663f6ffb8f20f0dbc59c6a5af0812a563a4f5b9",
+      "manifest": "manifests/archives/development-tools-and-design.json"
+    },
+    {
+      "class": "procedural-map-history",
+      "file": "Procedural-Map-History.zip",
+      "release": "archive-2026-12-24",
+      "id": 932422342,
+      "size": 2024994,
+      "sha256": "efbb42b03bbd6cdc7b67fbe76d5a458b505290683528737a647be5ec1b8afad1",
+      "manifest": "manifests/archives/MAP_SOURCE_MANIFEST.json"
+    }
+  ],
+  "windows": {
+    "release": "snapshot-2026-12-23",
+    "size": 781721032,
+    "sha256": "ec62a93f73eb9cba6f985ea697424eeddd93d23fe65e0eb5dabd9874904f938b",
+    "parts": [
+      "qinglan-windows-x64.exe.part001",
+      "qinglan-windows-x64.exe.part002",
+      "qinglan-windows-x64.exe.part003",
+      "qinglan-windows-x64.exe.part004",
+      "qinglan-windows-x64.exe.part005",
+      "qinglan-windows-x64.exe.part006",
+      "qinglan-windows-x64.exe.part007",
+      "qinglan-windows-x64.exe.part008"
+    ],
+    "recovery_manifest": "CurrentExe-SplitManifest.json",
+    "recovery_tool": "Restore-CurrentExe.py"
+  },
+  "withheld": [
+    {
+      "class": "historical gameplay and source video",
+      "reason": "Additional redistribution rights for depicted rig/UI prototypes remain unverified; 9 finished and 38 source clips held locally."
+    },
+    {
+      "class": "historical map renders/raw frames",
+      "reason": "Raw frame sequences duplicate assembled movies or contain unreviewed visual material; not part of new procedural-only map source packet; incomplete ZIP must not be distributed."
+    },
+    {
+      "class": "external UI prototype/detailed logs",
+      "reason": "No verified redistribution licence for the prototype; raw logs can contain private paths, test peer IDs and other metadata."
+    },
+    {
+      "class": "caches/backups/redundant exe",
+      "reason": "Generated, duplicated or installation artifacts not needed for a reproducible checkout."
+    }
+  ]
+}

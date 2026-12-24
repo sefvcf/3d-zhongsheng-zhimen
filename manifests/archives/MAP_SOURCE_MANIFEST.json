@@ -1,0 +1,4697 @@
+{
+  "format": 1,
+  "scope": "procedural map source, geometry/configuration and map measurement history only; no third-party asset originals, UI/characters, screenshots, audio, videos, user records or binaries executables",
+  "companion_manifests": [
+    "art-source-files.json",
+    "gameplay-history-files.json (source and stills archive only)",
+    "runtime-files.json"
+  ],
+  "entries": [
+    {
+      "path": "outputs/World25/Atlas/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/Atlas",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Assemble.py",
+      "source_bytes": 2694,
+      "source_sha256": "0380f4ec46f9a0b29876bc07aae48c8e25800592d2550d44fa297d1a64832412",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/Assemble.py",
+        "reference": "outputs/World25/AtlasRender/Assemble.py",
+        "sha256": "0380f4ec46f9a0b29876bc07aae48c8e25800592d2550d44fa297d1a64832412"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/BridgeViews.gd",
+      "source_bytes": 1472,
+      "source_sha256": "4a3f0bc9180bd1811e9f536e3e1153f09aaaf58b6526b7054d43b6d0d9ad51aa",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/BridgeViews.gd",
+        "reference": "outputs/World25/AtlasRender/BridgeViews.gd",
+        "sha256": "4a3f0bc9180bd1811e9f536e3e1153f09aaaf58b6526b7054d43b6d0d9ad51aa"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/BridgeViews.json",
+      "source_bytes": 312,
+      "source_sha256": "c81035ca8ee81c0b7a01c510b4396f723b1baaa3917cf1caea919b95a45e33e6",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/BridgeViews.json",
+        "reference": "outputs/World25/AtlasRender/BridgeViews.json",
+        "sha256": "c81035ca8ee81c0b7a01c510b4396f723b1baaa3917cf1caea919b95a45e33e6"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/BridgeViews.log",
+      "source_bytes": 876,
+      "source_sha256": "d66abb736226186712e7d244ed3632599e1f038c6ac68781678b0ccbfed7575a",
+      "category": "World25/AtlasRender",
+      "status": "stored",
+      "entry": "outputs/World25/AtlasRender/BridgeViews.log.filtered.txt",
+      "packaged_sha256": "31abf71557b8a79a915e314120bdafbab0a0c6ee239c276789c9b61a2e260752",
+      "packaged_bytes": 132,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Coverage.json",
+      "source_bytes": 1533,
+      "source_sha256": "6eb9de18ba419b441cc5e2d49118dda5e87b8f1b233fd89bc959ae4b8edf3480",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/Coverage.json",
+        "reference": "outputs/World25/AtlasRender/Coverage.json",
+        "sha256": "6eb9de18ba419b441cc5e2d49118dda5e87b8f1b233fd89bc959ae4b8edf3480"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Overhead.gd",
+      "source_bytes": 2786,
+      "source_sha256": "f87ed55f3bad0c8f34355fa2b24ac9ff453d126f82c8b3f75bc9894672c6af29",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/Overhead.gd",
+        "reference": "outputs/World25/AtlasRender/Overhead.gd",
+        "sha256": "f87ed55f3bad0c8f34355fa2b24ac9ff453d126f82c8b3f75bc9894672c6af29"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Overhead.log",
+      "source_bytes": 2631,
+      "source_sha256": "8be9635a763d43d4a5cf939a4fb1ef69a462b815bc33b1ea4a523c165fe994cd",
+      "category": "World25/AtlasRender",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/AtlasRender/BridgeViews.log.filtered.txt",
+      "packaged_sha256": "31abf71557b8a79a915e314120bdafbab0a0c6ee239c276789c9b61a2e260752",
+      "packaged_bytes": 132
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Views.gd",
+      "source_bytes": 1471,
+      "source_sha256": "a31122de7fab90aae766954ac685dac270ce866a6a18a0c58053ad1d40901eca",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/Views.gd",
+        "reference": "outputs/World25/AtlasRender/Views.gd",
+        "sha256": "a31122de7fab90aae766954ac685dac270ce866a6a18a0c58053ad1d40901eca"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Views.json",
+      "source_bytes": 1725,
+      "source_sha256": "f09d2dc44e2947ab7a6625296447aa7ab11358d68ca6fa66015bab327fc0b043",
+      "category": "World25/AtlasRender",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/AtlasRender/Views.json",
+        "reference": "outputs/World25/AtlasRender/Views.json",
+        "sha256": "f09d2dc44e2947ab7a6625296447aa7ab11358d68ca6fa66015bab327fc0b043"
+      }
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Views.log",
+      "source_bytes": 2893,
+      "source_sha256": "8df319ab7c577706004f5d4003ddd76bcf8e6b47ac940393ccebab9102866174",
+      "category": "World25/AtlasRender",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/AtlasRender/BridgeViews.log.filtered.txt",
+      "packaged_sha256": "31abf71557b8a79a915e314120bdafbab0a0c6ee239c276789c9b61a2e260752",
+      "packaged_bytes": 132
+    },
+    {
+      "path": "outputs/World25/CanopyC/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/CanopyC",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/CanopyE/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/CanopyE",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/CanopyF/perfC.log",
+      "source_bytes": 922,
+      "source_sha256": "e0055e6c026370053353db10ebdc5af06506ab5afb6008a4ef19561cd373ef39",
+      "category": "World25/CanopyF",
+      "status": "stored",
+      "entry": "outputs/World25/CanopyF/perfC.log.filtered.txt",
+      "packaged_sha256": "49ffc847b137eea957c0b483c81ccfaa06739445cd5e7b1aaae04e1758b6084b",
+      "packaged_bytes": 388,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/CanopyF/perfD.log",
+      "source_bytes": 921,
+      "source_sha256": "d073e5c6c25a4dd0a38b22d8ade9c290f7397f21643ae06437fc7c4a6260c68f",
+      "category": "World25/CanopyF",
+      "status": "stored",
+      "entry": "outputs/World25/CanopyF/perfD.log.filtered.txt",
+      "packaged_sha256": "ca7e412a0b87ca54f440590d517caf200793a4bf7f0a17ada3471bd434655153",
+      "packaged_bytes": 387,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/CanopyF/perfE.log",
+      "source_bytes": 920,
+      "source_sha256": "1a1c659ec7c79cece5238059005839da26b345ef6648f11742bf6e5b89f3c98a",
+      "category": "World25/CanopyF",
+      "status": "stored",
+      "entry": "outputs/World25/CanopyF/perfE.log.filtered.txt",
+      "packaged_sha256": "f0df05d8ddc398f630aad61e2d2c10c768d318590f409de93e45cf8a7252f80d",
+      "packaged_bytes": 386,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/CanopyF/perfF.log",
+      "source_bytes": 921,
+      "source_sha256": "c3fb72b39bda3168801a59ddf4fb7f497121c4b4b5da54be27ae7f26f40131dd",
+      "category": "World25/CanopyF",
+      "status": "stored",
+      "entry": "outputs/World25/CanopyF/perfF.log.filtered.txt",
+      "packaged_sha256": "a6de992a183af9fd8efb775071d26d8e2da431a0cf8a2ab51b524aeae8fce95b",
+      "packaged_bytes": 387,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/CanopyF/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/CanopyF",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Capture.gd",
+      "source_bytes": 3728,
+      "source_sha256": "13a39fabc72bc40834692065f134db3f93de14a07c357fc9f5698f0ab8e9571a",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Capture.gd",
+        "reference": "outputs/World25/GrovePerf/Capture.gd",
+        "sha256": "13a39fabc72bc40834692065f134db3f93de14a07c357fc9f5698f0ab8e9571a"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Compare.gd",
+      "source_bytes": 2601,
+      "source_sha256": "a8cbbe6a42e76471a76eb7bb2a69253231b33eeb891e5b9e07cae6c6372ddfeb",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Compare.gd",
+        "reference": "outputs/World25/GrovePerf/Compare.gd",
+        "sha256": "a8cbbe6a42e76471a76eb7bb2a69253231b33eeb891e5b9e07cae6c6372ddfeb"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/FarTest.gdshader",
+      "source_bytes": 1437,
+      "source_sha256": "47b33efb224441799327039e0b10bd75cd82c5eb499af4848ab239dad575cbc2",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/FarTest.gdshader",
+        "reference": "outputs/Hamlet/Walk/grove_atlas_far.gdshader",
+        "sha256": "47b33efb224441799327039e0b10bd75cd82c5eb499af4848ab239dad575cbc2"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Fast.gd",
+      "source_bytes": 2677,
+      "source_sha256": "adb1780848a032f225aa64afcdf617f7e91ca6adeb74e4733d9a159e23439f97",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/Fast.gd",
+      "packaged_sha256": "adb1780848a032f225aa64afcdf617f7e91ca6adeb74e4733d9a159e23439f97",
+      "packaged_bytes": 2677,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Material.gd",
+      "source_bytes": 2764,
+      "source_sha256": "9bebd8b0125a05db09e6bcac4633f3eb0dc92e5c5f9a9c567ac414e9aa45926e",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Material.gd",
+        "reference": "outputs/World25/GrovePerf/Material.gd",
+        "sha256": "9bebd8b0125a05db09e6bcac4633f3eb0dc92e5c5f9a9c567ac414e9aa45926e"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Play.cmd",
+      "source_bytes": 494,
+      "source_sha256": "bd3da0ba7d13dc1a0fe057a6f23a95355a39492106349746b0af705bdb308192",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Play.cmd",
+        "reference": "outputs/World25/GrovePerf/Play.cmd",
+        "sha256": "bd3da0ba7d13dc1a0fe057a6f23a95355a39492106349746b0af705bdb308192"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Report.py",
+      "source_bytes": 6167,
+      "source_sha256": "b43aa903630da5773784f5d29d07a5e0de066d502aee3b1b17f3f7bc2f2fd881",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/Report.py",
+      "packaged_sha256": "b43aa903630da5773784f5d29d07a5e0de066d502aee3b1b17f3f7bc2f2fd881",
+      "packaged_bytes": 6167,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Route.gd",
+      "source_bytes": 3288,
+      "source_sha256": "a15c77d7858bc6ccb52d5c6c9d978f763e8130d1f47861e69c4c2964f463bf1a",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Route.gd",
+        "reference": "outputs/World25/GrovePerf/Route.gd",
+        "sha256": "a15c77d7858bc6ccb52d5c6c9d978f763e8130d1f47861e69c4c2964f463bf1a"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Timings.csv",
+      "source_bytes": 79979,
+      "source_sha256": "a9cdaf1620dfa65c983de44165056f2c00744764a82678699015eaa33283559c",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/Timings.csv",
+      "packaged_sha256": "a9cdaf1620dfa65c983de44165056f2c00744764a82678699015eaa33283559c",
+      "packaged_bytes": 79979,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Visit.gd",
+      "source_bytes": 2053,
+      "source_sha256": "93ed0b60aa25fb6abe82d4cab417fe3b21ebc398e9443dd07a4793d68f8e37d8",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/Visit.gd",
+        "reference": "outputs/World25/GrovePerf/Visit.gd",
+        "sha256": "93ed0b60aa25fb6abe82d4cab417fe3b21ebc398e9443dd07a4793d68f8e37d8"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/compare.csv",
+      "source_bytes": 30348,
+      "source_sha256": "aae4a57a48d170a2bfcabf3960eb7df91868b0b105095de59702944f1341c2d5",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/compare.csv",
+      "packaged_sha256": "aae4a57a48d170a2bfcabf3960eb7df91868b0b105095de59702944f1341c2d5",
+      "packaged_bytes": 30348,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/compare.log",
+      "source_bytes": 2070,
+      "source_sha256": "70dd669b8f8b94d1bc05b4a1881d25f74502d904cfcc561e00ea022317e72947",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/compare.log.filtered.txt",
+      "packaged_sha256": "54a2205a931d36920f2e28f5cea30ea4490a16997c0d5a87e2225520fb986053",
+      "packaged_bytes": 479,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/crown-model.gd.txt",
+      "source_bytes": 2515,
+      "source_sha256": "9712ba5f097310ef0525ed170f5885d6f7988435e1e4197dfe68a1afdb00645b",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/crown-model.gd.txt",
+        "reference": "outputs/Hamlet/Walk/grove_crown_lod.gd",
+        "sha256": "9712ba5f097310ef0525ed170f5885d6f7988435e1e4197dfe68a1afdb00645b"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/fast.csv",
+      "source_bytes": 37899,
+      "source_sha256": "a056be4137def09a456e5a60b781417177f4387bced2ade9c9a83ec4743c5146",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/fast.csv",
+      "packaged_sha256": "a056be4137def09a456e5a60b781417177f4387bced2ade9c9a83ec4743c5146",
+      "packaged_bytes": 37899,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/fast.log",
+      "source_bytes": 2190,
+      "source_sha256": "e72693e620147338a7ad81563daf79b6f1f8b2ee66d2a484126d2026770dcf86",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/fast.log.filtered.txt",
+      "packaged_sha256": "dc18e8b78d81671ba85a1073cdea46101754ae38b7a4b07b662d02766b73d178",
+      "packaged_bytes": 597,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/install.py",
+      "source_bytes": 1739,
+      "source_sha256": "20d55aa0c023aa6e8219cc949ea3d1003760c348ea4b3e23ebb86cdc177df42d",
+      "category": "World25/GrovePerf",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/GrovePerf/install.py",
+        "reference": "outputs/World25/GrovePerf/install.py",
+        "sha256": "20d55aa0c023aa6e8219cc949ea3d1003760c348ea4b3e23ebb86cdc177df42d"
+      }
+    },
+    {
+      "path": "outputs/World25/GrovePerf/pass1/Timings.csv",
+      "source_bytes": 75819,
+      "source_sha256": "a74bc69583366085453bf932656708036b15b669863c2c40ef4a96e315822c2b",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/pass1/Timings.csv",
+      "packaged_sha256": "a74bc69583366085453bf932656708036b15b669863c2c40ef4a96e315822c2b",
+      "packaged_bytes": 75819,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/pass1/route.log",
+      "source_bytes": 1098,
+      "source_sha256": "dbbb7a33cf3d10d233aeaf84238c2bedc44c27412390e530ddc5c12e219c78e8",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/pass1/route.log.filtered.txt",
+      "packaged_sha256": "b90a5861ed1a8d6bc8e22019cdd30f2a4554a120e7063f5c5cd64503af7b0373",
+      "packaged_bytes": 561,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/route.log",
+      "source_bytes": 1093,
+      "source_sha256": "395c6c10426e6a02912351073db0320d9757f46d502a514ab0f136253c274561",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/route.log.filtered.txt",
+      "packaged_sha256": "7e483b83c96d786748b3b2b426ede7d2bd741594d35245a107430cd4b71b76bf",
+      "packaged_bytes": 556,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/shader.csv",
+      "source_bytes": 23008,
+      "source_sha256": "56d65e8b047349ad0697bb6d869ce82b4ced40a272644494476a22279ec569f0",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/shader.csv",
+      "packaged_sha256": "56d65e8b047349ad0697bb6d869ce82b4ced40a272644494476a22279ec569f0",
+      "packaged_bytes": 23008,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/shader.log",
+      "source_bytes": 1971,
+      "source_sha256": "cff9821cc64cf7824cf16e712f31f74e0c2d3fd0028f50128fef65ac2c965e0d",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/shader.log.filtered.txt",
+      "packaged_sha256": "e0b795682f6bb465ded42870da5e04e7e95c186cee9dca3554e162af83944b4d",
+      "packaged_bytes": 362,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/video.json",
+      "source_bytes": 446,
+      "source_sha256": "2573ee79b5052efb93b43f8531d0b19e7f6a2bd536d62c72f10b5c92e69ead27",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/video.json",
+      "packaged_sha256": "2573ee79b5052efb93b43f8531d0b19e7f6a2bd536d62c72f10b5c92e69ead27",
+      "packaged_bytes": 446,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/visit.log",
+      "source_bytes": 605,
+      "source_sha256": "8cca08387f767a9a9a889fd266091c6f6b0799772b1891b93104db1d7635df5d",
+      "category": "World25/GrovePerf",
+      "status": "stored",
+      "entry": "outputs/World25/GrovePerf/visit.log.filtered.txt",
+      "packaged_sha256": "a1029c098af68a1372bd7c53d0f72de88a00708841210452708ebf15bf6c45b9",
+      "packaged_bytes": 177,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/After.log",
+      "source_bytes": 1096,
+      "source_sha256": "ee1a5e2c96747a084420d98bbf4c6ee22e8eca18a51c0ff158bf9af6bf1baee1",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/After.log.filtered.txt",
+      "packaged_sha256": "ea990f43a0568cc8c4d20072255f6feeeb82479085af9eb3d601522e65806373",
+      "packaged_bytes": 56,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/BuildPaths.py",
+      "source_bytes": 5258,
+      "source_sha256": "6e94b1061ecadc4035bc0a60f3ad30ed40e5815f66d1cd16c6f28fb6aacbaad9",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/BuildPaths.py",
+        "reference": "outputs/World25/MapPass/BuildPaths.py",
+        "sha256": "6e94b1061ecadc4035bc0a60f3ad30ed40e5815f66d1cd16c6f28fb6aacbaad9"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Clearance.csv",
+      "source_bytes": 297057,
+      "source_sha256": "5003dad58644af5c052bd335ebb32172e86dd34f10f56083751224d50aec56ec",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Clearance.csv",
+        "reference": "outputs/World25/MapPass/Clearance.csv",
+        "sha256": "5003dad58644af5c052bd335ebb32172e86dd34f10f56083751224d50aec56ec"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/CullPatches.py",
+      "source_bytes": 1136,
+      "source_sha256": "b1eb4f456ba6a9c0f30e13de42dbbfa535974cc37bd5b126d8d03a6fc0d932a5",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/CullPatches.py",
+        "reference": "outputs/World25/MapPass/CullPatches.py",
+        "sha256": "b1eb4f456ba6a9c0f30e13de42dbbfa535974cc37bd5b126d8d03a6fc0d932a5"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Install.py",
+      "source_bytes": 2831,
+      "source_sha256": "c16b3894d8048681848f06a1cc825126d88c3a40f22452701dd314a14023002b",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Install.py",
+        "reference": "outputs/World25/MapPass/Install.py",
+        "sha256": "c16b3894d8048681848f06a1cc825126d88c3a40f22452701dd314a14023002b"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Launcher.log",
+      "source_bytes": 653,
+      "source_sha256": "4395b4864f8ed9eb28c284cded400ac8583417034e386d4bc550ca3c76c28649",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/Launcher.log.filtered.txt",
+      "packaged_sha256": "5e7a251b1c79fb8bd45ee3ebc38364c0ff539b52ef1efc619b2f1dd2f54380ee",
+      "packaged_bytes": 233,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/MillTimings.csv",
+      "source_bytes": 38117,
+      "source_sha256": "047cf411265fd3b19e1a9e61b38fd1ce540efc2628489e12832dcee3493384b7",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/MillTimings.csv",
+      "packaged_sha256": "047cf411265fd3b19e1a9e61b38fd1ce540efc2628489e12832dcee3493384b7",
+      "packaged_bytes": 38117,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/Pack.gd",
+      "source_bytes": 490,
+      "source_sha256": "238d1541b35a3b942ef28d53c08aa384b3f261cd921094783d828d1cd68ce03d",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Pack.gd",
+        "reference": "outputs/World25/MapPass/Pack.gd",
+        "sha256": "238d1541b35a3b942ef28d53c08aa384b3f261cd921094783d828d1cd68ce03d"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Perf.gd",
+      "source_bytes": 3288,
+      "source_sha256": "67d1120a28f4ba534b681079d1e45cd7cd3372d63bf1af7473b41b18226102fc",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Perf.gd",
+        "reference": "outputs/World25/MapPass/Perf.gd",
+        "sha256": "67d1120a28f4ba534b681079d1e45cd7cd3372d63bf1af7473b41b18226102fc"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Perf.log",
+      "source_bytes": 1150,
+      "source_sha256": "c9e11b3d503ea52c1a3f52b1537b6e72fbf75e4aa575bac9cd9318f6a40a1cd8",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/Perf.log.filtered.txt",
+      "packaged_sha256": "fc0eb2b94968a16c0fcdf6f9681b40e5a73a90c8491bb155afdd677a3c26944e",
+      "packaged_bytes": 610,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/PerfMill.gd",
+      "source_bytes": 3319,
+      "source_sha256": "4b7d49bd5a07a55752d64a8c90a79608f922a42c81edf821fdb99ad0d1675a10",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/PerfMill.gd",
+        "reference": "outputs/World25/MapPass/PerfMill.gd",
+        "sha256": "4b7d49bd5a07a55752d64a8c90a79608f922a42c81edf821fdb99ad0d1675a10"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/PerfMill.log",
+      "source_bytes": 694,
+      "source_sha256": "65b1fcac14399537d6a296f2a3ae7c50b2f90062d673f68af55a0591a3aa5c03",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/PerfMill.log.filtered.txt",
+      "packaged_sha256": "50bacb714a7e9bb24b9af6e760ba1b6b67ec501197fe6fa8cd4a3f6e17c45eec",
+      "packaged_bytes": 163,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/Probe.gd",
+      "source_bytes": 1014,
+      "source_sha256": "cec031270ebafa2a9749cfd56c8b4b6427a70dbab56b835b5f4f5bb682df2f71",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Probe.gd",
+        "reference": "outputs/World25/MapPass/Probe.gd",
+        "sha256": "cec031270ebafa2a9749cfd56c8b4b6427a70dbab56b835b5f4f5bb682df2f71"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Probe.log",
+      "source_bytes": 613,
+      "source_sha256": "d1f93b2df5e6d7de2dfe23d6cb80226a455273b5218915b893a42e387995eeb4",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/Probe.log.filtered.txt",
+      "packaged_sha256": "928c243988a17f3c79c78e62328e3921536234f26001e65528a9bc2c02c090ca",
+      "packaged_bytes": 42,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/ProbeRoute.py",
+      "source_bytes": 1615,
+      "source_sha256": "9f9d88a0495ee3351db986a8264c9a0bf3f8428bc502bc423bfbeca0dd3638eb",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/ProbeRoute.py",
+        "reference": "outputs/World25/MapPass/ProbeRoute.py",
+        "sha256": "9f9d88a0495ee3351db986a8264c9a0bf3f8428bc502bc423bfbeca0dd3638eb"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/RepackWet.gd",
+      "source_bytes": 351,
+      "source_sha256": "971991c7b993d74c0e304ee39d5e444f2f5fbbbcf7d4331f7c5667e5b81b81cb",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/RepackWet.gd",
+        "reference": "outputs/World25/MapPass/RepackWet.gd",
+        "sha256": "971991c7b993d74c0e304ee39d5e444f2f5fbbbcf7d4331f7c5667e5b81b81cb"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Survey.gd",
+      "source_bytes": 1379,
+      "source_sha256": "aae03ab3fa84575cd1e3c4530d64b3679f924548250640b60ce99deadab5cdff",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Survey.gd",
+        "reference": "outputs/World25/MapPass/Survey.gd",
+        "sha256": "aae03ab3fa84575cd1e3c4530d64b3679f924548250640b60ce99deadab5cdff"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Timings.csv",
+      "source_bytes": 61440,
+      "source_sha256": "e143a38f80b17f8709014d6ca24a24f124855ba890b1c5ce46f74385fe64c001",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/Timings.csv",
+      "packaged_sha256": "e143a38f80b17f8709014d6ca24a24f124855ba890b1c5ce46f74385fe64c001",
+      "packaged_bytes": 61440,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/Walk.gd",
+      "source_bytes": 3540,
+      "source_sha256": "b3c7893d8c1050c76ef9496c4bc554aac591cb58ac6e27f421cbedf439053364",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/Walk.gd",
+        "reference": "outputs/World25/MapPass/Walk.gd",
+        "sha256": "b3c7893d8c1050c76ef9496c4bc554aac591cb58ac6e27f421cbedf439053364"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/Walk.log",
+      "source_bytes": 1101,
+      "source_sha256": "831b7d7999664aa5f713c16168c911977e9673af5717de37505a6774d16e9297",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/Walk.log.filtered.txt",
+      "packaged_sha256": "58c5d44af70419b1f663f750ec1b71ddc6f0b35bf779ed1de553846c2cb115b9",
+      "packaged_bytes": 679,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/WalkDetail.log",
+      "source_bytes": 839,
+      "source_sha256": "b2a3e349e77946d0fb60ee3c8ac08df8ba2e968ab07e64a95b61c2832fe85044",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/WalkDetail.log.filtered.txt",
+      "packaged_sha256": "5625a58a4d09abee4d009392a77fa1e913071a39e5af72beac1a11c79e461b26",
+      "packaged_bytes": 300,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MapPass/bindings.gd.txt",
+      "source_bytes": 3376,
+      "source_sha256": "66fbbb17fa17f7540326b9498cff2ae5f21fc89ef2a72bd1a73c02424487093d",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/bindings.gd.txt",
+        "reference": "outputs/Hamlet/Walk/map_bankstones.gd",
+        "sha256": "66fbbb17fa17f7540326b9498cff2ae5f21fc89ef2a72bd1a73c02424487093d"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/originals/commons.gd",
+      "source_bytes": 73625,
+      "source_sha256": "4a4b11ffe5a8d335fad445a3078a010001140342a0dd8304709073fe87daa411",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/originals/commons.gd",
+      "packaged_sha256": "4a4b11ffe5a8d335fad445a3078a010001140342a0dd8304709073fe87daa411",
+      "packaged_bytes": 73625,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/originals/provisional_wet_distance.res",
+      "source_bytes": 23127,
+      "source_sha256": "e87a4e1e4244a52276dc2b24390e63fff9e85b27a712f71c3b9c874007bc57d5",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/originals/provisional_wet_distance.res",
+      "packaged_sha256": "e87a4e1e4244a52276dc2b24390e63fff9e85b27a712f71c3b9c874007bc57d5",
+      "packaged_bytes": 23127,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/originals/steppe.gdshader",
+      "source_bytes": 20059,
+      "source_sha256": "57a89e23d47825b515ee4e0759026ca44ded7a0c5e988b12bc760c149a828fd5",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/originals/steppe.gdshader",
+      "packaged_sha256": "57a89e23d47825b515ee4e0759026ca44ded7a0c5e988b12bc760c149a828fd5",
+      "packaged_bytes": 20059,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/originals/waymark.gd",
+      "source_bytes": 17413,
+      "source_sha256": "514fdd81ce0757e39539c4f9a2940b18408921690c6b6e270a5be258321b07f9",
+      "category": "World25/MapPass",
+      "status": "stored",
+      "entry": "outputs/World25/MapPass/originals/waymark.gd",
+      "packaged_sha256": "514fdd81ce0757e39539c4f9a2940b18408921690c6b6e270a5be258321b07f9",
+      "packaged_bytes": 17413,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MapPass/routes.json",
+      "source_bytes": 16404,
+      "source_sha256": "5289ad7a69acf1ffc260bea85a466b94ed5441ebd2f7ce8dd47c5d526d74f8b2",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/routes.json",
+        "reference": "outputs/World25/MapPass/routes.json",
+        "sha256": "5289ad7a69acf1ffc260bea85a466b94ed5441ebd2f7ce8dd47c5d526d74f8b2"
+      }
+    },
+    {
+      "path": "outputs/World25/MapPass/wear.gdshader.txt",
+      "source_bytes": 1987,
+      "source_sha256": "f0aec0c02d168c9e89b9a72fbd5bb8d8c166c33a5ef011e27900a41ea3f216d4",
+      "category": "World25/MapPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/MapPass/wear.gdshader.txt",
+        "reference": "outputs/World25/MapPass/wear.gdshader.txt",
+        "sha256": "f0aec0c02d168c9e89b9a72fbd5bb8d8c166c33a5ef011e27900a41ea3f216d4"
+      }
+    },
+    {
+      "path": "outputs/World25/MillC/Timings.csv",
+      "source_bytes": 63540,
+      "source_sha256": "f0ed964b334e8939beb6259b95f295e5e31a2fee577d976cccfb4fbd2e12c2b9",
+      "category": "World25/MillC",
+      "status": "stored",
+      "entry": "outputs/World25/MillC/Timings.csv",
+      "packaged_sha256": "f0ed964b334e8939beb6259b95f295e5e31a2fee577d976cccfb4fbd2e12c2b9",
+      "packaged_bytes": 63540,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/MillC/millPerf.log",
+      "source_bytes": 1101,
+      "source_sha256": "75ae3b2d4a2f4ba56379a82a8b0f164d7a56834f665da3a6e29b07b3d4e3d936",
+      "category": "World25/MillC",
+      "status": "stored",
+      "entry": "outputs/World25/MillC/millPerf.log.filtered.txt",
+      "packaged_sha256": "40e56aee08d76c2d2cc84f113e2d5d0bbd7bc0135eb7ac48089bda1ffe18cea8",
+      "packaged_bytes": 564,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MillC/millRoad.log",
+      "source_bytes": 924,
+      "source_sha256": "3fc879f2bb7edc91ad04fb30f394087647f78f493e877c80ade687e36f89f7eb",
+      "category": "World25/MillC",
+      "status": "stored",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/MillC/perfF.log",
+      "source_bytes": 921,
+      "source_sha256": "c3fb72b39bda3168801a59ddf4fb7f497121c4b4b5da54be27ae7f26f40131dd",
+      "category": "World25/MillC",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/CanopyF/perfF.log.filtered.txt",
+      "packaged_sha256": "a6de992a183af9fd8efb775071d26d8e2da431a0cf8a2ab51b524aeae8fce95b",
+      "packaged_bytes": 387
+    },
+    {
+      "path": "outputs/World25/MillC/trailI.log",
+      "source_bytes": 1253,
+      "source_sha256": "5c71cc125d1df899ac7daee043f9cef87dc88b19e2af5b3285181b0da5ac9f2c",
+      "category": "World25/MillC",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/North/Route.csv",
+      "source_bytes": 167791,
+      "source_sha256": "a26b29c65fb9018c4875a1b3c944183a98c3a5931de23fb6d5e4cab9ed64b3bc",
+      "category": "World25/North",
+      "status": "stored",
+      "entry": "outputs/World25/North/Route.csv",
+      "packaged_sha256": "a26b29c65fb9018c4875a1b3c944183a98c3a5931de23fb6d5e4cab9ed64b3bc",
+      "packaged_bytes": 167791,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/Polish/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/Polish",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/PolishB/polishB.log",
+      "source_bytes": 954,
+      "source_sha256": "fc332d2ec8b9179bb27ef0fafb8e067cb69b9e3237fdf74ed43f2df9eb87365b",
+      "category": "World25/PolishB",
+      "status": "stored",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/PolishB/polishFinal.log",
+      "source_bytes": 758,
+      "source_sha256": "4b1718059335e300872057c4406f4c3df825d77abfd3d8d991c7744a53de32f1",
+      "category": "World25/PolishB",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "outputs/World25/PolishB/routes.json",
+      "source_bytes": 4834,
+      "source_sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a",
+      "category": "World25/PolishB",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/Atlas/routes.json",
+        "reference": "outputs/World25/Atlas/routes.json",
+        "sha256": "fdcf8e58fe690e7874f713e85ff99894965fcc6d659fdeca5d6c1972d9b7664a"
+      }
+    },
+    {
+      "path": "outputs/World25/Rim/northBase.csv",
+      "source_bytes": 177301,
+      "source_sha256": "01c2e89d5d12d60389412543397e780a7df756eceb09427d73819892102e587a",
+      "category": "World25/Rim",
+      "status": "stored",
+      "entry": "outputs/World25/Rim/northBase.csv",
+      "packaged_sha256": "01c2e89d5d12d60389412543397e780a7df756eceb09427d73819892102e587a",
+      "packaged_bytes": 177301,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/Rim/rimLast.csv",
+      "source_bytes": 182670,
+      "source_sha256": "0b4ddf94007ba1212a9009e2fb235603d2aa5e36b5db9f5598456cd8b3955cf6",
+      "category": "World25/Rim",
+      "status": "stored",
+      "entry": "outputs/World25/Rim/rimLast.csv",
+      "packaged_sha256": "0b4ddf94007ba1212a9009e2fb235603d2aa5e36b5db9f5598456cd8b3955cf6",
+      "packaged_bytes": 182670,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/Rim/rimRun.csv",
+      "source_bytes": 180827,
+      "source_sha256": "8ef015310a363740e5dd62ea22d7abc1ab778ea2d9ce2275c70f99c1f5c3b92f",
+      "category": "World25/Rim",
+      "status": "stored",
+      "entry": "outputs/World25/Rim/rimRun.csv",
+      "packaged_sha256": "8ef015310a363740e5dd62ea22d7abc1ab778ea2d9ce2275c70f99c1f5c3b92f",
+      "packaged_bytes": 180827,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/After.log",
+      "source_bytes": 1098,
+      "source_sha256": "6e5458bd117d3cbd0db8f5b3225cac93792aeee390513271166cb4bce580984e",
+      "category": "World25/SnowPass",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MapPass/After.log.filtered.txt",
+      "packaged_sha256": "ea990f43a0568cc8c4d20072255f6feeeb82479085af9eb3d601522e65806373",
+      "packaged_bytes": 56
+    },
+    {
+      "path": "outputs/World25/SnowPass/AfterPerf.log",
+      "source_bytes": 902,
+      "source_sha256": "2fd1daecfe988ff1a16fcb48ea9846c81548ccee928a45a8ea1003b15b625cd9",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/AfterPerf.log.filtered.txt",
+      "packaged_sha256": "816906790ff8715b04dbd9f4744c88f0d4f4e5671311bc149aefe13222c60ccb",
+      "packaged_bytes": 368,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/SnowPass/AfterTimings.csv",
+      "source_bytes": 49152,
+      "source_sha256": "08b8134e51e1ad6d41146eabb80a818708f402d9368996c57616759b53094e11",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/AfterTimings.csv",
+      "packaged_sha256": "08b8134e51e1ad6d41146eabb80a818708f402d9368996c57616759b53094e11",
+      "packaged_bytes": 49152,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Apply.py",
+      "source_bytes": 1676,
+      "source_sha256": "a1d9139565fcbcf585db273b1fed0cd422ddf8fbfb29f922a2fed6308e1a9ac3",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Apply.py",
+        "reference": "outputs/World25/SnowPass/Apply.py",
+        "sha256": "a1d9139565fcbcf585db273b1fed0cd422ddf8fbfb29f922a2fed6308e1a9ac3"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Before.log",
+      "source_bytes": 1098,
+      "source_sha256": "6e5458bd117d3cbd0db8f5b3225cac93792aeee390513271166cb4bce580984e",
+      "category": "World25/SnowPass",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MapPass/After.log.filtered.txt",
+      "packaged_sha256": "ea990f43a0568cc8c4d20072255f6feeeb82479085af9eb3d601522e65806373",
+      "packaged_bytes": 56
+    },
+    {
+      "path": "outputs/World25/SnowPass/BeforePerf.log",
+      "source_bytes": 828,
+      "source_sha256": "1699e46c8fb5036adf8e467e10e66828e71b4576d96813235fee828e62b28465",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/BeforePerf.log.filtered.txt",
+      "packaged_sha256": "d2a89790fd3231dc55d23236cb011763b4b98ca4f51d7d2b32063a8e7d919077",
+      "packaged_bytes": 295,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/SnowPass/BeforeTimings.csv",
+      "source_bytes": 69908,
+      "source_sha256": "f2945a2c0b26d4a9b7c7404486df1d7be145c55b7fc7fe4ffacaf7345342ae3e",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/BeforeTimings.csv",
+      "packaged_sha256": "f2945a2c0b26d4a9b7c7404486df1d7be145c55b7fc7fe4ffacaf7345342ae3e",
+      "packaged_bytes": 69908,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/BuildRelief.py",
+      "source_bytes": 1967,
+      "source_sha256": "d3c12ac2bf69f4b62984398ad674a06073ff36ec0cdeeb7f545518683b077500",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/BuildRelief.py",
+        "reference": "outputs/World25/SnowPass/BuildRelief.py",
+        "sha256": "d3c12ac2bf69f4b62984398ad674a06073ff36ec0cdeeb7f545518683b077500"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Contours.py",
+      "source_bytes": 1517,
+      "source_sha256": "49abd7149d10921daa0ad253dcd2cb020865f024d789f01d914e638fd735596f",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/Contours.py",
+      "packaged_sha256": "49abd7149d10921daa0ad253dcd2cb020865f024d789f01d914e638fd735596f",
+      "packaged_bytes": 1517,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Detail.gd",
+      "source_bytes": 2119,
+      "source_sha256": "9a3d1fc29acfcfaf7b7c85b77f146899a4e3c5049fbc0c4905076e160fd2f5cd",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Detail.gd",
+        "reference": "outputs/World25/SnowPass/Detail.gd",
+        "sha256": "9a3d1fc29acfcfaf7b7c85b77f146899a4e3c5049fbc0c4905076e160fd2f5cd"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/FinalPerf.log",
+      "source_bytes": 838,
+      "source_sha256": "50d419a130402049b0fc51e2678e46b303c8aefba4806bc410ac02eec214a2c5",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/FinalPerf.log.filtered.txt",
+      "packaged_sha256": "9909688beea0931b6c1132d4ab21710d40b5aa6b319fe697181cd8406523afd3",
+      "packaged_bytes": 305,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/SnowPass/FinalView.log",
+      "source_bytes": 1175,
+      "source_sha256": "b5509370d24a704f4fb72927dfd2683efe0facdd4766f354b3a1aa378e11ed4f",
+      "category": "World25/SnowPass",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/AtlasRender/BridgeViews.log.filtered.txt",
+      "packaged_sha256": "31abf71557b8a79a915e314120bdafbab0a0c6ee239c276789c9b61a2e260752",
+      "packaged_bytes": 132
+    },
+    {
+      "path": "outputs/World25/SnowPass/FinalWalk.log",
+      "source_bytes": 1145,
+      "source_sha256": "b71808d5dfae525283835a7c6743ae56c9383255c3e4867eec28ea4831028eea",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/FinalWalk.log.filtered.txt",
+      "packaged_sha256": "21350563b4f076ed92a5a36db1195b68a9aaf40a6d5fc97e0e79b877f5cf8429",
+      "packaged_bytes": 721,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/SnowPass/FitRocks.py",
+      "source_bytes": 1229,
+      "source_sha256": "969ba0864ef4d7ca191e9faa52efff184660b40198ddc809864ef16bad2408cb",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/FitRocks.py",
+        "reference": "outputs/World25/SnowPass/FitRocks.py",
+        "sha256": "969ba0864ef4d7ca191e9faa52efff184660b40198ddc809864ef16bad2408cb"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Launcher.log",
+      "source_bytes": 651,
+      "source_sha256": "8c088924c31ca52b0d81f34699a7eee6abfd15501ef457ab4c3d29a931c8437c",
+      "category": "World25/SnowPass",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/AtlasRender/BridgeViews.log.filtered.txt",
+      "packaged_sha256": "31abf71557b8a79a915e314120bdafbab0a0c6ee239c276789c9b61a2e260752",
+      "packaged_bytes": 132
+    },
+    {
+      "path": "outputs/World25/SnowPass/Look.py",
+      "source_bytes": 356,
+      "source_sha256": "f9cc39fdf1e70d00ede9ede12cbd48fb18905a41b8bc42b271034e3600b52682",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/Look.py",
+      "packaged_sha256": "f9cc39fdf1e70d00ede9ede12cbd48fb18905a41b8bc42b271034e3600b52682",
+      "packaged_bytes": 356,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Pack.gd",
+      "source_bytes": 445,
+      "source_sha256": "e81b613fc257b523da5744dd5f9605038f2203f7be59efa18ac830bcce430c0d",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Pack.gd",
+        "reference": "outputs/World25/SnowPass/Pack.gd",
+        "sha256": "e81b613fc257b523da5744dd5f9605038f2203f7be59efa18ac830bcce430c0d"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Perf.gd",
+      "source_bytes": 3164,
+      "source_sha256": "6d8936f65c010bf626ba418071fa5be6e9a09bf59a236f714dc723dd93077994",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Perf.gd",
+        "reference": "outputs/World25/SnowPass/Perf.gd",
+        "sha256": "6d8936f65c010bf626ba418071fa5be6e9a09bf59a236f714dc723dd93077994"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Play.cmd",
+      "source_bytes": 499,
+      "source_sha256": "dae65efec579ac437179b483b9d523a7e480bd59257365cefeb021d8c06fbabb",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Play.cmd",
+        "reference": "outputs/World25/SnowPass/Play.cmd",
+        "sha256": "dae65efec579ac437179b483b9d523a7e480bd59257365cefeb021d8c06fbabb"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Refine.py",
+      "source_bytes": 1911,
+      "source_sha256": "53dc8fb63ef9383ccd7f55ce50ce009393b1d29b0fbac988b6458fce6bbf9fc6",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Refine.py",
+        "reference": "outputs/World25/SnowPass/Refine.py",
+        "sha256": "53dc8fb63ef9383ccd7f55ce50ce009393b1d29b0fbac988b6458fce6bbf9fc6"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Relief.f32",
+      "source_bytes": 28704,
+      "source_sha256": "ac98ffcd4dd0d46ce9be8593a53470e20ebd863aef02e2b723854f086715c55a",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Relief.f32",
+        "reference": "outputs/World25/SnowPass/Relief.f32",
+        "sha256": "ac98ffcd4dd0d46ce9be8593a53470e20ebd863aef02e2b723854f086715c55a"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Relief.json",
+      "source_bytes": 138,
+      "source_sha256": "42d57402cb438d91a90fa30fe26a5b8070a23c2a90509099e5229e360b410e22",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Relief.json",
+        "reference": "outputs/World25/SnowPass/Relief.json",
+        "sha256": "42d57402cb438d91a90fa30fe26a5b8070a23c2a90509099e5229e360b410e22"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Review.gd",
+      "source_bytes": 955,
+      "source_sha256": "5397a3e0ad201df495613f0888a4dba9ad5027130eec0ed9746a00bd338dde1f",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Review.gd",
+        "reference": "outputs/World25/SnowPass/Review.gd",
+        "sha256": "5397a3e0ad201df495613f0888a4dba9ad5027130eec0ed9746a00bd338dde1f"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/RouteTest.py",
+      "source_bytes": 3230,
+      "source_sha256": "b29429b01e627ed65e8d64e3d2f5e43b8b98b55390f5e66520ac1f62a1eb39bd",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/RouteTest.py",
+        "reference": "outputs/World25/SnowPass/RouteTest.py",
+        "sha256": "b29429b01e627ed65e8d64e3d2f5e43b8b98b55390f5e66520ac1f62a1eb39bd"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Scout.py",
+      "source_bytes": 362,
+      "source_sha256": "ed272e2221fd400556bfef62fd5e72759e31980cc2f0cee710f3a5bd0a842b75",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/Scout.py",
+      "packaged_sha256": "ed272e2221fd400556bfef62fd5e72759e31980cc2f0cee710f3a5bd0a842b75",
+      "packaged_bytes": 362,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Start.py",
+      "source_bytes": 1306,
+      "source_sha256": "5dda06b137b53b2fabcb5f9c19bff2b36e45ccd2d20d9ade054d374040492892",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/Start.py",
+      "packaged_sha256": "5dda06b137b53b2fabcb5f9c19bff2b36e45ccd2d20d9ade054d374040492892",
+      "packaged_bytes": 1306,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Survey.gd",
+      "source_bytes": 1566,
+      "source_sha256": "14b056f671588ef3053fbcc52ebd204e17ef513c8ea20e19dc70a8329e70ed75",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Survey.gd",
+        "reference": "outputs/World25/SnowPass/Survey.gd",
+        "sha256": "14b056f671588ef3053fbcc52ebd204e17ef513c8ea20e19dc70a8329e70ed75"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Walk.gd",
+      "source_bytes": 6023,
+      "source_sha256": "95d12d2ceb6cd3353b82817d654fb17805e5a6cf51775ef0cf6aca6a12fd809e",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/Walk.gd",
+        "reference": "outputs/World25/SnowPass/Walk.gd",
+        "sha256": "95d12d2ceb6cd3353b82817d654fb17805e5a6cf51775ef0cf6aca6a12fd809e"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/Walk.log",
+      "source_bytes": 1016,
+      "source_sha256": "e7ac6edfe5468b11c91684c72662fb2ae561d249143f6ba22349d140c88bed1a",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/Walk.log.filtered.txt",
+      "packaged_sha256": "9aa525a5d0e5b9b5a2d337f526fa2830250662d4e36a453137f5768dba4f465b",
+      "packaged_bytes": 594,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/SnowPass/fixed.json",
+      "source_bytes": 455,
+      "source_sha256": "91cc0d526aa0329c3247590b3ad4ba22e0a488107ec13f97eae66216a7744f82",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/fixed.json",
+        "reference": "outputs/World25/SnowPass/fixed.json",
+        "sha256": "91cc0d526aa0329c3247590b3ad4ba22e0a488107ec13f97eae66216a7744f82"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/line.json",
+      "source_bytes": 8507,
+      "source_sha256": "cf5a4766ffc1376a935e1985c133a2bbfd286efa183decc0bf6d61e07295912c",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/line.json",
+        "reference": "outputs/World25/SnowPass/line.json",
+        "sha256": "cf5a4766ffc1376a935e1985c133a2bbfd286efa183decc0bf6d61e07295912c"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/originals/commons.gd",
+      "source_bytes": 74552,
+      "source_sha256": "abf80345301195205b82257bb8b79bf504c6f48f0f757cfca71778b90fc35d5f",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/originals/commons.gd",
+      "packaged_sha256": "abf80345301195205b82257bb8b79bf504c6f48f0f757cfca71778b90fc35d5f",
+      "packaged_bytes": 74552,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/originals/steppe.gdshader",
+      "source_bytes": 22161,
+      "source_sha256": "1a0582dd08afe62caf06651a57b82f39964db430225df08c17da14a219fe0fda",
+      "category": "World25/SnowPass",
+      "status": "stored",
+      "entry": "outputs/World25/SnowPass/originals/steppe.gdshader",
+      "packaged_sha256": "1a0582dd08afe62caf06651a57b82f39964db430225df08c17da14a219fe0fda",
+      "packaged_bytes": 22161,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/SnowPass/rock.glsl",
+      "source_bytes": 912,
+      "source_sha256": "e50f05a998d260b8b319a3a0e94a259cf0dc759722d80b814757a904628a9a1c",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/rock.glsl",
+        "reference": "outputs/Hamlet/Walk/snowpass_rock.gdshader",
+        "sha256": "e50f05a998d260b8b319a3a0e94a259cf0dc759722d80b814757a904628a9a1c"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/scree.gd.txt",
+      "source_bytes": 3665,
+      "source_sha256": "e640b62d3aaf357ea923671c93d4ec3648062f9bac9f1a2ffac0f958d018113b",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/scree.gd.txt",
+        "reference": "outputs/Hamlet/Walk/snowpass_scree.gd",
+        "sha256": "e640b62d3aaf357ea923671c93d4ec3648062f9bac9f1a2ffac0f958d018113b"
+      }
+    },
+    {
+      "path": "outputs/World25/SnowPass/winter.glsl",
+      "source_bytes": 2717,
+      "source_sha256": "94d75d0c38338a3cd08402aee2bc80df2b170055fd6b4e5d8d738da8e0f51fcd",
+      "category": "World25/SnowPass",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/SnowPass/winter.glsl",
+        "reference": "outputs/World25/SnowPass/winter.glsl",
+        "sha256": "94d75d0c38338a3cd08402aee2bc80df2b170055fd6b4e5d8d738da8e0f51fcd"
+      }
+    },
+    {
+      "path": "outputs/World25/TrailI/Timings.csv",
+      "source_bytes": 63151,
+      "source_sha256": "f293f0b718a25e91abaa714a3d0c3c1730580b0b650b5044310fa17203faf696",
+      "category": "World25/TrailI",
+      "status": "stored",
+      "entry": "outputs/World25/TrailI/Timings.csv",
+      "packaged_sha256": "f293f0b718a25e91abaa714a3d0c3c1730580b0b650b5044310fa17203faf696",
+      "packaged_bytes": 63151,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/TrailI/perfF.log",
+      "source_bytes": 921,
+      "source_sha256": "c3fb72b39bda3168801a59ddf4fb7f497121c4b4b5da54be27ae7f26f40131dd",
+      "category": "World25/TrailI",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/CanopyF/perfF.log.filtered.txt",
+      "packaged_sha256": "a6de992a183af9fd8efb775071d26d8e2da431a0cf8a2ab51b524aeae8fce95b",
+      "packaged_bytes": 387
+    },
+    {
+      "path": "outputs/World25/TrailI/trailI.log",
+      "source_bytes": 1253,
+      "source_sha256": "5c71cc125d1df899ac7daee043f9cef87dc88b19e2af5b3285181b0da5ac9f2c",
+      "category": "World25/TrailI",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/TrailI/trailPerf.log",
+      "source_bytes": 1097,
+      "source_sha256": "6649a00a221a0f8be17dd2d8f7922ef59806107e8309367b12248c5927a89663",
+      "category": "World25/TrailI",
+      "status": "stored",
+      "entry": "outputs/World25/TrailI/trailPerf.log.filtered.txt",
+      "packaged_sha256": "4356957e0476d32b1f3bc062c1406de9b62dbaa24c018952ec2cbee779ce83cf",
+      "packaged_bytes": 560,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "outputs/World25/West/world-v2.json",
+      "source_bytes": 19017,
+      "source_sha256": "7730acc0d45fa0da13f4dc31fed00dd30469a45dc9c84a8d057e980a1a32f16a",
+      "category": "World25/West",
+      "status": "stored",
+      "entry": "outputs/World25/West/world-v2.json",
+      "packaged_sha256": "7730acc0d45fa0da13f4dc31fed00dd30469a45dc9c84a8d057e980a1a32f16a",
+      "packaged_bytes": 19017,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West2/Run.csv",
+      "source_bytes": 104708,
+      "source_sha256": "0bee3f57cd614857f477aa99b81d2cc655f804919b3bc664bf4282a15df54b42",
+      "category": "World25/West2",
+      "status": "stored",
+      "entry": "outputs/World25/West2/Run.csv",
+      "packaged_sha256": "0bee3f57cd614857f477aa99b81d2cc655f804919b3bc664bf4282a15df54b42",
+      "packaged_bytes": 104708,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West3/Run.csv",
+      "source_bytes": 105607,
+      "source_sha256": "810d8bfc5e7c5760070d69d9925fdaac835a08547ebda2cce389f8f6468ee522",
+      "category": "World25/West3",
+      "status": "stored",
+      "entry": "outputs/World25/West3/Run.csv",
+      "packaged_sha256": "810d8bfc5e7c5760070d69d9925fdaac835a08547ebda2cce389f8f6468ee522",
+      "packaged_bytes": 105607,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West3/Stress.csv",
+      "source_bytes": 323599,
+      "source_sha256": "2cb20559089c26ed18c94a2a727d9cfd29ddcc3d462ef8252267e3adc6dc1f28",
+      "category": "World25/West3",
+      "status": "stored",
+      "entry": "outputs/World25/West3/Stress.csv",
+      "packaged_sha256": "2cb20559089c26ed18c94a2a727d9cfd29ddcc3d462ef8252267e3adc6dc1f28",
+      "packaged_bytes": 323599,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West3/engine.log",
+      "source_bytes": 1460,
+      "source_sha256": "c4f0add26f84dc0cbd106647fdb70670ffca3734ebfc5b639781ccd461b60b6c",
+      "category": "World25/West3",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/West3_A/Run.csv",
+      "source_bytes": 95340,
+      "source_sha256": "2e165d8251ab7176b8e5715197843afc1f2e20e30537d23aa24e5b9431098410",
+      "category": "World25/West3_A",
+      "status": "stored",
+      "entry": "outputs/World25/West3_A/Run.csv",
+      "packaged_sha256": "2e165d8251ab7176b8e5715197843afc1f2e20e30537d23aa24e5b9431098410",
+      "packaged_bytes": 95340,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West3_A/engine.log",
+      "source_bytes": 1460,
+      "source_sha256": "f38a1cdba76f5a8ba65bd214e17414bd8be84969a5de8088e829f05151ad355b",
+      "category": "World25/West3_A",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/West3_B/Run.csv",
+      "source_bytes": 104160,
+      "source_sha256": "d1b8144d216c281702932b3727d3996c35bd604b9c900aa7760c69ce3ceea0d1",
+      "category": "World25/West3_B",
+      "status": "stored",
+      "entry": "outputs/World25/West3_B/Run.csv",
+      "packaged_sha256": "d1b8144d216c281702932b3727d3996c35bd604b9c900aa7760c69ce3ceea0d1",
+      "packaged_bytes": 104160,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West3_B/engine.log",
+      "source_bytes": 1460,
+      "source_sha256": "0523a3343aeda7c6462fe244fea90e48f7e4692d8cf3d9fef1fe65e535cfc043",
+      "category": "World25/West3_B",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/West4/Run.csv",
+      "source_bytes": 102969,
+      "source_sha256": "68badc9354c333be104b0c0b65c5abb9ccf7e4defcacf7daafaf94f4ad7b9dd1",
+      "category": "World25/West4",
+      "status": "stored",
+      "entry": "outputs/World25/West4/Run.csv",
+      "packaged_sha256": "68badc9354c333be104b0c0b65c5abb9ccf7e4defcacf7daafaf94f4ad7b9dd1",
+      "packaged_bytes": 102969,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West4/Stress.csv",
+      "source_bytes": 289214,
+      "source_sha256": "4182ddd9889e25307c29087edc3c83812fe58093665b5269150a06cc00a15c73",
+      "category": "World25/West4",
+      "status": "stored",
+      "entry": "outputs/World25/West4/Stress.csv",
+      "packaged_sha256": "4182ddd9889e25307c29087edc3c83812fe58093665b5269150a06cc00a15c73",
+      "packaged_bytes": 289214,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/West4/engine.log",
+      "source_bytes": 1602,
+      "source_sha256": "1de36a0aaaee49522ad064e8773a92f69ea678d29bec96f6714c35b40ff76b65",
+      "category": "World25/West4",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/WestCheck_20261222_114858_492/Run.csv",
+      "source_bytes": 104865,
+      "source_sha256": "fba0841e38d5f7d77210af1dc39ba0f36f2414160b1e1092ce003881d0d5d6bd",
+      "category": "World25/WestCheck_20261222_114858_492",
+      "status": "stored",
+      "entry": "outputs/World25/WestCheck_20261222_114858_492/Run.csv",
+      "packaged_sha256": "fba0841e38d5f7d77210af1dc39ba0f36f2414160b1e1092ce003881d0d5d6bd",
+      "packaged_bytes": 104865,
+      "processing": "original"
+    },
+    {
+      "path": "outputs/World25/WestCheck_20261222_114858_492/engine.log",
+      "source_bytes": 696,
+      "source_sha256": "0254a0da53fd72290f0fc84ac476e5188c129fde0ad0c8f929e3731b2984ff17",
+      "category": "World25/WestCheck_20261222_114858_492",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "outputs/World25/north.f32",
+      "source_bytes": 81204,
+      "source_sha256": "11159385f1d005fe3f1f2c7a20fcde708eee71723235af975430c6598eaba24f",
+      "category": "map global config",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/north.f32",
+        "reference": "outputs/World25/north.f32",
+        "sha256": "11159385f1d005fe3f1f2c7a20fcde708eee71723235af975430c6598eaba24f"
+      }
+    },
+    {
+      "path": "outputs/World25/world.json",
+      "source_bytes": 3036,
+      "source_sha256": "079ae785b57a59cb9afbef5d49f3f93d4be997678cf9fdb90a779796e72e9636",
+      "category": "map global config",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "outputs/World25/world.json",
+        "reference": "outputs/World25/world.json",
+        "sha256": "079ae785b57a59cb9afbef5d49f3f93d4be997678cf9fdb90a779796e72e9636"
+      }
+    },
+    {
+      "path": "work/Atlas.bin",
+      "source_bytes": 11316496,
+      "source_sha256": "02bcec91c01c6e3c831d98f595450271925c99af891b4d36c2daad424373a034",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/Atlas.bin",
+        "reference": "work/Atlas.bin",
+        "sha256": "02bcec91c01c6e3c831d98f595450271925c99af891b4d36c2daad424373a034"
+      }
+    },
+    {
+      "path": "work/Atlas1/AtlasItems.res",
+      "source_bytes": 470489,
+      "source_sha256": "985d379bbf7f4b0adb74f65c8f73a265c75a25f1fb24d0b0a88178a8dd9cd529",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/AtlasItems.res",
+      "packaged_sha256": "985d379bbf7f4b0adb74f65c8f73a265c75a25f1fb24d0b0a88178a8dd9cd529",
+      "packaged_bytes": 470489,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/atlas_bake.py",
+      "source_bytes": 9161,
+      "source_sha256": "bfde8443a65f09aeef199c6e0e0d972e5b17d6197f310918de6d21f932604eba",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/atlas_bake.py",
+      "packaged_sha256": "bfde8443a65f09aeef199c6e0e0d972e5b17d6197f310918de6d21f932604eba",
+      "packaged_bytes": 9161,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/atlas_water.gdshader",
+      "source_bytes": 537,
+      "source_sha256": "03b074e2f0d5c84330fe641bcba9a159fc64047a873479a7f2922ec1ee4963a2",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/atlas_water.gdshader",
+      "packaged_sha256": "03b074e2f0d5c84330fe641bcba9a159fc64047a873479a7f2922ec1ee4963a2",
+      "packaged_bytes": 537,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/commons.gd",
+      "source_bytes": 62420,
+      "source_sha256": "e0d8fbf63245268ff5d062c4a4dd2491141add21089407840ea754d157a8832f",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/commons.gd",
+      "packaged_sha256": "e0d8fbf63245268ff5d062c4a4dd2491141add21089407840ea754d157a8832f",
+      "packaged_bytes": 62420,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/silkgrass.gdshader",
+      "source_bytes": 3078,
+      "source_sha256": "87eff945534432ec9659dc351e443306de2cfa0d6434e4985a72836282d4d53e",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/silkgrass.gdshader",
+      "packaged_sha256": "87eff945534432ec9659dc351e443306de2cfa0d6434e4985a72836282d4d53e",
+      "packaged_bytes": 3078,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/steppe.gdshader",
+      "source_bytes": 17630,
+      "source_sha256": "2eef9a496cd781d40bddce3c56803b68050130ae98b289e78bd4a90c41705825",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/steppe.gdshader",
+      "packaged_sha256": "2eef9a496cd781d40bddce3c56803b68050130ae98b289e78bd4a90c41705825",
+      "packaged_bytes": 17630,
+      "processing": "original"
+    },
+    {
+      "path": "work/Atlas1/west_cliff.gdshader",
+      "source_bytes": 5912,
+      "source_sha256": "d9426558022a021617ba2b396aa18e6e91692b830370ea489e219374d85f7e1c",
+      "category": "historic map snapshot / Atlas1",
+      "status": "stored",
+      "entry": "work/Atlas1/west_cliff.gdshader",
+      "packaged_sha256": "d9426558022a021617ba2b396aa18e6e91692b830370ea489e219374d85f7e1c",
+      "packaged_bytes": 5912,
+      "processing": "original"
+    },
+    {
+      "path": "work/AtlasBackWest4/commons.gd",
+      "source_bytes": 59724,
+      "source_sha256": "f8ef5479ae01853227ddfccdb722af8e885302265c75ce9ba9f8413ba04e389f",
+      "category": "historic map snapshot / AtlasBackWest4",
+      "status": "stored",
+      "entry": "work/AtlasBackWest4/commons.gd",
+      "packaged_sha256": "f8ef5479ae01853227ddfccdb722af8e885302265c75ce9ba9f8413ba04e389f",
+      "packaged_bytes": 59724,
+      "processing": "original"
+    },
+    {
+      "path": "work/AtlasBackWest4/moors.gdshader",
+      "source_bytes": 1769,
+      "source_sha256": "db2940653fb46800d6657b5c909b2b75fb538dd91cec71180d1d756205b8a634",
+      "category": "historic map snapshot / AtlasBackWest4",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/moors.gdshader",
+        "reference": "outputs/Hamlet/Walk/moors.gdshader",
+        "sha256": "db2940653fb46800d6657b5c909b2b75fb538dd91cec71180d1d756205b8a634"
+      }
+    },
+    {
+      "path": "work/AtlasBackWest4/steppe.gdshader",
+      "source_bytes": 16699,
+      "source_sha256": "17cc36991d94eac00b038785b73990d754496f95f5608068abe8f5af15970ba5",
+      "category": "historic map snapshot / AtlasBackWest4",
+      "status": "stored",
+      "entry": "work/AtlasBackWest4/steppe.gdshader",
+      "packaged_sha256": "17cc36991d94eac00b038785b73990d754496f95f5608068abe8f5af15970ba5",
+      "packaged_bytes": 16699,
+      "processing": "original"
+    },
+    {
+      "path": "work/AtlasBackWest4/west_cliff.gdshader",
+      "source_bytes": 5912,
+      "source_sha256": "d9426558022a021617ba2b396aa18e6e91692b830370ea489e219374d85f7e1c",
+      "category": "historic map snapshot / AtlasBackWest4",
+      "status": "alias-in-this-package",
+      "entry": "work/Atlas1/west_cliff.gdshader",
+      "packaged_sha256": "d9426558022a021617ba2b396aa18e6e91692b830370ea489e219374d85f7e1c",
+      "packaged_bytes": 5912
+    },
+    {
+      "path": "work/AtlasBeforeLock.bin",
+      "source_bytes": 783960,
+      "source_sha256": "4737877a85188feca200aeb1add01613096fcaf02df41bab12e3f4db1ec57cda",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/AtlasBeforeLock.bin",
+        "reference": "work/AtlasBeforeLock.bin",
+        "sha256": "4737877a85188feca200aeb1add01613096fcaf02df41bab12e3f4db1ec57cda"
+      }
+    },
+    {
+      "path": "work/AtlasItems.bin",
+      "source_bytes": 783960,
+      "source_sha256": "fe49417ff76cba02fdee2c5c936195f64ec9cff62404743eb4f21b01049e794b",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/AtlasItems.bin",
+        "reference": "work/AtlasItems.bin",
+        "sha256": "fe49417ff76cba02fdee2c5c936195f64ec9cff62404743eb4f21b01049e794b"
+      }
+    },
+    {
+      "path": "work/AtlasOld.gd",
+      "source_bytes": 449,
+      "source_sha256": "e3764c6443b2e4b75834128297dd1d586247edae7b6016529981dfec7d999d93",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/AtlasOld.gd",
+        "reference": "work/AtlasOld.gd",
+        "sha256": "e3764c6443b2e4b75834128297dd1d586247edae7b6016529981dfec7d999d93"
+      }
+    },
+    {
+      "path": "work/AtlasPack.gd",
+      "source_bytes": 404,
+      "source_sha256": "c1156906f3ad60acb12cc7df44c04101c3af0c6f934e706bf2e0c01713d1253e",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/AtlasPack.gd",
+        "reference": "work/AtlasPack.gd",
+        "sha256": "c1156906f3ad60acb12cc7df44c04101c3af0c6f934e706bf2e0c01713d1253e"
+      }
+    },
+    {
+      "path": "work/AtlasTest.gd",
+      "source_bytes": 3115,
+      "source_sha256": "540cc31c320b6e5f2216ac7dd6f0d324bc76a4b1d85e67deea9807d1c0a851ac",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/AtlasTest.gd",
+        "reference": "work/AtlasTest.gd",
+        "sha256": "540cc31c320b6e5f2216ac7dd6f0d324bc76a4b1d85e67deea9807d1c0a851ac"
+      }
+    },
+    {
+      "path": "work/BeforeCanopyC/commons.gd",
+      "source_bytes": 64140,
+      "source_sha256": "8f4fb0b7705b78f3a5330efac5a7f9a0fe2ba1f4d2d36511c6d7d1e386e683fb",
+      "category": "historic map snapshot / BeforeCanopyC",
+      "status": "stored",
+      "entry": "work/BeforeCanopyC/commons.gd",
+      "packaged_sha256": "8f4fb0b7705b78f3a5330efac5a7f9a0fe2ba1f4d2d36511c6d7d1e386e683fb",
+      "packaged_bytes": 64140,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeCanopyC/forest.gdshader",
+      "source_bytes": 4398,
+      "source_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "category": "historic map snapshot / BeforeCanopyC",
+      "status": "stored",
+      "entry": "work/BeforeCanopyC/forest.gdshader",
+      "packaged_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "packaged_bytes": 4398,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeCanopyC/grove.gdshader",
+      "source_bytes": 2783,
+      "source_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "category": "historic map snapshot / BeforeCanopyC",
+      "status": "stored",
+      "entry": "work/BeforeCanopyC/grove.gdshader",
+      "packaged_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "packaged_bytes": 2783,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeCanopyC/silkgrass.gdshader",
+      "source_bytes": 3372,
+      "source_sha256": "c6b624a2e075cffeb4d5525a5aca051e2a2550888a6d487c5b59a31f461043f7",
+      "category": "historic map snapshot / BeforeCanopyC",
+      "status": "stored",
+      "entry": "work/BeforeCanopyC/silkgrass.gdshader",
+      "packaged_sha256": "c6b624a2e075cffeb4d5525a5aca051e2a2550888a6d487c5b59a31f461043f7",
+      "packaged_bytes": 3372,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeCanopyC/steppe.gdshader",
+      "source_bytes": 18390,
+      "source_sha256": "bd02af3e349253500ee13879ce9484bd5675f867cf93c409dd549eeb47c3722f",
+      "category": "historic map snapshot / BeforeCanopyC",
+      "status": "stored",
+      "entry": "work/BeforeCanopyC/steppe.gdshader",
+      "packaged_sha256": "bd02af3e349253500ee13879ce9484bd5675f867cf93c409dd549eeb47c3722f",
+      "packaged_bytes": 18390,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeD/commons.gd",
+      "source_bytes": 67417,
+      "source_sha256": "86aadf88dd6959ee2bbfb0943c2a9abec58bcdf5e86fcc6afbf8fe6023e66511",
+      "category": "historic map snapshot / BeforeD",
+      "status": "stored",
+      "entry": "work/BeforeD/commons.gd",
+      "packaged_sha256": "86aadf88dd6959ee2bbfb0943c2a9abec58bcdf5e86fcc6afbf8fe6023e66511",
+      "packaged_bytes": 67417,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeD/forest.gdshader",
+      "source_bytes": 4398,
+      "source_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "category": "historic map snapshot / BeforeD",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeCanopyC/forest.gdshader",
+      "packaged_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "packaged_bytes": 4398
+    },
+    {
+      "path": "work/BeforeD/grove.gdshader",
+      "source_bytes": 2783,
+      "source_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "category": "historic map snapshot / BeforeD",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeCanopyC/grove.gdshader",
+      "packaged_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "packaged_bytes": 2783
+    },
+    {
+      "path": "work/BeforeD/silkgrass.gdshader",
+      "source_bytes": 4129,
+      "source_sha256": "c4abec5877affbf959076752ae0dc1f4a90d8af66e5cdc6f552437bea01ec253",
+      "category": "historic map snapshot / BeforeD",
+      "status": "stored",
+      "entry": "work/BeforeD/silkgrass.gdshader",
+      "packaged_sha256": "c4abec5877affbf959076752ae0dc1f4a90d8af66e5cdc6f552437bea01ec253",
+      "packaged_bytes": 4129,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeD/steppe.gdshader",
+      "source_bytes": 18763,
+      "source_sha256": "21c7977eda036d49e210524734d6f4d6b0daedc528f4a4ea88c39310507ecbcc",
+      "category": "historic map snapshot / BeforeD",
+      "status": "stored",
+      "entry": "work/BeforeD/steppe.gdshader",
+      "packaged_sha256": "21c7977eda036d49e210524734d6f4d6b0daedc528f4a4ea88c39310507ecbcc",
+      "packaged_bytes": 18763,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeE/commons.gd",
+      "source_bytes": 69673,
+      "source_sha256": "839e362a0851ef7a86ddaa92f6f81692a9cb8ba965958aa1c10a4c9f950f7dc8",
+      "category": "historic map snapshot / BeforeE",
+      "status": "stored",
+      "entry": "work/BeforeE/commons.gd",
+      "packaged_sha256": "839e362a0851ef7a86ddaa92f6f81692a9cb8ba965958aa1c10a4c9f950f7dc8",
+      "packaged_bytes": 69673,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeE/forest.gdshader",
+      "source_bytes": 4398,
+      "source_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "category": "historic map snapshot / BeforeE",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeCanopyC/forest.gdshader",
+      "packaged_sha256": "d1cdee965d111b644c840508e1b43995f0cda151eadad61cf81ee0982f708767",
+      "packaged_bytes": 4398
+    },
+    {
+      "path": "work/BeforeE/grove.gdshader",
+      "source_bytes": 2783,
+      "source_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "category": "historic map snapshot / BeforeE",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeCanopyC/grove.gdshader",
+      "packaged_sha256": "0fdc5dd342a88030d3f33e1bc089ed18e1e6d6dd2075d280285c3052502cd03d",
+      "packaged_bytes": 2783
+    },
+    {
+      "path": "work/BeforeE/silkgrass.gdshader",
+      "source_bytes": 4129,
+      "source_sha256": "c4abec5877affbf959076752ae0dc1f4a90d8af66e5cdc6f552437bea01ec253",
+      "category": "historic map snapshot / BeforeE",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeD/silkgrass.gdshader",
+      "packaged_sha256": "c4abec5877affbf959076752ae0dc1f4a90d8af66e5cdc6f552437bea01ec253",
+      "packaged_bytes": 4129
+    },
+    {
+      "path": "work/BeforeE/steppe.gdshader",
+      "source_bytes": 18763,
+      "source_sha256": "21c7977eda036d49e210524734d6f4d6b0daedc528f4a4ea88c39310507ecbcc",
+      "category": "historic map snapshot / BeforeE",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeD/steppe.gdshader",
+      "packaged_sha256": "21c7977eda036d49e210524734d6f4d6b0daedc528f4a4ea88c39310507ecbcc",
+      "packaged_bytes": 18763
+    },
+    {
+      "path": "work/BeforeF/commons.gd",
+      "source_bytes": 72745,
+      "source_sha256": "e0085b74e670db23084ff4b4f399b35bc15b037f0d49b7c6a6d7c212274aeb8f",
+      "category": "historic map snapshot / BeforeF",
+      "status": "stored",
+      "entry": "work/BeforeF/commons.gd",
+      "packaged_sha256": "e0085b74e670db23084ff4b4f399b35bc15b037f0d49b7c6a6d7c212274aeb8f",
+      "packaged_bytes": 72745,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeF/forest.gdshader",
+      "source_bytes": 4555,
+      "source_sha256": "ff2d87e25e003367ca9e4b2701300c262019812bdfadc5bb7364809e062256e1",
+      "category": "historic map snapshot / BeforeF",
+      "status": "stored",
+      "entry": "work/BeforeF/forest.gdshader",
+      "packaged_sha256": "ff2d87e25e003367ca9e4b2701300c262019812bdfadc5bb7364809e062256e1",
+      "packaged_bytes": 4555,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeF/grove.gdshader",
+      "source_bytes": 2933,
+      "source_sha256": "6916ad0b039d34d1346d232c8c7f6c365c6ec68753c5fc999e2bf59eb678d9a7",
+      "category": "historic map snapshot / BeforeF",
+      "status": "stored",
+      "entry": "work/BeforeF/grove.gdshader",
+      "packaged_sha256": "6916ad0b039d34d1346d232c8c7f6c365c6ec68753c5fc999e2bf59eb678d9a7",
+      "packaged_bytes": 2933,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeF/silkgrass.gdshader",
+      "source_bytes": 4350,
+      "source_sha256": "f3ec3ad2de61d10883d24ebc34f6b821fa2f374667ccd70ebee97afaa785139f",
+      "category": "historic map snapshot / BeforeF",
+      "status": "stored",
+      "entry": "work/BeforeF/silkgrass.gdshader",
+      "packaged_sha256": "f3ec3ad2de61d10883d24ebc34f6b821fa2f374667ccd70ebee97afaa785139f",
+      "packaged_bytes": 4350,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeF/steppe.gdshader",
+      "source_bytes": 19109,
+      "source_sha256": "ad96306005747272237daeabcae5ceb18a616881f59f1594cea37512d6aa8dee",
+      "category": "historic map snapshot / BeforeF",
+      "status": "stored",
+      "entry": "work/BeforeF/steppe.gdshader",
+      "packaged_sha256": "ad96306005747272237daeabcae5ceb18a616881f59f1594cea37512d6aa8dee",
+      "packaged_bytes": 19109,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeI/commons.gd",
+      "source_bytes": 73347,
+      "source_sha256": "9568d3b2bfcccd8411a37b5055270493e3ad6b39b68fa03dd40879b0d7a01478",
+      "category": "historic map snapshot / BeforeI",
+      "status": "stored",
+      "entry": "work/BeforeI/commons.gd",
+      "packaged_sha256": "9568d3b2bfcccd8411a37b5055270493e3ad6b39b68fa03dd40879b0d7a01478",
+      "packaged_bytes": 73347,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeI/waymark.gd",
+      "source_bytes": 11544,
+      "source_sha256": "f89ec6b8b6aac5c22f0d28e4ddd32e28f9ad6c7bc9626f17cbb34fca304f69e2",
+      "category": "historic map snapshot / BeforeI",
+      "status": "stored",
+      "entry": "work/BeforeI/waymark.gd",
+      "packaged_sha256": "f89ec6b8b6aac5c22f0d28e4ddd32e28f9ad6c7bc9626f17cbb34fca304f69e2",
+      "packaged_bytes": 11544,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeMill/commons.gd",
+      "source_bytes": 73333,
+      "source_sha256": "39e245990ee6ac301508b52413ea6744a49cfac1da83a8f4f89bb2a0eea5307a",
+      "category": "historic map snapshot / BeforeMill",
+      "status": "stored",
+      "entry": "work/BeforeMill/commons.gd",
+      "packaged_sha256": "39e245990ee6ac301508b52413ea6744a49cfac1da83a8f4f89bb2a0eea5307a",
+      "packaged_bytes": 73333,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeMill/waymark.gd",
+      "source_bytes": 11593,
+      "source_sha256": "d6a21695a9b0f6a454f3cd872881da8bd67e41cda71e98a4c5708d12cd340be7",
+      "category": "historic map snapshot / BeforeMill",
+      "status": "stored",
+      "entry": "work/BeforeMill/waymark.gd",
+      "packaged_sha256": "d6a21695a9b0f6a454f3cd872881da8bd67e41cda71e98a4c5708d12cd340be7",
+      "packaged_bytes": 11593,
+      "processing": "original"
+    },
+    {
+      "path": "work/BeforeTraverse/atlas_water.gdshader",
+      "source_bytes": 1715,
+      "source_sha256": "5f38d657f3853cc5b1c81fd870d3d0b6fa2050d233b932535b79fe0e5fa46562",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/atlas_water.gdshader",
+        "reference": "outputs/Hamlet/Walk/atlas_water.gdshader",
+        "sha256": "5f38d657f3853cc5b1c81fd870d3d0b6fa2050d233b932535b79fe0e5fa46562"
+      }
+    },
+    {
+      "path": "work/BeforeTraverse/commons.gd",
+      "source_bytes": 72745,
+      "source_sha256": "e0085b74e670db23084ff4b4f399b35bc15b037f0d49b7c6a6d7c212274aeb8f",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "alias-in-this-package",
+      "entry": "work/BeforeF/commons.gd",
+      "packaged_sha256": "e0085b74e670db23084ff4b4f399b35bc15b037f0d49b7c6a6d7c212274aeb8f",
+      "packaged_bytes": 72745
+    },
+    {
+      "path": "work/BeforeTraverse/forest.gdshader",
+      "source_bytes": 5500,
+      "source_sha256": "2d82bd8868b53ab6503f5c0736448a92253a5e153b57d5552bdf6a77b973c611",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/forest.gdshader",
+        "reference": "outputs/Hamlet/Walk/forest.gdshader",
+        "sha256": "2d82bd8868b53ab6503f5c0736448a92253a5e153b57d5552bdf6a77b973c611"
+      }
+    },
+    {
+      "path": "work/BeforeTraverse/grove.gdshader",
+      "source_bytes": 3878,
+      "source_sha256": "d256067a8715258c20b67090b8bf6ca07130875da40244770346d59e11db784c",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/grove.gdshader",
+        "reference": "outputs/Hamlet/Walk/grove.gdshader",
+        "sha256": "d256067a8715258c20b67090b8bf6ca07130875da40244770346d59e11db784c"
+      }
+    },
+    {
+      "path": "work/BeforeTraverse/silkgrass.gdshader",
+      "source_bytes": 4600,
+      "source_sha256": "589732c340927a48d0c38f77495701f1c32fb0c4aa37686552fcdb5cce1fb983",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/silkgrass.gdshader",
+        "reference": "outputs/Hamlet/Walk/silkgrass.gdshader",
+        "sha256": "589732c340927a48d0c38f77495701f1c32fb0c4aa37686552fcdb5cce1fb983"
+      }
+    },
+    {
+      "path": "work/BeforeTraverse/steppe.gdshader",
+      "source_bytes": 19190,
+      "source_sha256": "5337e65ef84f7d7473675d005dacc76781f6d76245df0d96a2c5ff89793e43f2",
+      "category": "historic map snapshot / BeforeTraverse",
+      "status": "stored",
+      "entry": "work/BeforeTraverse/steppe.gdshader",
+      "packaged_sha256": "5337e65ef84f7d7473675d005dacc76781f6d76245df0d96a2c5ff89793e43f2",
+      "packaged_bytes": 19190,
+      "processing": "original"
+    },
+    {
+      "path": "work/Bridge45.gd",
+      "source_bytes": 1299,
+      "source_sha256": "e692715ffd42ead8e9826695ed99640b26ea1e2d482669584c50b872e8180a8e",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Bridge45.gd",
+      "packaged_sha256": "e692715ffd42ead8e9826695ed99640b26ea1e2d482669584c50b872e8180a8e",
+      "packaged_bytes": 1299,
+      "processing": "original"
+    },
+    {
+      "path": "work/Canopy.gd",
+      "source_bytes": 2104,
+      "source_sha256": "cf31a7406e55710af951157dd3b8d6ed98953b112aa540b05003d520e986f41a",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Canopy.gd",
+      "packaged_sha256": "cf31a7406e55710af951157dd3b8d6ed98953b112aa540b05003d520e986f41a",
+      "packaged_bytes": 2104,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyC.py",
+      "source_bytes": 6832,
+      "source_sha256": "e78e36583552a49e6e1f3368512a3ca33843082b75b63a0217b9a4f485d11baa",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/CanopyC.py",
+        "reference": "work/CanopyC.py",
+        "sha256": "e78e36583552a49e6e1f3368512a3ca33843082b75b63a0217b9a4f485d11baa"
+      }
+    },
+    {
+      "path": "work/CanopyD.py",
+      "source_bytes": 3495,
+      "source_sha256": "54734f4f69723ae0d332ab7687e22ab56cfeee7a83eaec90cb331711a0b0085b",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/CanopyD.py",
+        "reference": "work/CanopyD.py",
+        "sha256": "54734f4f69723ae0d332ab7687e22ab56cfeee7a83eaec90cb331711a0b0085b"
+      }
+    },
+    {
+      "path": "work/CanopyE.py",
+      "source_bytes": 5458,
+      "source_sha256": "f0eadf9abf1b511d4c3e312527dbc1f490a4a54d7243ae93f7247cb241c2fb5d",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/CanopyE.py",
+        "reference": "work/CanopyE.py",
+        "sha256": "f0eadf9abf1b511d4c3e312527dbc1f490a4a54d7243ae93f7247cb241c2fb5d"
+      }
+    },
+    {
+      "path": "work/CanopyF.py",
+      "source_bytes": 2613,
+      "source_sha256": "c6b72cd32eaf8514999ff84dcf940ddea0946b3f0aba4cebb6d8e39ce3dfcd03",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/CanopyF.py",
+        "reference": "work/CanopyF.py",
+        "sha256": "c6b72cd32eaf8514999ff84dcf940ddea0946b3f0aba4cebb6d8e39ce3dfcd03"
+      }
+    },
+    {
+      "path": "work/CanopyFinal.gd",
+      "source_bytes": 4410,
+      "source_sha256": "45d2489c618b44d569fc4b400db4a686f21583338e7d9949486f952f37957137",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyFinal.gd",
+      "packaged_sha256": "45d2489c618b44d569fc4b400db4a686f21583338e7d9949486f952f37957137",
+      "packaged_bytes": 4410,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyInspect.gd",
+      "source_bytes": 4004,
+      "source_sha256": "1f39f2c9158e78a65f5bf5a54698fec9f11379468c377dd473be6280fa7c6430",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyInspect.gd",
+      "packaged_sha256": "1f39f2c9158e78a65f5bf5a54698fec9f11379468c377dd473be6280fa7c6430",
+      "packaged_bytes": 4004,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyPerf.gd",
+      "source_bytes": 1880,
+      "source_sha256": "229b23bb84bd622c0c91f40e284afc3bd75671e4729dbb81722c438c6e02476a",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyPerf.gd",
+      "packaged_sha256": "229b23bb84bd622c0c91f40e284afc3bd75671e4729dbb81722c438c6e02476a",
+      "packaged_bytes": 1880,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyReturn.gd",
+      "source_bytes": 1931,
+      "source_sha256": "e477c5e90db99beded6539841e2a695704799b0adbbee7594cd963f69a5ceb83",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyReturn.gd",
+      "packaged_sha256": "e477c5e90db99beded6539841e2a695704799b0adbbee7594cd963f69a5ceb83",
+      "packaged_bytes": 1931,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyReview.py",
+      "source_bytes": 3692,
+      "source_sha256": "5ed20c7d0b6ad9e993db6fcd47367dfe9adabd2f1f9af91d4248b9984877fd70",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyReview.py",
+      "packaged_sha256": "5ed20c7d0b6ad9e993db6fcd47367dfe9adabd2f1f9af91d4248b9984877fd70",
+      "packaged_bytes": 3692,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyReviewF.py",
+      "source_bytes": 3694,
+      "source_sha256": "6adcff024a931481cd212f4aaac70b6c98104b2b78e56c7c113759404e7581e1",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyReviewF.py",
+      "packaged_sha256": "6adcff024a931481cd212f4aaac70b6c98104b2b78e56c7c113759404e7581e1",
+      "packaged_bytes": 3694,
+      "processing": "original"
+    },
+    {
+      "path": "work/CanopyWrap.py",
+      "source_bytes": 1252,
+      "source_sha256": "3ea33110c50fe9bd708c82e12484ec8be81d7d4a28af0465b85743d086c07245",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/CanopyWrap.py",
+      "packaged_sha256": "3ea33110c50fe9bd708c82e12484ec8be81d7d4a28af0465b85743d086c07245",
+      "packaged_bytes": 1252,
+      "processing": "original"
+    },
+    {
+      "path": "work/Forest44.gd",
+      "source_bytes": 1888,
+      "source_sha256": "55815877002b929599a2a2bf8b4191959952567b2c0d9cd23a22ad5157c4c297",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Forest44.gd",
+      "packaged_sha256": "55815877002b929599a2a2bf8b4191959952567b2c0d9cd23a22ad5157c4c297",
+      "packaged_bytes": 1888,
+      "processing": "original"
+    },
+    {
+      "path": "work/ForestBenchLocked.gd",
+      "source_bytes": 2257,
+      "source_sha256": "895576e5b28b9f5931fba5305c9ed66aa7949568fe98582646989f0fe34579be",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/ForestBenchLocked.gd",
+      "packaged_sha256": "895576e5b28b9f5931fba5305c9ed66aa7949568fe98582646989f0fe34579be",
+      "packaged_bytes": 2257,
+      "processing": "original"
+    },
+    {
+      "path": "work/ForestReview.gd",
+      "source_bytes": 1892,
+      "source_sha256": "5719bb5904e0cedc12862f5fbbcca608a65976b95b3b274c28e1b298196e004c",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/ForestReview.gd",
+      "packaged_sha256": "5719bb5904e0cedc12862f5fbbcca608a65976b95b3b274c28e1b298196e004c",
+      "packaged_bytes": 1892,
+      "processing": "original"
+    },
+    {
+      "path": "work/ForestRoute.gd",
+      "source_bytes": 766,
+      "source_sha256": "c05aafed9f05c9624ad94a933fb9c64b2c5e97f20d1c0420f6399c0bc5de9871",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/ForestRoute.gd",
+      "packaged_sha256": "c05aafed9f05c9624ad94a933fb9c64b2c5e97f20d1c0420f6399c0bc5de9871",
+      "packaged_bytes": 766,
+      "processing": "original"
+    },
+    {
+      "path": "work/ForestViews.gd",
+      "source_bytes": 2143,
+      "source_sha256": "924a074770ecb4f95d92618f3fc7ad55294fef87f67724d5a91a51d0baf2f011",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/ForestViews.gd",
+      "packaged_sha256": "924a074770ecb4f95d92618f3fc7ad55294fef87f67724d5a91a51d0baf2f011",
+      "packaged_bytes": 2143,
+      "processing": "original"
+    },
+    {
+      "path": "work/Grass34.gd",
+      "source_bytes": 2409,
+      "source_sha256": "7990e6ce8ffe02d296a80928c44fb7a8b3b56e93e8ca701f6a664939bcee0102",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Grass34.gd",
+      "packaged_sha256": "7990e6ce8ffe02d296a80928c44fb7a8b3b56e93e8ca701f6a664939bcee0102",
+      "packaged_bytes": 2409,
+      "processing": "original"
+    },
+    {
+      "path": "work/GrassCheck.gd",
+      "source_bytes": 1935,
+      "source_sha256": "319aaa0813125f0a26f45cf17bdf911688f7a366c1327f3b9dc748f3d2e17b50",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/GrassCheck.gd",
+      "packaged_sha256": "319aaa0813125f0a26f45cf17bdf911688f7a366c1327f3b9dc748f3d2e17b50",
+      "packaged_bytes": 1935,
+      "processing": "original"
+    },
+    {
+      "path": "work/GrassNoise.gd",
+      "source_bytes": 727,
+      "source_sha256": "6cefd55e138ef8b6335a0bafd275e0a79afcd57eb3d402af785c1088efaf8d66",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/GrassNoise.gd",
+      "packaged_sha256": "6cefd55e138ef8b6335a0bafd275e0a79afcd57eb3d402af785c1088efaf8d66",
+      "packaged_bytes": 727,
+      "processing": "original"
+    },
+    {
+      "path": "work/GrassTake.gd",
+      "source_bytes": 3832,
+      "source_sha256": "ac1b02025f279958648704836bf272ea5c471a90991c893c41033e5273e779f1",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/GrassTake.gd",
+      "packaged_sha256": "ac1b02025f279958648704836bf272ea5c471a90991c893c41033e5273e779f1",
+      "packaged_bytes": 3832,
+      "processing": "original"
+    },
+    {
+      "path": "work/GrassWalk.gd",
+      "source_bytes": 3697,
+      "source_sha256": "b6359bd15059c1a24e5fd73d35e49fa6a30e3928904900c0c183a29791dadedb",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/GrassWalk.gd",
+      "packaged_sha256": "b6359bd15059c1a24e5fd73d35e49fa6a30e3928904900c0c183a29791dadedb",
+      "packaged_bytes": 3697,
+      "processing": "original"
+    },
+    {
+      "path": "work/Highland.gd",
+      "source_bytes": 1924,
+      "source_sha256": "b713dd34041e0eb81419a5b4d3691326301f1726006ea549f5d96eac006d7f28",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Highland.gd",
+      "packaged_sha256": "b713dd34041e0eb81419a5b4d3691326301f1726006ea549f5d96eac006d7f28",
+      "packaged_bytes": 1924,
+      "processing": "original"
+    },
+    {
+      "path": "work/LandAtlas.gd",
+      "source_bytes": 4988,
+      "source_sha256": "c49044d1db2fe4e4937fcd9cc6208548004b10226345a3ac48db2ffda62e0e60",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/LandAtlas.gd",
+      "packaged_sha256": "c49044d1db2fe4e4937fcd9cc6208548004b10226345a3ac48db2ffda62e0e60",
+      "packaged_bytes": 4988,
+      "processing": "original"
+    },
+    {
+      "path": "work/LodProbe.gd",
+      "source_bytes": 357,
+      "source_sha256": "148a4812fdc085fa827759ffff282c291d6420e7820a331bf23ed1b1b8046c97",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/LodProbe.gd",
+      "packaged_sha256": "148a4812fdc085fa827759ffff282c291d6420e7820a331bf23ed1b1b8046c97",
+      "packaged_bytes": 357,
+      "processing": "original"
+    },
+    {
+      "path": "work/MillFinish.py",
+      "source_bytes": 3575,
+      "source_sha256": "0456e17b2f2b08f9fc39d0112db70f82a7806b9a043063f585eae6f00f1249f8",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/MillFinish.py",
+        "reference": "work/MillFinish.py",
+        "sha256": "0456e17b2f2b08f9fc39d0112db70f82a7806b9a043063f585eae6f00f1249f8"
+      }
+    },
+    {
+      "path": "work/MillInside.gd",
+      "source_bytes": 4459,
+      "source_sha256": "3d3a6cb21ccc380c79a0693322778dde3104d7fabc7d487d08af1eb66eaa5b4c",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/MillInside.gd",
+      "packaged_sha256": "3d3a6cb21ccc380c79a0693322778dde3104d7fabc7d487d08af1eb66eaa5b4c",
+      "packaged_bytes": 4459,
+      "processing": "original"
+    },
+    {
+      "path": "work/MillPerf.gd",
+      "source_bytes": 3145,
+      "source_sha256": "5eff38c47405bbe4346a6926a32efe5d28784bd8f8a2b2d6c5e694ad229eb432",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/MillPerf.gd",
+      "packaged_sha256": "5eff38c47405bbe4346a6926a32efe5d28784bd8f8a2b2d6c5e694ad229eb432",
+      "packaged_bytes": 3145,
+      "processing": "original"
+    },
+    {
+      "path": "work/MillReturn.gd",
+      "source_bytes": 2285,
+      "source_sha256": "42aaba469a6f19fdf517a847d4d9735af7b13cdac397ad34b6aee9fad61a9762",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/MillReturn.gd",
+      "packaged_sha256": "42aaba469a6f19fdf517a847d4d9735af7b13cdac397ad34b6aee9fad61a9762",
+      "packaged_bytes": 2285,
+      "processing": "original"
+    },
+    {
+      "path": "work/MillRoad.gd",
+      "source_bytes": 2868,
+      "source_sha256": "3b1bd454ff25184bef4fd11664758f8b9a36377064e611057f655d341af615c7",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/MillRoad.gd",
+      "packaged_sha256": "3b1bd454ff25184bef4fd11664758f8b9a36377064e611057f655d341af615c7",
+      "packaged_bytes": 2868,
+      "processing": "original"
+    },
+    {
+      "path": "work/MillTest.gd",
+      "source_bytes": 2117,
+      "source_sha256": "809a37e06beff82f6f9d3acb18498b0d007092eefb4172f63ad28f12af14fa6d",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/MillTest.gd",
+      "packaged_sha256": "809a37e06beff82f6f9d3acb18498b0d007092eefb4172f63ad28f12af14fa6d",
+      "packaged_bytes": 2117,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthBack/commons.gd",
+      "source_bytes": 51072,
+      "source_sha256": "9e7c1b549f559c7c61736d23a1366be670fc2bda84ff56a74c75a6173811e029",
+      "category": "historic map snapshot / NorthBack",
+      "status": "stored",
+      "entry": "work/NorthBack/commons.gd",
+      "packaged_sha256": "9e7c1b549f559c7c61736d23a1366be670fc2bda84ff56a74c75a6173811e029",
+      "packaged_bytes": 51072,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthBack/moors.gdshader",
+      "source_bytes": 1217,
+      "source_sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "category": "historic map snapshot / NorthBack",
+      "status": "stored",
+      "entry": "work/NorthBack/moors.gdshader",
+      "packaged_sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "packaged_bytes": 1217,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthBack/steppe.gdshader",
+      "source_bytes": 11536,
+      "source_sha256": "8ee071ea052b64a071bddce9d5c309a6324483924ee4e7893468a791e73a8a10",
+      "category": "historic map snapshot / NorthBack",
+      "status": "stored",
+      "entry": "work/NorthBack/steppe.gdshader",
+      "packaged_sha256": "8ee071ea052b64a071bddce9d5c309a6324483924ee4e7893468a791e73a8a10",
+      "packaged_bytes": 11536,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthBox.gd",
+      "source_bytes": 249,
+      "source_sha256": "7d731a9064aca348a7ba07be7f29fd1ad7a8f469e6b6e3295f7f5e993b7d7eed",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/NorthBox.gd",
+      "packaged_sha256": "7d731a9064aca348a7ba07be7f29fd1ad7a8f469e6b6e3295f7f5e993b7d7eed",
+      "packaged_bytes": 249,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthView.gd",
+      "source_bytes": 1863,
+      "source_sha256": "8012f99142cf4593b3942bf1831b56ed838036034e536aaad35d73e44f64c0a5",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/NorthView.gd",
+      "packaged_sha256": "8012f99142cf4593b3942bf1831b56ed838036034e536aaad35d73e44f64c0a5",
+      "packaged_bytes": 1863,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthWalk.gd",
+      "source_bytes": 4123,
+      "source_sha256": "c4b1a4fbfe99fd08ce3e7e6a7f2976bd1af917a6e8a1d3705456034a1928fe4f",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/NorthWalk.gd",
+      "packaged_sha256": "c4b1a4fbfe99fd08ce3e7e6a7f2976bd1af917a6e8a1d3705456034a1928fe4f",
+      "packaged_bytes": 4123,
+      "processing": "original"
+    },
+    {
+      "path": "work/NorthWalk.py",
+      "source_bytes": 1465,
+      "source_sha256": "01d0c24383c2632da841cac5ed7a24216a4eca5414fae396ac52dae6175f7f85",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/NorthWalk.py",
+      "packaged_sha256": "01d0c24383c2632da841cac5ed7a24216a4eca5414fae396ac52dae6175f7f85",
+      "packaged_bytes": 1465,
+      "processing": "original"
+    },
+    {
+      "path": "work/Polish.gd",
+      "source_bytes": 4035,
+      "source_sha256": "594b621bcbf3df2fd7a7f6711b8dfd4a3a5a962704786eca6deb9803414ad297",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Polish.gd",
+      "packaged_sha256": "594b621bcbf3df2fd7a7f6711b8dfd4a3a5a962704786eca6deb9803414ad297",
+      "packaged_bytes": 4035,
+      "processing": "original"
+    },
+    {
+      "path": "work/Polish.py",
+      "source_bytes": 2228,
+      "source_sha256": "7d3a7cd360d072a6d94d9fa1124c8e431f218675cf125f6d4bbd89d06145cd3a",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/Polish.py",
+      "packaged_sha256": "7d3a7cd360d072a6d94d9fa1124c8e431f218675cf125f6d4bbd89d06145cd3a",
+      "packaged_bytes": 2228,
+      "processing": "original"
+    },
+    {
+      "path": "work/PolishB.gd",
+      "source_bytes": 4042,
+      "source_sha256": "73ee5ae68ccd9a18cdb174358b434d1b4bb33b12a2b303509e4785059e5775e1",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PolishB.gd",
+      "packaged_sha256": "73ee5ae68ccd9a18cdb174358b434d1b4bb33b12a2b303509e4785059e5775e1",
+      "packaged_bytes": 4042,
+      "processing": "original"
+    },
+    {
+      "path": "work/PolishB.py",
+      "source_bytes": 2995,
+      "source_sha256": "a5c729b1497b54f59a3d7add154418a07197bd5405f815dd635ddcc49d1d239f",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PolishB.py",
+      "packaged_sha256": "a5c729b1497b54f59a3d7add154418a07197bd5405f815dd635ddcc49d1d239f",
+      "packaged_bytes": 2995,
+      "processing": "original"
+    },
+    {
+      "path": "work/PolishFinal.gd",
+      "source_bytes": 4155,
+      "source_sha256": "a9c0595825293c0b9dde3da407047212446af6623d2f0bee7ab90a0b51260a66",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PolishFinal.gd",
+      "packaged_sha256": "a9c0595825293c0b9dde3da407047212446af6623d2f0bee7ab90a0b51260a66",
+      "packaged_bytes": 4155,
+      "processing": "original"
+    },
+    {
+      "path": "work/PuffInitial.gd",
+      "source_bytes": 51075,
+      "source_sha256": "6ac47cde72dd5d6251f57ae3c133f4a65072d3f06a3a80ac8002a9e7ad0c6d6d",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/PuffInitial.gd",
+        "reference": "work/PuffInitial.gd",
+        "sha256": "6ac47cde72dd5d6251f57ae3c133f4a65072d3f06a3a80ac8002a9e7ad0c6d6d"
+      }
+    },
+    {
+      "path": "work/PuffLast.gd",
+      "source_bytes": 3984,
+      "source_sha256": "8a7ca1bc86f783809b61b36c031ae2449c04af372c1962783aa13a984afc3f6e",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PuffLast.gd",
+      "packaged_sha256": "8a7ca1bc86f783809b61b36c031ae2449c04af372c1962783aa13a984afc3f6e",
+      "packaged_bytes": 3984,
+      "processing": "original"
+    },
+    {
+      "path": "work/PuffRam.gd",
+      "source_bytes": 3944,
+      "source_sha256": "0bcefb35f8483cc7b348f7c3bad0cb53c55e3b8c3328f27be330ea075ebabf10",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PuffRam.gd",
+      "packaged_sha256": "0bcefb35f8483cc7b348f7c3bad0cb53c55e3b8c3328f27be330ea075ebabf10",
+      "packaged_bytes": 3944,
+      "processing": "original"
+    },
+    {
+      "path": "work/PuffSafe.gd",
+      "source_bytes": 3983,
+      "source_sha256": "1ff22af82a489fa011cfef86c4c5be3faf6a8b3fdb975d91af05b0ac752f330f",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PuffSafe.gd",
+      "packaged_sha256": "1ff22af82a489fa011cfef86c4c5be3faf6a8b3fdb975d91af05b0ac752f330f",
+      "packaged_bytes": 3983,
+      "processing": "original"
+    },
+    {
+      "path": "work/PuffStream.gd",
+      "source_bytes": 3983,
+      "source_sha256": "00de8be17130917f9020b0eaaf5fe8dae0afd6ed64e24ac1a36eab678e669ce5",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PuffStream.gd",
+      "packaged_sha256": "00de8be17130917f9020b0eaaf5fe8dae0afd6ed64e24ac1a36eab678e669ce5",
+      "packaged_bytes": 3983,
+      "processing": "original"
+    },
+    {
+      "path": "work/PuffWalk.gd",
+      "source_bytes": 3944,
+      "source_sha256": "52226fa9e8d0203589fbca9857fff5bade864119a50b6d8d8a633822e02ade03",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/PuffWalk.gd",
+      "packaged_sha256": "52226fa9e8d0203589fbca9857fff5bade864119a50b6d8d8a633822e02ade03",
+      "packaged_bytes": 3944,
+      "processing": "original"
+    },
+    {
+      "path": "work/Rim.py",
+      "source_bytes": 4998,
+      "source_sha256": "5867afc7d1cd8225eae48710df2c73f363a5d0ad57b03756f26605696dccf63c",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/Rim.py",
+        "reference": "work/Rim.py",
+        "sha256": "5867afc7d1cd8225eae48710df2c73f363a5d0ad57b03756f26605696dccf63c"
+      }
+    },
+    {
+      "path": "work/RimBack/commons.gd",
+      "source_bytes": 54628,
+      "source_sha256": "4d054f463152440ed823a192b75d4c522d625f404c7309727689f5123665adc7",
+      "category": "historic map snapshot / RimBack",
+      "status": "stored",
+      "entry": "work/RimBack/commons.gd",
+      "packaged_sha256": "4d054f463152440ed823a192b75d4c522d625f404c7309727689f5123665adc7",
+      "packaged_bytes": 54628,
+      "processing": "original"
+    },
+    {
+      "path": "work/RimBack/moors.gdshader",
+      "source_bytes": 1363,
+      "source_sha256": "cc50a130f5804067828a033d435b0c5a1a2fb26289b45227b2e0fb94da5b924d",
+      "category": "historic map snapshot / RimBack",
+      "status": "stored",
+      "entry": "work/RimBack/moors.gdshader",
+      "packaged_sha256": "cc50a130f5804067828a033d435b0c5a1a2fb26289b45227b2e0fb94da5b924d",
+      "packaged_bytes": 1363,
+      "processing": "original"
+    },
+    {
+      "path": "work/RimBack/steppe.gdshader",
+      "source_bytes": 12459,
+      "source_sha256": "17803b396ee99982add6de76f325bc73fd99fc6731f5c05f87067a3e8f03ac4d",
+      "category": "historic map snapshot / RimBack",
+      "status": "stored",
+      "entry": "work/RimBack/steppe.gdshader",
+      "packaged_sha256": "17803b396ee99982add6de76f325bc73fd99fc6731f5c05f87067a3e8f03ac4d",
+      "packaged_bytes": 12459,
+      "processing": "original"
+    },
+    {
+      "path": "work/RimGrass.py",
+      "source_bytes": 1049,
+      "source_sha256": "fb42f9c9d7f425a46bd55bfbafcf2314772e5dd5c570cb5b24bbacefb272e022",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/RimGrass.py",
+        "reference": "work/RimGrass.py",
+        "sha256": "fb42f9c9d7f425a46bd55bfbafcf2314772e5dd5c570cb5b24bbacefb272e022"
+      }
+    },
+    {
+      "path": "work/RimView.gd",
+      "source_bytes": 1863,
+      "source_sha256": "b2079819ee8582506f920a2f6cee3959aefcb98b7edbfd9b4d2db22b7fc403ab",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/RimView.gd",
+      "packaged_sha256": "b2079819ee8582506f920a2f6cee3959aefcb98b7edbfd9b4d2db22b7fc403ab",
+      "packaged_bytes": 1863,
+      "processing": "original"
+    },
+    {
+      "path": "work/ShapeSprigs.gd",
+      "source_bytes": 1535,
+      "source_sha256": "730148928424856163c737213ff19195b321691b11a970d809c124e1284fbaf7",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/ShapeSprigs.gd",
+        "reference": "work/ShapeSprigs.gd",
+        "sha256": "730148928424856163c737213ff19195b321691b11a970d809c124e1284fbaf7"
+      }
+    },
+    {
+      "path": "work/SurveyLandAtlas.gd",
+      "source_bytes": 5051,
+      "source_sha256": "97c9994763c04b7b7938510daa1d45feaac9d4b98d499f311cfe4473c1859e1e",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/SurveyLandAtlas.gd",
+      "packaged_sha256": "97c9994763c04b7b7938510daa1d45feaac9d4b98d499f311cfe4473c1859e1e",
+      "packaged_bytes": 5051,
+      "processing": "original"
+    },
+    {
+      "path": "work/SurveyTownAtlas.gd",
+      "source_bytes": 5285,
+      "source_sha256": "4a92e7a759d30cf2ce79df6ad701a53e1ce4eaf8a9b411909bccf7c793b4ec37",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/SurveyTownAtlas.gd",
+      "packaged_sha256": "4a92e7a759d30cf2ce79df6ad701a53e1ce4eaf8a9b411909bccf7c793b4ec37",
+      "packaged_bytes": 5285,
+      "processing": "original"
+    },
+    {
+      "path": "work/TownAtlas.gd",
+      "source_bytes": 5341,
+      "source_sha256": "628b1838351d2b381b1259153ba1f3c65076014f84c420e511cf7648f16243e2",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TownAtlas.gd",
+      "packaged_sha256": "628b1838351d2b381b1259153ba1f3c65076014f84c420e511cf7648f16243e2",
+      "packaged_bytes": 5341,
+      "processing": "original"
+    },
+    {
+      "path": "work/TrailG.gd",
+      "source_bytes": 2811,
+      "source_sha256": "6d30264340428f34c8fec915fbeed5ac0b121ca7125d3b3cbb3d561d46c8ef28",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TrailG.gd",
+      "packaged_sha256": "6d30264340428f34c8fec915fbeed5ac0b121ca7125d3b3cbb3d561d46c8ef28",
+      "packaged_bytes": 2811,
+      "processing": "original"
+    },
+    {
+      "path": "work/TrailH.gd",
+      "source_bytes": 2909,
+      "source_sha256": "1da3599d6cd6e9dd8ab087c1179c54f780282b8f66b1debcd860281a28c10742",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TrailH.gd",
+      "packaged_sha256": "1da3599d6cd6e9dd8ab087c1179c54f780282b8f66b1debcd860281a28c10742",
+      "packaged_bytes": 2909,
+      "processing": "original"
+    },
+    {
+      "path": "work/TrailI.gd",
+      "source_bytes": 2913,
+      "source_sha256": "8b2448477f526998d9c039362b0373db4e4985bb54983e6e178e579c6152f2e0",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TrailI.gd",
+      "packaged_sha256": "8b2448477f526998d9c039362b0373db4e4985bb54983e6e178e579c6152f2e0",
+      "packaged_bytes": 2913,
+      "processing": "original"
+    },
+    {
+      "path": "work/TrailPerf.gd",
+      "source_bytes": 3144,
+      "source_sha256": "c89ab1668dc73642e95fd57ce94ae8394936de45a6a93650b77e3745abfc1949",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TrailPerf.gd",
+      "packaged_sha256": "c89ab1668dc73642e95fd57ce94ae8394936de45a6a93650b77e3745abfc1949",
+      "packaged_bytes": 3144,
+      "processing": "original"
+    },
+    {
+      "path": "work/TrailReview.py",
+      "source_bytes": 4617,
+      "source_sha256": "8237849e46e573ceb714cfa98087e66547a214273db731c0a6477d97fe491bcf",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TrailReview.py",
+      "packaged_sha256": "8237849e46e573ceb714cfa98087e66547a214273db731c0a6477d97fe491bcf",
+      "packaged_bytes": 4617,
+      "processing": "original"
+    },
+    {
+      "path": "work/TraverseProbe.gd",
+      "source_bytes": 2226,
+      "source_sha256": "91cc7f6b273f87f1032a1eefd73ba11aa8433cc48c55a1cbc5cfc08797162b03",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TraverseProbe.gd",
+      "packaged_sha256": "91cc7f6b273f87f1032a1eefd73ba11aa8433cc48c55a1cbc5cfc08797162b03",
+      "packaged_bytes": 2226,
+      "processing": "original"
+    },
+    {
+      "path": "work/TraverseTree.py",
+      "source_bytes": 1335,
+      "source_sha256": "ef6ef8bc7d1c307aa4eec79d93f16431bce7db9d58334c1c78929c99af3fb8db",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/TraverseTree.py",
+      "packaged_sha256": "ef6ef8bc7d1c307aa4eec79d93f16431bce7db9d58334c1c78929c99af3fb8db",
+      "packaged_bytes": 1335,
+      "processing": "original"
+    },
+    {
+      "path": "work/Verge.py",
+      "source_bytes": 2999,
+      "source_sha256": "091bd28364034e014ef75c26a71dd64d7dcb84495ddf76b9067b92e6d1d3e038",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/Verge.py",
+        "reference": "work/Verge.py",
+        "sha256": "091bd28364034e014ef75c26a71dd64d7dcb84495ddf76b9067b92e6d1d3e038"
+      }
+    },
+    {
+      "path": "work/VistaTrail.gd",
+      "source_bytes": 2811,
+      "source_sha256": "ef1c1dfee75c372194c476b34b991a4092a2697dd66e075c4a2d93947137dd14",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/VistaTrail.gd",
+      "packaged_sha256": "ef1c1dfee75c372194c476b34b991a4092a2697dd66e075c4a2d93947137dd14",
+      "packaged_bytes": 2811,
+      "processing": "original"
+    },
+    {
+      "path": "work/West2Back/steppe.gdshader",
+      "source_bytes": 13782,
+      "source_sha256": "bf817bcdcf48f556435f23c6bd44d680e37eaf90b77164d34e203ef76c660708",
+      "category": "historic map snapshot / West2Back",
+      "status": "stored",
+      "entry": "work/West2Back/steppe.gdshader",
+      "packaged_sha256": "bf817bcdcf48f556435f23c6bd44d680e37eaf90b77164d34e203ef76c660708",
+      "packaged_bytes": 13782,
+      "processing": "original"
+    },
+    {
+      "path": "work/West2Back/west.gd",
+      "source_bytes": 10392,
+      "source_sha256": "60488453e2e0412993d241d1a47e02ac608b4b67146e3718e7cf202269075a3d",
+      "category": "historic map snapshot / West2Back",
+      "status": "stored",
+      "entry": "work/West2Back/west.gd",
+      "packaged_sha256": "60488453e2e0412993d241d1a47e02ac608b4b67146e3718e7cf202269075a3d",
+      "packaged_bytes": 10392,
+      "processing": "original"
+    },
+    {
+      "path": "work/West2Back/west_cliff.gdshader",
+      "source_bytes": 1448,
+      "source_sha256": "9dc35b630e6d0191cc9cf1e666d39bc7dcbcb2ce5a826dffb3221d15cb3225c1",
+      "category": "historic map snapshot / West2Back",
+      "status": "stored",
+      "entry": "work/West2Back/west_cliff.gdshader",
+      "packaged_sha256": "9dc35b630e6d0191cc9cf1e666d39bc7dcbcb2ce5a826dffb3221d15cb3225c1",
+      "packaged_bytes": 1448,
+      "processing": "original"
+    },
+    {
+      "path": "work/West2Back/west_river.gdshader",
+      "source_bytes": 1453,
+      "source_sha256": "471f770fb011d65dc7da5e904f8b46ed4409f7951fd80d0eea206294c6364ff2",
+      "category": "historic map snapshot / West2Back",
+      "status": "stored",
+      "entry": "work/West2Back/west_river.gdshader",
+      "packaged_sha256": "471f770fb011d65dc7da5e904f8b46ed4409f7951fd80d0eea206294c6364ff2",
+      "packaged_bytes": 1453,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Back_20261222/outputs/Hamlet/Walk/steppe.gdshader",
+      "source_bytes": 14011,
+      "source_sha256": "21295955f08b1c06fb41d0deef7ace8affc7ba39ce2418b388bdc8375b14b104",
+      "category": "historic map snapshot / West3Back_20261222",
+      "status": "stored",
+      "entry": "work/West3Back_20261222/outputs/Hamlet/Walk/steppe.gdshader",
+      "packaged_sha256": "21295955f08b1c06fb41d0deef7ace8affc7ba39ce2418b388bdc8375b14b104",
+      "packaged_bytes": 14011,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Back_20261222/outputs/Hamlet/Walk/west.gd",
+      "source_bytes": 13917,
+      "source_sha256": "0ddf72614ab14c67f93b99b742e2e68f05bdb99b77f93581a0e8933aa5b547d3",
+      "category": "historic map snapshot / West3Back_20261222",
+      "status": "stored",
+      "entry": "work/West3Back_20261222/outputs/Hamlet/Walk/west.gd",
+      "packaged_sha256": "0ddf72614ab14c67f93b99b742e2e68f05bdb99b77f93581a0e8933aa5b547d3",
+      "packaged_bytes": 13917,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Back_20261222/outputs/Hamlet/Walk/west_cliff.gdshader",
+      "source_bytes": 1754,
+      "source_sha256": "27fd20bbd4b79cd7bc8cfd2d31e9b5dad42f659093c11f13b251981c45063492",
+      "category": "historic map snapshot / West3Back_20261222",
+      "status": "stored",
+      "entry": "work/West3Back_20261222/outputs/Hamlet/Walk/west_cliff.gdshader",
+      "packaged_sha256": "27fd20bbd4b79cd7bc8cfd2d31e9b5dad42f659093c11f13b251981c45063492",
+      "packaged_bytes": 1754,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Back_20261222/outputs/Hamlet/Walk/west_river.gdshader",
+      "source_bytes": 1810,
+      "source_sha256": "ecd9d06bce208ddb7f43c5a8bcd49d654bf0cc6cdd237e523bb4c3004e39e78f",
+      "category": "historic map snapshot / West3Back_20261222",
+      "status": "stored",
+      "entry": "work/West3Back_20261222/outputs/Hamlet/Walk/west_river.gdshader",
+      "packaged_sha256": "ecd9d06bce208ddb7f43c5a8bcd49d654bf0cc6cdd237e523bb4c3004e39e78f",
+      "packaged_bytes": 1810,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Back_20261222/outputs/Hamlet/Walk/west_spray.gdshader",
+      "source_bytes": 739,
+      "source_sha256": "208b2344f4e7ad4a38939ee78b958bd7a610eddfbf8071471c2d2d33ef8f483a",
+      "category": "historic map snapshot / West3Back_20261222",
+      "status": "stored",
+      "entry": "work/West3Back_20261222/outputs/Hamlet/Walk/west_spray.gdshader",
+      "packaged_sha256": "208b2344f4e7ad4a38939ee78b958bd7a610eddfbf8071471c2d2d33ef8f483a",
+      "packaged_bytes": 739,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3EvalA.gd",
+      "source_bytes": 3594,
+      "source_sha256": "1f68ad8d60e6b8d6743a8806cf7b4fd0ccdb2a16873933a09101681b966839ce",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West3EvalA.gd",
+      "packaged_sha256": "1f68ad8d60e6b8d6743a8806cf7b4fd0ccdb2a16873933a09101681b966839ce",
+      "packaged_bytes": 3594,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3EvalB.gd",
+      "source_bytes": 3502,
+      "source_sha256": "7b63c8cfb9cfbc1c8d08f2ba80f748f59ba5093349d5a99d74c4be9b4766ce69",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West3EvalB.gd",
+      "packaged_sha256": "7b63c8cfb9cfbc1c8d08f2ba80f748f59ba5093349d5a99d74c4be9b4766ce69",
+      "packaged_bytes": 3502,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Final.gd",
+      "source_bytes": 3500,
+      "source_sha256": "76300f02e5e0b2f7b14684c34825996a8f017c17c79cc6f705faa2b4a9b30f0b",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West3Final.gd",
+      "packaged_sha256": "76300f02e5e0b2f7b14684c34825996a8f017c17c79cc6f705faa2b4a9b30f0b",
+      "packaged_bytes": 3500,
+      "processing": "original"
+    },
+    {
+      "path": "work/West3Stress.gd",
+      "source_bytes": 3360,
+      "source_sha256": "b1e3d81bed0265acba99f24aa233aadcae02a62f9995fb1cfd9ae105cdec8b91",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West3Stress.gd",
+      "packaged_sha256": "b1e3d81bed0265acba99f24aa233aadcae02a62f9995fb1cfd9ae105cdec8b91",
+      "packaged_bytes": 3360,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/commons.gd",
+      "source_bytes": 59570,
+      "source_sha256": "4fa6fd1931cfa43b91de17d25b199ea171c0cba9994186fffcd8541a1e9f325a",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "stored",
+      "entry": "work/West4Back_20261222/outputs/Hamlet/Walk/commons.gd",
+      "packaged_sha256": "4fa6fd1931cfa43b91de17d25b199ea171c0cba9994186fffcd8541a1e9f325a",
+      "packaged_bytes": 59570,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/steppe.gdshader",
+      "source_bytes": 16062,
+      "source_sha256": "e932e54e6a2d0605fc67a3d049a76d8186d25a7495a9d63884af3dd9a3a7f27f",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "stored",
+      "entry": "work/West4Back_20261222/outputs/Hamlet/Walk/steppe.gdshader",
+      "packaged_sha256": "e932e54e6a2d0605fc67a3d049a76d8186d25a7495a9d63884af3dd9a3a7f27f",
+      "packaged_bytes": 16062,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/west.gd",
+      "source_bytes": 24006,
+      "source_sha256": "17f2d14c802468a8624cc963a60b40ba53c4a064491c3344400f82158d0c2280",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "stored",
+      "entry": "work/West4Back_20261222/outputs/Hamlet/Walk/west.gd",
+      "packaged_sha256": "17f2d14c802468a8624cc963a60b40ba53c4a064491c3344400f82158d0c2280",
+      "packaged_bytes": 24006,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/west_cliff.gdshader",
+      "source_bytes": 4297,
+      "source_sha256": "d1b5b73bb25dd60345a95eeb0e67f37297af24d2a262569ba509376c4d883fe1",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "stored",
+      "entry": "work/West4Back_20261222/outputs/Hamlet/Walk/west_cliff.gdshader",
+      "packaged_sha256": "d1b5b73bb25dd60345a95eeb0e67f37297af24d2a262569ba509376c4d883fe1",
+      "packaged_bytes": 4297,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/west_falls.gdshader",
+      "source_bytes": 1868,
+      "source_sha256": "0d4f12b3adca9573f1a6b911871c2f774e88c89bd363b65de4d88d950eecf485",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/west_falls.gdshader",
+        "reference": "outputs/Hamlet/Walk/west_falls.gdshader",
+        "sha256": "0d4f12b3adca9573f1a6b911871c2f774e88c89bd363b65de4d88d950eecf485"
+      }
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/west_river.gdshader",
+      "source_bytes": 2076,
+      "source_sha256": "03cd8b134174faa694a5f2d463e89e1bd8f9eb804d77c84fc9f55ab9b0458cb1",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/west_river.gdshader",
+        "reference": "outputs/Hamlet/Walk/west_river.gdshader",
+        "sha256": "03cd8b134174faa694a5f2d463e89e1bd8f9eb804d77c84fc9f55ab9b0458cb1"
+      }
+    },
+    {
+      "path": "work/West4Back_20261222/outputs/Hamlet/Walk/west_spray.gdshader",
+      "source_bytes": 1299,
+      "source_sha256": "87c83189af51cbffe1277df3f3e76309be23c71e401f3f0e6234188666d587a7",
+      "category": "historic map snapshot / West4Back_20261222",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/west_spray.gdshader",
+        "reference": "outputs/Hamlet/Walk/west_spray.gdshader",
+        "sha256": "87c83189af51cbffe1277df3f3e76309be23c71e401f3f0e6234188666d587a7"
+      }
+    },
+    {
+      "path": "work/West4Final.gd",
+      "source_bytes": 3742,
+      "source_sha256": "081fb24e61edda0ffd1caad222e213a59af91dda5d9909b1161da27135f7ad63",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West4Final.gd",
+      "packaged_sha256": "081fb24e61edda0ffd1caad222e213a59af91dda5d9909b1161da27135f7ad63",
+      "packaged_bytes": 3742,
+      "processing": "original"
+    },
+    {
+      "path": "work/West4Stress.gd",
+      "source_bytes": 2830,
+      "source_sha256": "29ef66603a794398739721df39a4687e2197f64ff1c650e878fe4c293c3e14d4",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/West4Stress.gd",
+      "packaged_sha256": "29ef66603a794398739721df39a4687e2197f64ff1c650e878fe4c293c3e14d4",
+      "packaged_bytes": 2830,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/commons.gd",
+      "source_bytes": 58126,
+      "source_sha256": "58a43dcce9cb5ea07301baada36edc160d0450226baeeace13fa02c761696eb5",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/commons.gd",
+      "packaged_sha256": "58a43dcce9cb5ea07301baada36edc160d0450226baeeace13fa02c761696eb5",
+      "packaged_bytes": 58126,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/firstcommons.gd",
+      "source_bytes": 59073,
+      "source_sha256": "69bf40b681b6c7919478876684cbdf2597b87cffb6ac304118348683e61aaad5",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/firstcommons.gd",
+      "packaged_sha256": "69bf40b681b6c7919478876684cbdf2597b87cffb6ac304118348683e61aaad5",
+      "packaged_bytes": 59073,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/firstwest.gd",
+      "source_bytes": 6446,
+      "source_sha256": "d2f5eded36b74e6c15b348f38bee1bbe50116450aa515f203c9f88cfd30c571f",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/firstwest.gd",
+      "packaged_sha256": "d2f5eded36b74e6c15b348f38bee1bbe50116450aa515f203c9f88cfd30c571f",
+      "packaged_bytes": 6446,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/moors.gdshader",
+      "source_bytes": 1652,
+      "source_sha256": "53ab7b1835a2f5a6085a8cb5908ddefa19a421a94825b1df8ca78f25a8cf3076",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/moors.gdshader",
+      "packaged_sha256": "53ab7b1835a2f5a6085a8cb5908ddefa19a421a94825b1df8ca78f25a8cf3076",
+      "packaged_bytes": 1652,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/secondwest.gd",
+      "source_bytes": 8403,
+      "source_sha256": "e52a6b2270ce89675f41435c3e1c5a173ded306c845fe6074cdb768e63c9daa7",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/secondwest.gd",
+      "packaged_sha256": "e52a6b2270ce89675f41435c3e1c5a173ded306c845fe6074cdb768e63c9daa7",
+      "packaged_bytes": 8403,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestBack/steppe.gdshader",
+      "source_bytes": 12776,
+      "source_sha256": "fde7c3a94dc573aa518ba413a1fe7cac672f3ea599082974e697cbc37c711d74",
+      "category": "historic map snapshot / WestBack",
+      "status": "stored",
+      "entry": "work/WestBack/steppe.gdshader",
+      "packaged_sha256": "fde7c3a94dc573aa518ba413a1fe7cac672f3ea599082974e697cbc37c711d74",
+      "packaged_bytes": 12776,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestCheck_20261222_114858_492.gd",
+      "source_bytes": 3212,
+      "source_sha256": "cca7b50c0e330a31442be1afbef684940c7609e7fe5c3bb357b689319b995000",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/WestCheck_20261222_114858_492.gd",
+      "packaged_sha256": "cca7b50c0e330a31442be1afbef684940c7609e7fe5c3bb357b689319b995000",
+      "packaged_bytes": 3212,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestFinal.gd",
+      "source_bytes": 3164,
+      "source_sha256": "3ea22bcd0b435a2cd0e3e50311b74deb1d6af85658304a6cb750e275835f5a11",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/WestFinal.gd",
+      "packaged_sha256": "3ea22bcd0b435a2cd0e3e50311b74deb1d6af85658304a6cb750e275835f5a11",
+      "packaged_bytes": 3164,
+      "processing": "original"
+    },
+    {
+      "path": "work/WestFinish.py",
+      "source_bytes": 2944,
+      "source_sha256": "2fb1384fb9d503e28664a0450fe25bc7014f8125a924d6a5a6ae09e73d7e2d83",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/WestFinish.py",
+        "reference": "work/WestFinish.py",
+        "sha256": "2fb1384fb9d503e28664a0450fe25bc7014f8125a924d6a5a6ae09e73d7e2d83"
+      }
+    },
+    {
+      "path": "work/WestLots.py",
+      "source_bytes": 3898,
+      "source_sha256": "f39276b5acd019a223fb837ac1772cbbf13a2f13557e02fa89695a676c46c699",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/WestLots.py",
+        "reference": "work/WestLots.py",
+        "sha256": "f39276b5acd019a223fb837ac1772cbbf13a2f13557e02fa89695a676c46c699"
+      }
+    },
+    {
+      "path": "work/WestView.gd",
+      "source_bytes": 2553,
+      "source_sha256": "f69bdd7d1d31a0effd6c87a2f7a62667b31d2cc0e478cd96b0e800050f9656ff",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/WestView.gd",
+      "packaged_sha256": "f69bdd7d1d31a0effd6c87a2f7a62667b31d2cc0e478cd96b0e800050f9656ff",
+      "packaged_bytes": 2553,
+      "processing": "original"
+    },
+    {
+      "path": "work/WrapMill.py",
+      "source_bytes": 3114,
+      "source_sha256": "fb1cbfed28d55f8523fe46ea3ceea9bc54f7497c7a0ff6f95c88439be744f47e",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/WrapMill.py",
+        "reference": "work/WrapMill.py",
+        "sha256": "fb1cbfed28d55f8523fe46ea3ceea9bc54f7497c7a0ff6f95c88439be744f47e"
+      }
+    },
+    {
+      "path": "work/atlas.log",
+      "source_bytes": 692,
+      "source_sha256": "63d53b60feac57253b3911d9e7a758f1a5f864d36f96b31c1ce1d02e175237c9",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "work/atlasThumb.ps1",
+      "source_bytes": 2469,
+      "source_sha256": "f48ce252632db7b08e204350283b5984fce9768447c2ee54ee7d59d249366c22",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/atlasThumb.ps1",
+      "packaged_sha256": "f48ce252632db7b08e204350283b5984fce9768447c2ee54ee7d59d249366c22",
+      "packaged_bytes": 2469,
+      "processing": "original"
+    },
+    {
+      "path": "work/beforebend.gd",
+      "source_bytes": 24259,
+      "source_sha256": "8a19f6d44ba3e941d413d2fd33e1eda9ae1dd21679f5b57bbbd5bafe5ee12ddd",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/beforebend.gd",
+      "packaged_sha256": "8a19f6d44ba3e941d413d2fd33e1eda9ae1dd21679f5b57bbbd5bafe5ee12ddd",
+      "packaged_bytes": 24259,
+      "processing": "original"
+    },
+    {
+      "path": "work/beforebend.gdshader",
+      "source_bytes": 3322,
+      "source_sha256": "4c4c108a88c4b4dcd960eb09df888956174df9f9c008a0a2bcacec061a6097cb",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/beforebend.gdshader",
+      "packaged_sha256": "4c4c108a88c4b4dcd960eb09df888956174df9f9c008a0a2bcacec061a6097cb",
+      "packaged_bytes": 3322,
+      "processing": "original"
+    },
+    {
+      "path": "work/beforepool/cascade.py",
+      "source_bytes": 3371,
+      "source_sha256": "90958c1fc6cc9725c6143fdb810807b51c4991468036bf74d90ad12e33c77a48",
+      "category": "historic map snapshot / beforepool",
+      "status": "stored",
+      "entry": "work/beforepool/cascade.py",
+      "packaged_sha256": "90958c1fc6cc9725c6143fdb810807b51c4991468036bf74d90ad12e33c77a48",
+      "packaged_bytes": 3371,
+      "processing": "original"
+    },
+    {
+      "path": "work/beforepool/land.gdshader",
+      "source_bytes": 4081,
+      "source_sha256": "31979f905481d42a061d99b78e02cbe2e352579f9cd01d626fcdb1e6a85e298e",
+      "category": "historic map snapshot / beforepool",
+      "status": "stored",
+      "entry": "work/beforepool/land.gdshader",
+      "packaged_sha256": "31979f905481d42a061d99b78e02cbe2e352579f9cd01d626fcdb1e6a85e298e",
+      "packaged_bytes": 4081,
+      "processing": "original"
+    },
+    {
+      "path": "work/beforepool/spray.gdshader",
+      "source_bytes": 925,
+      "source_sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "category": "historic map snapshot / beforepool",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "current runtime manifest",
+        "path": "outputs/Hamlet/Walk/spray.gdshader",
+        "reference": "outputs/Hamlet/Walk/spray.gdshader",
+        "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943"
+      }
+    },
+    {
+      "path": "work/beforepool/water.gdshader",
+      "source_bytes": 2403,
+      "source_sha256": "9345f1d95290e38c7a7e0117864cf4c313d0b61f316aec5208a5897988c750cc",
+      "category": "historic map snapshot / beforepool",
+      "status": "stored",
+      "entry": "work/beforepool/water.gdshader",
+      "packaged_sha256": "9345f1d95290e38c7a7e0117864cf4c313d0b61f316aec5208a5897988c750cc",
+      "packaged_bytes": 2403,
+      "processing": "original"
+    },
+    {
+      "path": "work/bendsuite.py",
+      "source_bytes": 15796,
+      "source_sha256": "0337ebd4d643c89613920477e258057c71486b1e9e891e562948f58268c2cae9",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/bendsuite.py",
+        "reference": "work/bendsuite.py",
+        "sha256": "0337ebd4d643c89613920477e258057c71486b1e9e891e562948f58268c2cae9"
+      }
+    },
+    {
+      "path": "work/buildRim.py",
+      "source_bytes": 1921,
+      "source_sha256": "76edb1981d9fbace6406d03b8b5e6ae2704975cfd8a9a96484adf08bc7488528",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/buildRim.py",
+        "reference": "work/buildRim.py",
+        "sha256": "76edb1981d9fbace6406d03b8b5e6ae2704975cfd8a9a96484adf08bc7488528"
+      }
+    },
+    {
+      "path": "work/canopy.log",
+      "source_bytes": 952,
+      "source_sha256": "69d61679486bec5b33fdd415eb60d3f1b6e865a5ec06c767ac5f6bb72840f51a",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "work/cascade.py",
+      "source_bytes": 2516,
+      "source_sha256": "a2dc914eda5ce04ab21c6f59af0e8ffa51d9dfd40aeaf5be9a8ce3d936f36778",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/cascade.py",
+        "reference": "work/cascade.py",
+        "sha256": "a2dc914eda5ce04ab21c6f59af0e8ffa51d9dfd40aeaf5be9a8ce3d936f36778"
+      }
+    },
+    {
+      "path": "work/check_forest.py",
+      "source_bytes": 252,
+      "source_sha256": "30b46c4b9eb638b3f32c92f0bb43ddfcbd91f478dec28156cf2e058911143913",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/check_forest.py",
+      "packaged_sha256": "30b46c4b9eb638b3f32c92f0bb43ddfcbd91f478dec28156cf2e058911143913",
+      "packaged_bytes": 252,
+      "processing": "original"
+    },
+    {
+      "path": "work/farPuff.py",
+      "source_bytes": 1878,
+      "source_sha256": "0271a8574f431edf670043b534753dabb02ff6645fc33de0dec14b01a14715be",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/farPuff.py",
+        "reference": "work/farPuff.py",
+        "sha256": "0271a8574f431edf670043b534753dabb02ff6645fc33de0dec14b01a14715be"
+      }
+    },
+    {
+      "path": "work/forests23.csv",
+      "source_bytes": 34944,
+      "source_sha256": "0521ee3a5ad90e94e79d4fabc1eaee152a31048367b211cecb8d643e3707b9df",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/forests23.csv",
+      "packaged_sha256": "0521ee3a5ad90e94e79d4fabc1eaee152a31048367b211cecb8d643e3707b9df",
+      "packaged_bytes": 34944,
+      "processing": "original"
+    },
+    {
+      "path": "work/forests23.log",
+      "source_bytes": 565,
+      "source_sha256": "2a73d93a4421bbeeef9e83555cce68c95a48821c80e9172b7d31f7bf120025be",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/forests23.log.filtered.txt",
+      "packaged_sha256": "d805f079fd56dde513862caff4f298d43a85225e4d06c0b08e4119df15baa348",
+      "packaged_bytes": 249,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/forests24.csv",
+      "source_bytes": 37693,
+      "source_sha256": "4babbb51ca0fd4ab43d738014133489df8a8e3132a91c291eac8794311684919",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/forests24.csv",
+      "packaged_sha256": "4babbb51ca0fd4ab43d738014133489df8a8e3132a91c291eac8794311684919",
+      "packaged_bytes": 37693,
+      "processing": "original"
+    },
+    {
+      "path": "work/forests24.log",
+      "source_bytes": 567,
+      "source_sha256": "2dd9c36f15f7586dc307d45b97fb89a280ed2b525948838ed2b9675eead4edd6",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/forests24.log.filtered.txt",
+      "packaged_sha256": "2538940f6d8d7a73eb4c21e5b15b70b4d7966ad69701d96d0c2a9dc11065c778",
+      "packaged_bytes": 251,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/grassFinal.csv",
+      "source_bytes": 55948,
+      "source_sha256": "7ba69648d215af0c19e1a5dd3efed91a30fd83595a31a05d5c6fd47e5c34f0c0",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassFinal.csv",
+      "packaged_sha256": "7ba69648d215af0c19e1a5dd3efed91a30fd83595a31a05d5c6fd47e5c34f0c0",
+      "packaged_bytes": 55948,
+      "processing": "original"
+    },
+    {
+      "path": "work/grassFinal.log",
+      "source_bytes": 626,
+      "source_sha256": "f7c544491f3c9b20f9090cd95582a8e19e5d9ab797b10e91070807feb120203d",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassFinal.log.filtered.txt",
+      "packaged_sha256": "005fbefae9d848c88be954cffeeffbc042f403789489df4bb84cbbe4ce7c3e15",
+      "packaged_bytes": 176,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/grassFinal.txt",
+      "source_bytes": 9414,
+      "source_sha256": "988961efaa9f074ab2b79d038b1456e49d97c1b994e2c20601198f10244891c6",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassFinal.txt",
+      "packaged_sha256": "988961efaa9f074ab2b79d038b1456e49d97c1b994e2c20601198f10244891c6",
+      "packaged_bytes": 9414,
+      "processing": "original"
+    },
+    {
+      "path": "work/grassList.txt",
+      "source_bytes": 49680,
+      "source_sha256": "21798aca1699fd5f347c37a3d5d646fdf38d01d143700f9dd32be3bb95f41886",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassList.txt",
+      "packaged_sha256": "21798aca1699fd5f347c37a3d5d646fdf38d01d143700f9dd32be3bb95f41886",
+      "packaged_bytes": 49680,
+      "processing": "original"
+    },
+    {
+      "path": "work/grassLive.csv",
+      "source_bytes": 58882,
+      "source_sha256": "790b31beb4933a91e90cb6fb8a65c5afa44281922bbc29ddbb76cfc4b093b255",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassLive.csv",
+      "packaged_sha256": "790b31beb4933a91e90cb6fb8a65c5afa44281922bbc29ddbb76cfc4b093b255",
+      "packaged_bytes": 58882,
+      "processing": "original"
+    },
+    {
+      "path": "work/grassLive.log",
+      "source_bytes": 624,
+      "source_sha256": "8871f427fdb2d69c6af6b912450e4352656e566c4a5a90e9286608a4e9d170e4",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassLive.log.filtered.txt",
+      "packaged_sha256": "24ab0cf54e408b61240d33f4387d4c756ada64a3c40c6ed3c1c236be652e5283",
+      "packaged_bytes": 176,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/grassLive.txt",
+      "source_bytes": 5896,
+      "source_sha256": "d24624ef00a3a8c1f8f0b8844e8f12219edd9512aebe08f7891ad58898bfbaec",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/grassLive.txt",
+      "packaged_sha256": "d24624ef00a3a8c1f8f0b8844e8f12219edd9512aebe08f7891ad58898bfbaec",
+      "packaged_bytes": 5896,
+      "processing": "original"
+    },
+    {
+      "path": "work/land.gdshader",
+      "source_bytes": 3708,
+      "source_sha256": "d2744dc6612fc9fec74ca43cdd6c4c2418f879a44b6700f249f65d00827f8f74",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/land.gdshader",
+      "packaged_sha256": "d2744dc6612fc9fec74ca43cdd6c4c2418f879a44b6700f249f65d00827f8f74",
+      "packaged_bytes": 3708,
+      "processing": "original"
+    },
+    {
+      "path": "work/leaves.py",
+      "source_bytes": 4295,
+      "source_sha256": "bd48749bf700018437778a7a1711260880dd916fdba2a71f73451d17d3baff74",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/leaves.py",
+        "reference": "work/leaves.py",
+        "sha256": "bd48749bf700018437778a7a1711260880dd916fdba2a71f73451d17d3baff74"
+      }
+    },
+    {
+      "path": "work/linkAtlas.py",
+      "source_bytes": 6266,
+      "source_sha256": "6c976442444cb75de75bddf505ff967d51d9c9888b755de4944a1694386e409a",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/linkAtlas.py",
+        "reference": "work/linkAtlas.py",
+        "sha256": "6c976442444cb75de75bddf505ff967d51d9c9888b755de4944a1694386e409a"
+      }
+    },
+    {
+      "path": "work/linkMill.py",
+      "source_bytes": 1580,
+      "source_sha256": "5ac82bd0da7dff62ad0ac128c731c88b6ac92751b2ef28acb3001b719b5c0e7f",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/linkMill.py",
+        "reference": "work/linkMill.py",
+        "sha256": "5ac82bd0da7dff62ad0ac128c731c88b6ac92751b2ef28acb3001b719b5c0e7f"
+      }
+    },
+    {
+      "path": "work/livePuff.csv",
+      "source_bytes": 18284,
+      "source_sha256": "0255c5dc6746897333349968cb2ed7a49d7ec0b532da826e263918196623868d",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/livePuff.csv",
+      "packaged_sha256": "0255c5dc6746897333349968cb2ed7a49d7ec0b532da826e263918196623868d",
+      "packaged_bytes": 18284,
+      "processing": "original"
+    },
+    {
+      "path": "work/livePuff.txt",
+      "source_bytes": 6837,
+      "source_sha256": "e71e2730d6a0c2bb0c930ad4edba5ff540ccded6d09d381124a63c2eab2df679",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/livePuff.txt",
+      "packaged_sha256": "e71e2730d6a0c2bb0c930ad4edba5ff540ccded6d09d381124a63c2eab2df679",
+      "packaged_bytes": 6837,
+      "processing": "original"
+    },
+    {
+      "path": "work/lods.log",
+      "source_bytes": 374,
+      "source_sha256": "4e65334bac47f7667c3042cce1764669387f80e9a3a073bd7668b2c613cf3162",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/lods.log.filtered.txt",
+      "packaged_sha256": "0d9e65ee19df57d9d91696192b8ec760cdeb3ae5b952305e65ef302d454075b5",
+      "packaged_bytes": 297,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/millPerf.log",
+      "source_bytes": 1101,
+      "source_sha256": "75ae3b2d4a2f4ba56379a82a8b0f164d7a56834f665da3a6e29b07b3d4e3d936",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millPerf.log.filtered.txt",
+      "packaged_sha256": "40e56aee08d76c2d2cc84f113e2d5d0bbd7bc0135eb7ac48089bda1ffe18cea8",
+      "packaged_bytes": 564
+    },
+    {
+      "path": "work/millReturn.log",
+      "source_bytes": 5624,
+      "source_sha256": "cb3deb9a6cd5156fa3ad5bae773713cdc8b841b10d52060ebec4460d0238632d",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/millReturn.log.filtered.txt",
+      "packaged_sha256": "1329b247b58938da7b72f0335b24d243a60acf1add703d8f60cd4533e2a54da6",
+      "packaged_bytes": 866,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/millRoad.log",
+      "source_bytes": 924,
+      "source_sha256": "3fc879f2bb7edc91ad04fb30f394087647f78f493e877c80ade687e36f89f7eb",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/millTest.log",
+      "source_bytes": 2692,
+      "source_sha256": "051b32f20441045769cf4a117935849b283a73bfb74f8958955b56e50c15c459",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/millTest.log.filtered.txt",
+      "packaged_sha256": "ef0ce31d096c468a920edc40726ba88a0bfcd87981eccd1eff5693a0d39d0bfb",
+      "packaged_bytes": 640,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/north.py",
+      "source_bytes": 5006,
+      "source_sha256": "3b8064a0c8cf92425620c25dbe3d5c21c50b97a118712e32f982338f3c61c75e",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/north.py",
+        "reference": "work/north.py",
+        "sha256": "3b8064a0c8cf92425620c25dbe3d5c21c50b97a118712e32f982338f3c61c75e"
+      }
+    },
+    {
+      "path": "work/northBase.csv",
+      "source_bytes": 177301,
+      "source_sha256": "01c2e89d5d12d60389412543397e780a7df756eceb09427d73819892102e587a",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/Rim/northBase.csv",
+      "packaged_sha256": "01c2e89d5d12d60389412543397e780a7df756eceb09427d73819892102e587a",
+      "packaged_bytes": 177301
+    },
+    {
+      "path": "work/northBase.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/northBase.txt",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_bytes": 0,
+      "processing": "original"
+    },
+    {
+      "path": "work/northList.txt",
+      "source_bytes": 77035,
+      "source_sha256": "271c3fc3f47131b7dce1c68be3d1ffd379731714dfde74f6ae4f28a5a27384cc",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/northList.txt",
+      "packaged_sha256": "271c3fc3f47131b7dce1c68be3d1ffd379731714dfde74f6ae4f28a5a27384cc",
+      "packaged_bytes": 77035,
+      "processing": "original"
+    },
+    {
+      "path": "work/northLive.csv",
+      "source_bytes": 167791,
+      "source_sha256": "a26b29c65fb9018c4875a1b3c944183a98c3a5931de23fb6d5e4cab9ed64b3bc",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/North/Route.csv",
+      "packaged_sha256": "a26b29c65fb9018c4875a1b3c944183a98c3a5931de23fb6d5e4cab9ed64b3bc",
+      "packaged_bytes": 167791
+    },
+    {
+      "path": "work/northLive.txt",
+      "source_bytes": 9530,
+      "source_sha256": "1c226989a9b510804cf52856b2704c5b82256a9259a287e9f26357d31acdb21e",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/northLive.txt",
+      "packaged_sha256": "1c226989a9b510804cf52856b2704c5b82256a9259a287e9f26357d31acdb21e",
+      "packaged_bytes": 9530,
+      "processing": "original"
+    },
+    {
+      "path": "work/northview.log",
+      "source_bytes": 527,
+      "source_sha256": "32cf328d74a4d180e962e8b063b02d5db08d6c8376aadf3c8c7dab79f4ec1a9b",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/northview.log.filtered.txt",
+      "packaged_sha256": "305db121126a305dd797dcdc360de9bb0b4955bbc891a6892e5bfbffb46d39d4",
+      "packaged_bytes": 85,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/northwalk.log",
+      "source_bytes": 573,
+      "source_sha256": "75b04d7758e9f18c80352149fcf9006400890d494324ea25abc319b1bce40d22",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/northwalk.log.filtered.txt",
+      "packaged_sha256": "cf302e2c047265645c2ddaf6059407810d83b69f9592a3f4936f102cf3467939",
+      "packaged_bytes": 59,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/oldAtlas.bin",
+      "source_bytes": 608396,
+      "source_sha256": "b11280f45d904e9a586f43241994d97e4b7ed7706455190d844f4100895782b7",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/oldAtlas.bin",
+        "reference": "work/oldAtlas.bin",
+        "sha256": "b11280f45d904e9a586f43241994d97e4b7ed7706455190d844f4100895782b7"
+      }
+    },
+    {
+      "path": "work/oldland.gdshader",
+      "source_bytes": 2552,
+      "source_sha256": "fb4eb203b2797974e865814a116d79e450f0deb87649a564bb19d49156625f98",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/oldland.gdshader",
+      "packaged_sha256": "fb4eb203b2797974e865814a116d79e450f0deb87649a564bb19d49156625f98",
+      "packaged_bytes": 2552,
+      "processing": "original"
+    },
+    {
+      "path": "work/oldridge.gd",
+      "source_bytes": 23428,
+      "source_sha256": "2799688bd06327fae41b2d7248646949b3f632e03aab6eb816a2f3a711a8e296",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/oldridge.gd",
+      "packaged_sha256": "2799688bd06327fae41b2d7248646949b3f632e03aab6eb816a2f3a711a8e296",
+      "packaged_bytes": 23428,
+      "processing": "original"
+    },
+    {
+      "path": "work/oldridge.gdshader",
+      "source_bytes": 3095,
+      "source_sha256": "3c49014964937db2dcaef1d018912838f1c675749abd6100b5a90fad3ecc4234",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/oldridge.gdshader",
+      "packaged_sha256": "3c49014964937db2dcaef1d018912838f1c675749abd6100b5a90fad3ecc4234",
+      "packaged_bytes": 3095,
+      "processing": "original"
+    },
+    {
+      "path": "work/oldridge.py",
+      "source_bytes": 3201,
+      "source_sha256": "edc2f01e88601070dcbb32c1ed1afe2966794f0fcb5e850cc1ccf1143874e45f",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/oldridge.py",
+        "reference": "work/oldridge.py",
+        "sha256": "edc2f01e88601070dcbb32c1ed1afe2966794f0fcb5e850cc1ccf1143874e45f"
+      }
+    },
+    {
+      "path": "work/polish.log",
+      "source_bytes": 1067,
+      "source_sha256": "8b3abac593678d078d2a29786f6f7daadb06dd3fd0ad7e0ac485bd1a14372388",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/polish2.log",
+      "source_bytes": 955,
+      "source_sha256": "43157f2dd28e7175c3c8e3b85299b7a7267092e85f3e122f8937a076e006d42c",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "work/polishB.log",
+      "source_bytes": 954,
+      "source_sha256": "fc332d2ec8b9179bb27ef0fafb8e067cb69b9e3237fdf74ed43f2df9eb87365b",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "work/polishFinal.log",
+      "source_bytes": 758,
+      "source_sha256": "4b1718059335e300872057c4406f4c3df825d77abfd3d8d991c7744a53de32f1",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/PolishB/polishB.log.filtered.txt",
+      "packaged_sha256": "3c58df7560f7d517c1b73e95fb94eba26cdd5941cc931462f990d2ea6657f624",
+      "packaged_bytes": 75
+    },
+    {
+      "path": "work/preReed.py",
+      "source_bytes": 18618,
+      "source_sha256": "c8e807a15645061736a4c894f2aab72fc42df1f5b292f23eb0105200da91ca74",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/preReed.py",
+        "reference": "work/preReed.py",
+        "sha256": "c8e807a15645061736a4c894f2aab72fc42df1f5b292f23eb0105200da91ca74"
+      }
+    },
+    {
+      "path": "work/prepPuff.py",
+      "source_bytes": 1002,
+      "source_sha256": "779cd0d188a1b0da621aa8f1858d3d878f7d4d0b2f278fb2201c13b5f9d044f3",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/prepPuff.py",
+        "reference": "work/prepPuff.py",
+        "sha256": "779cd0d188a1b0da621aa8f1858d3d878f7d4d0b2f278fb2201c13b5f9d044f3"
+      }
+    },
+    {
+      "path": "work/preridge-suite.py",
+      "source_bytes": 13701,
+      "source_sha256": "29dfff8c46426924ccd78b1fbb18d1de7befc35ebe620b29da18f5e4a87c5b1d",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/preridge-suite.py",
+        "reference": "work/preridge-suite.py",
+        "sha256": "29dfff8c46426924ccd78b1fbb18d1de7befc35ebe620b29da18f5e4a87c5b1d"
+      }
+    },
+    {
+      "path": "work/prevwater.gdshader",
+      "source_bytes": 1306,
+      "source_sha256": "420c252688452f9396ba44923bff6e02feb093ed4ea003ad6c0109d21c7454cc",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/prevwater.gdshader",
+      "packaged_sha256": "420c252688452f9396ba44923bff6e02feb093ed4ea003ad6c0109d21c7454cc",
+      "packaged_bytes": 1306,
+      "processing": "original"
+    },
+    {
+      "path": "work/priorcourts.gd",
+      "source_bytes": 20985,
+      "source_sha256": "172e667b038701a77873e96c72498027b49e3470391a6d33741fcd1262f62770",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/priorcourts.gd",
+      "packaged_sha256": "172e667b038701a77873e96c72498027b49e3470391a6d33741fcd1262f62770",
+      "packaged_bytes": 20985,
+      "processing": "original"
+    },
+    {
+      "path": "work/priorcourts.py",
+      "source_bytes": 9136,
+      "source_sha256": "5dc93f92fa7e5bd427dd538900778c420470d4b99467385e4af1e7742b5393c7",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/priorcourts.py",
+        "reference": "work/priorcourts.py",
+        "sha256": "5dc93f92fa7e5bd427dd538900778c420470d4b99467385e4af1e7742b5393c7"
+      }
+    },
+    {
+      "path": "work/puff.py",
+      "source_bytes": 2314,
+      "source_sha256": "18b13d338d13bd0bae27f475690659205646af55e22abe10b67944967ccc69f0",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/puff.py",
+        "reference": "work/puff.py",
+        "sha256": "18b13d338d13bd0bae27f475690659205646af55e22abe10b67944967ccc69f0"
+      }
+    },
+    {
+      "path": "work/puffFirst.csv",
+      "source_bytes": 16421,
+      "source_sha256": "830eef1ec55741db3e0f34d8dd68a85db75cf3baa37253b84f596a0c8ccc67ae",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/puffFirst.csv",
+      "packaged_sha256": "830eef1ec55741db3e0f34d8dd68a85db75cf3baa37253b84f596a0c8ccc67ae",
+      "packaged_bytes": 16421,
+      "processing": "original"
+    },
+    {
+      "path": "work/puffWalk.log",
+      "source_bytes": 542,
+      "source_sha256": "e507136f58252a128a498433ac227e727209492e24d5a62cb4e655f8fc9fe418",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/puffWalk.log.filtered.txt",
+      "packaged_sha256": "7bbae10bd55857b5d89022d4b4be9787eb8b321aec730d5b96070c8cafc687c5",
+      "packaged_bytes": 60,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/bankleaf.gdshader",
+      "source_bytes": 717,
+      "source_sha256": "7a5b9741bf88b96307e3a66b1951e11f8c87f1057cb4ff01a4959492019b1f08",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "stored",
+      "entry": "work/retired-canopy-20261222091733/bankleaf.gdshader",
+      "packaged_sha256": "7a5b9741bf88b96307e3a66b1951e11f8c87f1057cb4ff01a4959492019b1f08",
+      "packaged_bytes": 717,
+      "processing": "original"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/bend.gdshader",
+      "source_bytes": 1064,
+      "source_sha256": "1ca31d39e99e0de7021a580c9f3c1728a3ff74154a4e6b520fc5e75126b8976a",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "stored",
+      "entry": "work/retired-canopy-20261222091733/bend.gdshader",
+      "packaged_sha256": "1ca31d39e99e0de7021a580c9f3c1728a3ff74154a4e6b520fc5e75126b8976a",
+      "packaged_bytes": 1064,
+      "processing": "original"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/commons.gd",
+      "source_bytes": 51075,
+      "source_sha256": "6ac47cde72dd5d6251f57ae3c133f4a65072d3f06a3a80ac8002a9e7ad0c6d6d",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/PuffInitial.gd",
+        "reference": "work/PuffInitial.gd",
+        "sha256": "6ac47cde72dd5d6251f57ae3c133f4a65072d3f06a3a80ac8002a9e7ad0c6d6d"
+      }
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/forest.gdshader",
+      "source_bytes": 5498,
+      "source_sha256": "07356755a269538d441ee2bc7434a31b4955646108d06632fbc1e03e326b2acd",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "stored",
+      "entry": "work/retired-canopy-20261222091733/forest.gdshader",
+      "packaged_sha256": "07356755a269538d441ee2bc7434a31b4955646108d06632fbc1e03e326b2acd",
+      "packaged_bytes": 5498,
+      "processing": "original"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/grove.gdshader",
+      "source_bytes": 3876,
+      "source_sha256": "fe42a4706a67f5906f8a7701e850c044ae1db6d392db6995bf6b45b50fea2012",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "stored",
+      "entry": "work/retired-canopy-20261222091733/grove.gdshader",
+      "packaged_sha256": "fe42a4706a67f5906f8a7701e850c044ae1db6d392db6995bf6b45b50fea2012",
+      "packaged_bytes": 3876,
+      "processing": "original"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/land.gdshader",
+      "source_bytes": 4774,
+      "source_sha256": "e3460184a5cf16d9838bd1016a5a3c3872598ace8cd85ed6e635e27007b43077",
+      "category": "historic map snapshot / retired-canopy-20261222091733",
+      "status": "stored",
+      "entry": "work/retired-canopy-20261222091733/land.gdshader",
+      "packaged_sha256": "e3460184a5cf16d9838bd1016a5a3c3872598ace8cd85ed6e635e27007b43077",
+      "packaged_bytes": 4774,
+      "processing": "original"
+    },
+    {
+      "path": "work/rimLast.csv",
+      "source_bytes": 182670,
+      "source_sha256": "0b4ddf94007ba1212a9009e2fb235603d2aa5e36b5db9f5598456cd8b3955cf6",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/Rim/rimLast.csv",
+      "packaged_sha256": "0b4ddf94007ba1212a9009e2fb235603d2aa5e36b5db9f5598456cd8b3955cf6",
+      "packaged_bytes": 182670
+    },
+    {
+      "path": "work/rimLast.log",
+      "source_bytes": 557,
+      "source_sha256": "8ddd70f0f366549a5d80e29a98d77af93c3a66d480fcd876864b3390592a7798",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/rimLast.log.filtered.txt",
+      "packaged_sha256": "ced892a46805a73416d39ecdd8d8caea1011e810823b7fad6d09efed2915e0cc",
+      "packaged_bytes": 59,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/rimLast.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "work/northBase.txt",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_bytes": 0
+    },
+    {
+      "path": "work/rimRun.csv",
+      "source_bytes": 180827,
+      "source_sha256": "8ef015310a363740e5dd62ea22d7abc1ab778ea2d9ce2275c70f99c1f5c3b92f",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/Rim/rimRun.csv",
+      "packaged_sha256": "8ef015310a363740e5dd62ea22d7abc1ab778ea2d9ce2275c70f99c1f5c3b92f",
+      "packaged_bytes": 180827
+    },
+    {
+      "path": "work/rimRun.log",
+      "source_bytes": 557,
+      "source_sha256": "c120c0bcf3d910b39af8accc41198478c403a42bc1158ab3d12adbe364106129",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/rimRun.log.filtered.txt",
+      "packaged_sha256": "048a118b717b8867aa2c643e363cd9441328dfe9fc8082358ec797a5bb5673dc",
+      "packaged_bytes": 59,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/rimRun.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "work/northBase.txt",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_bytes": 0
+    },
+    {
+      "path": "work/rimstats.py",
+      "source_bytes": 551,
+      "source_sha256": "79f99cc3ef3366c4eb3a4aec7d7ab5714cc02cbf3c6c1707290b81ea03750a78",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/rimstats.py",
+      "packaged_sha256": "79f99cc3ef3366c4eb3a4aec7d7ab5714cc02cbf3c6c1707290b81ea03750a78",
+      "packaged_bytes": 551,
+      "processing": "original"
+    },
+    {
+      "path": "work/rimview.log",
+      "source_bytes": 515,
+      "source_sha256": "6827d98899aba9038182a7eebb64eed896fc4801ac06dd10266a6aaaa5a51b07",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/rimview.log.filtered.txt",
+      "packaged_sha256": "b5d7e4fea8fe31b4b1274cbc66e1c7693bf8422b7a713c7cdbd2046a7ed45086",
+      "packaged_bytes": 72,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/silkgrass.gdshader",
+      "source_bytes": 1651,
+      "source_sha256": "42b70548f12dd7236f9cffa2b1f114c43ff70cc5b60d39cfe233e839da66a6c7",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/silkgrass.gdshader",
+      "packaged_sha256": "42b70548f12dd7236f9cffa2b1f114c43ff70cc5b60d39cfe233e839da66a6c7",
+      "packaged_bytes": 1651,
+      "processing": "original"
+    },
+    {
+      "path": "work/spray_suite.py",
+      "source_bytes": 17053,
+      "source_sha256": "4f1ee9ea9972ed71492e85d73b01538d01b12ce5c1e45390be456710421018b7",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/spray_suite.py",
+        "reference": "work/spray_suite.py",
+        "sha256": "4f1ee9ea9972ed71492e85d73b01538d01b12ce5c1e45390be456710421018b7"
+      }
+    },
+    {
+      "path": "work/stonewest.py",
+      "source_bytes": 3328,
+      "source_sha256": "f10d1d3c107465c2139e84598463fd1c0dc9ea9e7c06d9a7854d7acf2ec3d548",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/stonewest.py",
+        "reference": "work/stonewest.py",
+        "sha256": "f10d1d3c107465c2139e84598463fd1c0dc9ea9e7c06d9a7854d7acf2ec3d548"
+      }
+    },
+    {
+      "path": "work/tilewest.py",
+      "source_bytes": 1806,
+      "source_sha256": "bac1d6ec28591a441a6db3743fc4c35388acc6448a74bd86b90ca881d1767fe1",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/tilewest.py",
+        "reference": "work/tilewest.py",
+        "sha256": "bac1d6ec28591a441a6db3743fc4c35388acc6448a74bd86b90ca881d1767fe1"
+      }
+    },
+    {
+      "path": "work/trailG.log",
+      "source_bytes": 1211,
+      "source_sha256": "0b29c852778250da69b999b9458d609af3e3857ba406e48ee80d3969935250dd",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/trailH.log",
+      "source_bytes": 1257,
+      "source_sha256": "688f6d4c5d230e242b709d6864c6363e969cb7e015aefecb5b6ae9f397089438",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/trailI.log",
+      "source_bytes": 1253,
+      "source_sha256": "5c71cc125d1df899ac7daee043f9cef87dc88b19e2af5b3285181b0da5ac9f2c",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/trailPerf.log",
+      "source_bytes": 1097,
+      "source_sha256": "6649a00a221a0f8be17dd2d8f7922ef59806107e8309367b12248c5927a89663",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/TrailI/trailPerf.log.filtered.txt",
+      "packaged_sha256": "4356957e0476d32b1f3bc062c1406de9b62dbaa24c018952ec2cbee779ce83cf",
+      "packaged_bytes": 560
+    },
+    {
+      "path": "work/trailTest.log",
+      "source_bytes": 1207,
+      "source_sha256": "bc3b45fbcd8a9149e5d3eab1ee2ac562b6febf4581ac54195e30bed019353610",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/traverse.log",
+      "source_bytes": 2295,
+      "source_sha256": "a3c348dd111c87475cdfab80e51868264f86cfa46452d91c5fa08e14fd626bb4",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/traverse.log.filtered.txt",
+      "packaged_sha256": "2cae0df34c26bb3aa6b277ab1019c4f4d0ca67ed37074a2db11d4752c66bc11f",
+      "packaged_bytes": 1497,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/traverseProbe.log",
+      "source_bytes": 1173,
+      "source_sha256": "d28a26416f7b1eab1d2669f86e8c10cc33ef5147d7731106e61d59cc5d989e95",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/traverseProbe.log.filtered.txt",
+      "packaged_sha256": "87615b8d4065289d44527c22df042e5c86540bc47cbd18ee0218ffe61b996366",
+      "packaged_bytes": 631,
+      "processing": "filtered-map-measurements"
+    },
+    {
+      "path": "work/water.gdshader",
+      "source_bytes": 1638,
+      "source_sha256": "92fc703c4d6dd29e572acf55ba112a97dc029f13f9dfa3df9ef9067b0d835293",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/water.gdshader",
+      "packaged_sha256": "92fc703c4d6dd29e572acf55ba112a97dc029f13f9dfa3df9ef9067b0d835293",
+      "packaged_bytes": 1638,
+      "processing": "original"
+    },
+    {
+      "path": "work/west.py",
+      "source_bytes": 2416,
+      "source_sha256": "77093f1d8db5d1f41bdc61759ffeb1ed8080633b1d91c3483d67f7a915c5c447",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/west.py",
+        "reference": "work/west.py",
+        "sha256": "77093f1d8db5d1f41bdc61759ffeb1ed8080633b1d91c3483d67f7a915c5c447"
+      }
+    },
+    {
+      "path": "work/west2Final.log",
+      "source_bytes": 696,
+      "source_sha256": "ab2ffc75b8df3460773c413fb790e83d04cc1da7f51c6c2ba5168fcf9b4bd738",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/westFinal.log",
+      "source_bytes": 845,
+      "source_sha256": "2d236a481f16717f9c3f408411400797ff5e674bd199dff1de880dd93991d9a4",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/westFlat.py",
+      "source_bytes": 1171,
+      "source_sha256": "34856e4579aa50e572e4725c3c7381bc458942bac8dea6b1f47efa8698d73a76",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/westFlat.py",
+        "reference": "work/westFlat.py",
+        "sha256": "34856e4579aa50e572e4725c3c7381bc458942bac8dea6b1f47efa8698d73a76"
+      }
+    },
+    {
+      "path": "work/westRework.py",
+      "source_bytes": 2164,
+      "source_sha256": "70ffe75135817d12c917898b94c215b1a290567b30f1f76a5bc5cdeab64ec8cb",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/westRework.py",
+        "reference": "work/westRework.py",
+        "sha256": "70ffe75135817d12c917898b94c215b1a290567b30f1f76a5bc5cdeab64ec8cb"
+      }
+    },
+    {
+      "path": "work/westdetail.gd",
+      "source_bytes": 2596,
+      "source_sha256": "ed215490b406e2018b3d7deada078297215b996b1063a2bce3d830feec8f4f48",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/westdetail.gd",
+      "packaged_sha256": "ed215490b406e2018b3d7deada078297215b996b1063a2bce3d830feec8f4f48",
+      "packaged_bytes": 2596,
+      "processing": "original"
+    },
+    {
+      "path": "work/westdetail.log",
+      "source_bytes": 889,
+      "source_sha256": "4f2bec3863cf89188808aa736de111ce0eef0c2c4f276a383f12cab8594a1cbf",
+      "category": "legacy map construction / verification",
+      "status": "alias-in-this-package",
+      "entry": "outputs/World25/MillC/millRoad.log.filtered.txt",
+      "packaged_sha256": "8ff5ac5a75eaaa3446b5303aafb4064c062346e2a3b776d6561e325f9365bcdd",
+      "packaged_bytes": 46
+    },
+    {
+      "path": "work/westdetail.py",
+      "source_bytes": 1793,
+      "source_sha256": "5f64c2f5320598a551125654ed65b1d9bcc9edd66be265e33e87dbbf4a196d11",
+      "category": "legacy map construction / verification",
+      "status": "covered-by-companion",
+      "existing_reference": {
+        "source": "Game-Art-Source-Archive.zip",
+        "path": "work/westdetail.py",
+        "reference": "work/westdetail.py",
+        "sha256": "5f64c2f5320598a551125654ed65b1d9bcc9edd66be265e33e87dbbf4a196d11"
+      }
+    },
+    {
+      "path": "work/westview.log",
+      "source_bytes": 853,
+      "source_sha256": "36e13653fe01ae3d5b474835f8037b5d5f883f39a9b3e81b29c370e29d707bec",
+      "category": "legacy map construction / verification",
+      "status": "stored",
+      "entry": "work/westview.log.filtered.txt",
+      "packaged_sha256": "199e48e041c85e935c9e943537e0aec97500d60b53bd746a133175cdc29c4b22",
+      "packaged_bytes": 61,
+      "processing": "filtered-map-measurements"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "outputs/World25/AtlasRender/BridgeProof.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Gallery.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/AtlasRender/PhotoProof.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/AtlasRender/Preview.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/CanopyF/filmF.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/Encode.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/GrovePerf/film.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/MapPass/MakeProof.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/MapPass/Preview.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/MillC/millFilm.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/SnowPass/MakeProof.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/SnowPass/Preview.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/CanopyFilm.gd",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/ForestContact.txt",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/forestencode.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/forestfilm.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/forest_movie.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/MillFilm.gd",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/millFilm.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/movieforest.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/northEncode.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/PolishGallery.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/PolishGalleryB.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/puffFrames.py",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/puffFrames.txt",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/RimFilm.gd",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "work/rimFilm.log",
+      "reason": "historical render/video/preview helper excluded"
+    },
+    {
+      "path": "outputs/World25/CanopyF/returnF.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "outputs/World25/MapPass/Before.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "outputs/World25/West3/stress.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "outputs/World25/West4/stress.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1425.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1528.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1625.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1730.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1735.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute1827.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute19.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/ForestRoute23.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/bend.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/bridge45After.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/bridge45Before.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/canopyBake.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/canopyImport.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/failedPuff.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/forest44.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/forestReview.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/forestRoute.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/forestview.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/grass34.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/grassCheck.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/highland.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/land.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/landatlas.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/landatlas2.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/northbox.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/prairie.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/puffReview.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/routeland.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/sprig.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/sprigimport.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/sprigs.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/surveyLandAtlas.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/surveyTownAtlas.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/townatlas.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/trailnew.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/wet.log",
+      "reason": "no map measurement lines"
+    },
+    {
+      "path": "work/woodland.log",
+      "reason": "no map measurement lines"
+    }
+  ],
+  "limitations": [
+    "Historical code can reference older engine files; review before use. No source code execution or current gameplay update.",
+    "Filtered log entries preserve only relevant measurement lines, not full logs.",
+    "A source file with an old identical hash is listed as a companion alias, not stored again. Source original paths are retained."
+  ]
+}
