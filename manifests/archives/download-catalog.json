@@ -1,0 +1,1648 @@
+{
+  "schema": 1,
+  "repo": "sefvcf/3d-zhongsheng-zhimen",
+  "assets": [
+    {
+      "category": "playable-windows",
+      "name": "CurrentExe-SplitManifest.json",
+      "release": "snapshot-2026-12-23",
+      "size": 2009,
+      "sha256": "e5f36c4206fada1df6e3180bb13f0c83a8858867a8e858a1165a5ce998f79fca",
+      "id": 928446322
+    },
+    {
+      "category": "playable-windows",
+      "name": "CurrentExe-SplitREADME.md",
+      "release": "snapshot-2026-12-23",
+      "size": 932,
+      "sha256": "86605891180d3312d6d64b556add12d350b239dac15b703463f3d2f769ede2fe",
+      "id": 928446676
+    },
+    {
+      "category": "art-source",
+      "name": "Game-Art-Source-Archive.zip",
+      "release": "snapshot-2026-12-23",
+      "size": 437702809,
+      "sha256": "4bfc7f3e04ea189aabc7d8e3b38b29ba8c0511a5ecff02944bea01d88dcfcac3",
+      "id": 928325402
+    },
+    {
+      "category": "gameplay-source-stills",
+      "name": "GameplayHistory-SourceAndStills.zip",
+      "release": "snapshot-2026-12-23",
+      "size": 110444780,
+      "sha256": "27a1bac92a25b4885dea3ef5a69f1b693ed66af7b4bae9a8723d07a141e82ea4",
+      "id": 928321515
+    },
+    {
+      "category": "runtime-models",
+      "name": "qinglan-source-models.zip",
+      "release": "snapshot-2026-12-23",
+      "size": 255681254,
+      "sha256": "61b4ae7ab5d1a6199e84cd8a40fbbfa00034cd632563b5b87cdb1b23e38a9dde",
+      "id": 928319213
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part001",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "f1b16e5296be8997f27f56da515b640c8e7d588575a9ef3915dbaf718296163c",
+      "id": 928447168
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part002",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "969db05006de5afa8fa2a0a0cd6658e9f4bd26af51a1101534a5a2bf0fdcd414",
+      "id": 928447788
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part003",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "a97c30fdd3d704fc4111142be914a8fc38cd5b9aee784470aa6d3e09f329d799",
+      "id": 928452474
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part004",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "704077aa983ce81e7ae9f34a530997c5ae215c8d87ee38fca3273da480d38ca3",
+      "id": 928452626
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part005",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "53149f7a7b81a3f8fec2395f17b991af3084283f51cdba29aeb8bfa2a619b983",
+      "id": 928458258
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part006",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "ab1702cb17574439497608a55b39b4a79091edaab5ad4a3d4ec1e77309078cc0",
+      "id": 928458276
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part007",
+      "release": "snapshot-2026-12-23",
+      "size": 100663296,
+      "sha256": "53286f054c7b533b79938ee1dcd95a3cead531f8823950bbf439cffa5d3a75a3",
+      "id": 928471273
+    },
+    {
+      "category": "playable-windows",
+      "name": "qinglan-windows-x64.exe.part008",
+      "release": "snapshot-2026-12-23",
+      "size": 77077960,
+      "sha256": "2e1ff121336fdad49a6109448e5014a98b74dcf07c50eb5693b3ed94674e79b9",
+      "id": 928471484
+    },
+    {
+      "category": "playable-windows",
+      "name": "Restore-CurrentExe.py",
+      "release": "snapshot-2026-12-23",
+      "size": 2547,
+      "sha256": "35b75ac15c10cc986ca2a9655e24174a4ca1c8a1a5a7e237b624ee52325e7cb3",
+      "id": 928444318
+    },
+    {
+      "category": "development-tools",
+      "name": "categorized-development-tools-and-design-v2.zip",
+      "release": "archive-2026-12-24",
+      "size": 2320437,
+      "sha256": "860afdf5690fd5f7d2fab8866663f6ffb8f20f0dbc59c6a5af0812a563a4f5b9",
+      "id": 932422041
+    },
+    {
+      "category": "procedural-map-history",
+      "name": "Procedural-Map-History.zip",
+      "release": "archive-2026-12-24",
+      "size": 2024994,
+      "sha256": "efbb42b03bbd6cdc7b67fbe76d5a458b505290683528737a647be5ec1b8afad1",
+      "id": 932422342
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part001",
+      "size": 100663296,
+      "sha256": "b2e3088d9490b988f91c58a4f72fb9018c6bc6b49bbcaa66e2ad71226276ff24",
+      "release": "media-history-2026-12-24",
+      "id": 932454958
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part002",
+      "size": 100663296,
+      "sha256": "02f453385dfad921b4a3cbc9e4f25399d67c9b69cded2cb10b6053ec23282aa2",
+      "release": "media-history-2026-12-24",
+      "id": 932455596
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part003",
+      "size": 100663296,
+      "sha256": "ffe2e191aed3f5ba63d50e28aa3ad0a63d4171f5afbd495ae2589206dc72e3da",
+      "release": "media-history-2026-12-24",
+      "id": 932458432
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part004",
+      "size": 100663296,
+      "sha256": "768aeca9c9c42ef897d938b0eb087945dfc55603730c4a8a1ab29792ba4f970e",
+      "release": "media-history-2026-12-24",
+      "id": 932458569
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part005",
+      "size": 100663296,
+      "sha256": "fe94417cc7aa26672d9d34a2d56e8f09cab1f4eef54f84e327d631ec45f34ff6",
+      "release": "media-history-2026-12-24",
+      "id": 932461172
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SourceClips.zip.part006",
+      "size": 8573020,
+      "sha256": "6d53b1e09580dcb7473330bbd790602744b4068d8d3c79afa58b5f989aa993e5",
+      "release": "media-history-2026-12-24",
+      "id": 932461402
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part001",
+      "size": 100663296,
+      "sha256": "831467b1de3a97bc8a34b0289e6c3236b01302a94579abb7a3f05cf2a1e81bd7",
+      "release": "media-history-2026-12-24",
+      "id": 932462938
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part002",
+      "size": 100663296,
+      "sha256": "31329c6125c88ed7e51683fd3f7d4b3ca7330630aa8f50c1c2df8a964720eb37",
+      "release": "media-history-2026-12-24",
+      "id": 932464244
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part003",
+      "size": 100663296,
+      "sha256": "185e8442c8fdbf498ea110af6926b4b2632848a3609c888266b0012ffd4ed3b0",
+      "release": "media-history-2026-12-24",
+      "id": 932465121
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part004",
+      "size": 100663296,
+      "sha256": "4084da1a0b6ea7a315198413710c0b3d65bf43b52818e1042117b97a246c7e29",
+      "release": "media-history-2026-12-24",
+      "id": 932466658
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part005",
+      "size": 100663296,
+      "sha256": "a8f177f014c5c64b63f3b681d9036992490c5fb46833def5fd25c9a911824c87",
+      "release": "media-history-2026-12-24",
+      "id": 932467661
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part006",
+      "size": 100663296,
+      "sha256": "b0270d7278efb9362c54a78884a9b006c6a36147c06f4bbcc8eacd9fd16499bd",
+      "release": "media-history-2026-12-24",
+      "id": 932469414
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part007",
+      "size": 100663296,
+      "sha256": "90331b0385efd8299a4e5d16b7ad67edf82589e0b754d81c1d11737c4be084c1",
+      "release": "media-history-2026-12-24",
+      "id": 932471561
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part008",
+      "size": 100663296,
+      "sha256": "9c9ac82d1f1507aef19ead4a1f396930589208eb56371fe443bf3c27a2e8f969",
+      "release": "media-history-2026-12-24",
+      "id": 932472752
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part009",
+      "size": 100663296,
+      "sha256": "2ee02c2a52c3261682926cee75724d45445011d274220da5cfbb200bfcd48cc3",
+      "release": "media-history-2026-12-24",
+      "id": 932475048
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part010",
+      "size": 100663296,
+      "sha256": "86a4f94c89f83ac42b9ed1b6ca2eff62651e869cf800216119cf765d037c123a",
+      "release": "media-history-2026-12-24",
+      "id": 932477554
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-FinalVideos.zip.part011",
+      "size": 47789095,
+      "sha256": "2b469677e69a2cf3293587b26559e1d975fab6a3d0d276c7476efb5fd3cdabb8",
+      "release": "media-history-2026-12-24",
+      "id": 932478550
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SplitManifest.json",
+      "size": 4318,
+      "sha256": "556054c541b11c4cade8ce7574cb05c621d22c032f7490e1204894421d4430ce",
+      "release": "media-history-2026-12-24",
+      "id": 932454321
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "Restore-GameplayHistory.py",
+      "size": 2532,
+      "sha256": "c44b36e0e74dadc3bf72a0d13d36676d47a40e46579ea98ae582804d592b7608",
+      "release": "media-history-2026-12-24",
+      "id": 932454320
+    },
+    {
+      "category": "gameplay-videos",
+      "name": "GameplayHistory-SplitREADME.md",
+      "size": 1118,
+      "sha256": "1c36213de556fd445c71268e0ca4f3f46ff6c1331cf18a37ca7aac2678deba95",
+      "release": "media-history-2026-12-24",
+      "id": 932454960
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part001",
+      "size": 100663296,
+      "sha256": "023ebfb10650fe8972a5ba8ba2a144f2a2cd86f51b7c7a56563b93edbd680e04",
+      "release": "media-history-2026-12-24",
+      "id": 932474730
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part002",
+      "size": 100663296,
+      "sha256": "5b0a91c5a5078784ea9c27405d0cae07eb9712a258891e4e82f1a8a7b2c2622b",
+      "release": "media-history-2026-12-24",
+      "id": 932478191
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part003",
+      "size": 100663296,
+      "sha256": "0220600b2178781431e68ea9a2895348b0b559a4239275a1feca87a33f5ebc4b",
+      "release": "media-history-2026-12-24",
+      "id": 932481404
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part004",
+      "size": 100663296,
+      "sha256": "77216daa5ce61c4b786e3cb706bc2737b74cc12b2fefa9af303747ad6beb2d38",
+      "release": "media-history-2026-12-24",
+      "id": 932484003
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part005",
+      "size": 100663296,
+      "sha256": "3c7f489db9b8d5fe52404e0063fcf33797a9320a7916ecd79a9e129cafced66e",
+      "release": "media-history-2026-12-24",
+      "id": 932488057
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan-470.zip.part006",
+      "size": 60850229,
+      "sha256": "863c8d3436bafea90fddbbdd09b2bbd882066e9c3e52527418d894012ed3d764",
+      "release": "media-history-2026-12-24",
+      "id": 932491509
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan470-SplitManifest.json",
+      "size": 147631,
+      "sha256": "2bb6d4e60de1aeacb5ce5cd2d5f139f0ee015ca2fcf7b4d6c73cd99c1a38fb1f",
+      "release": "media-history-2026-12-24",
+      "id": 932473650
+    },
+    {
+      "category": "atlas470",
+      "name": "Restore-Qinglan470.py",
+      "size": 2123,
+      "sha256": "10e76fd9add0c111149c4dd4878688b6be07118514160c9a2e3e85bd2a8ebd54",
+      "release": "media-history-2026-12-24",
+      "id": 932474017
+    },
+    {
+      "category": "atlas470",
+      "name": "Qinglan470-README.md",
+      "size": 585,
+      "sha256": "3dce201acee87d5afff1ba3f6e51f3b3486d3433caa25d7b4ebf1693ab4a3cb2",
+      "release": "media-history-2026-12-24",
+      "id": 932474342
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-001-World25-CanopyF-Traverse.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "cd15105cbccaab2172fb853b1589ab734339cad23c19778e36719bd121fe9401",
+      "release": "media-history-2026-12-24",
+      "id": 932469013
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-001-World25-CanopyF-Traverse.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "3614c72c83bd3c1f6ef110a94b2e6d8a5168c49ad3e80e09783479368237baf0",
+      "release": "media-history-2026-12-24",
+      "id": 932472430
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-001-World25-CanopyF-Traverse.mp4.part-0003-of-0003",
+      "size": 41002532,
+      "sha256": "a2c8a6e19a7f63f8d1c06357ea168e9009debb3d851e289aac391f4c01b8d080",
+      "release": "media-history-2026-12-24",
+      "id": 932476457
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-002-World25-GrovePerf-GroveWalk.mp4",
+      "size": 8862962,
+      "sha256": "045e685906c2849919abf9848356fd1c35b5f7d2b53ed6bbce0e6b9ace4a3103",
+      "release": "media-history-2026-12-24",
+      "id": 932479344
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "605003f9065e0d50c29ab07c6e1fcb4722626d2964f11bbd5e7ea309b3e0e9a7",
+      "release": "media-history-2026-12-24",
+      "id": 932481445
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "f661cf95373df637db63f4cff8220e4db9f295772832acd4a7f3178919785e9d",
+      "release": "media-history-2026-12-24",
+      "id": 932484247
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0003-of-0003",
+      "size": 33745350,
+      "sha256": "003881cc35344867dbe0da65688090ac59c8f5772c7b027c37b40cab8f44fa5b",
+      "release": "media-history-2026-12-24",
+      "id": 932488553
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-004-World25-North-NorthPass.mp4.part-0001-of-0005",
+      "size": 96468992,
+      "sha256": "4694b187d36aaa03f50069443d15154c1e43c1eb036f6acdd2e0848619f3a029",
+      "release": "media-history-2026-12-24",
+      "id": 932490021
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-004-World25-North-NorthPass.mp4.part-0002-of-0005",
+      "size": 96468992,
+      "sha256": "d843520856b5857eb523af98e4c2945f6cf9b3f1b1a4fbcb65afcbeb0297e114",
+      "release": "media-history-2026-12-24",
+      "id": 932493651
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-004-World25-North-NorthPass.mp4.part-0003-of-0005",
+      "size": 96468992,
+      "sha256": "cb1a2592065592214e378c2c37c0e45c0dc3ad1da12c1584271d193131192232",
+      "release": "media-history-2026-12-24",
+      "id": 932496996
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-004-World25-North-NorthPass.mp4.part-0004-of-0005",
+      "size": 96468992,
+      "sha256": "b7a7b75e473724b2858cd7262d61b145e200264e0d61ca35fd2d57d89c837eea",
+      "release": "media-history-2026-12-24",
+      "id": 932499323
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-004-World25-North-NorthPass.mp4.part-0005-of-0005",
+      "size": 50774082,
+      "sha256": "1f1930dfa8662eebb643a68468b059581b9b345086f81308a9891e5b4a49163c",
+      "release": "media-history-2026-12-24",
+      "id": 932502439
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-005-World25-PolishB-Traverse.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "7b3941a5fbd4a0b087ecc9785738552d0d9e46f691f88859c2ecf96ac857c687",
+      "release": "media-history-2026-12-24",
+      "id": 932505175
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-005-World25-PolishB-Traverse.mp4.part-0002-of-0002",
+      "size": 73909084,
+      "sha256": "d2868f191010d48cb93bf044b7ca8972cb8b702304318b56be52fa3fad252e45",
+      "release": "media-history-2026-12-24",
+      "id": 932509188
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0001-of-0006",
+      "size": 96468992,
+      "sha256": "e7438fda023f507afc74e227f50da9d01175c88b2469bd9db1b1dac81c2d7500",
+      "release": "media-history-2026-12-24",
+      "id": 932512738
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0002-of-0006",
+      "size": 96468992,
+      "sha256": "ab6746227d7ae8fede5e1a8e04c8e7e78ea8a13e2477d61c2c7b128c2ee238f3",
+      "release": "media-history-2026-12-24",
+      "id": 932516163
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0003-of-0006",
+      "size": 96468992,
+      "sha256": "cea1ed1b11dcfbe947871645817b65a7b85a42c0dd9774ed9f3b0caa77ca1802",
+      "release": "media-history-2026-12-24",
+      "id": 932520246
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0004-of-0006",
+      "size": 96468992,
+      "sha256": "c597c037dcb5225a425663b2d4ae23e03c3a28fbff073275b024ec24cd47d27a",
+      "release": "media-history-2026-12-24",
+      "id": 932524915
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0005-of-0006",
+      "size": 96468992,
+      "sha256": "a9d045c277ee57a4fb82223ccad1ffeab04643e709859de78cd3bda96912094c",
+      "release": "media-history-2026-12-24",
+      "id": 932528601
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-006-World25-Rim-Walk60.mp4.part-0006-of-0006",
+      "size": 19175968,
+      "sha256": "88974d8438629fc280c9a711845b922e4480e460986e8a372b6a69fe2e8a02fd",
+      "release": "media-history-2026-12-24",
+      "id": 932533146
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-007-World25-TrailI-Reedwater.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "0e915accb2b9c363ec01a32e6928ca2e327a748733c8f839bc276ce7fb1a1ee2",
+      "release": "media-history-2026-12-24",
+      "id": 932534093
+    },
+    {
+      "category": "world25-videos",
+      "name": "map-video-007-World25-TrailI-Reedwater.mp4.part-0002-of-0002",
+      "size": 61290967,
+      "sha256": "5d27a750e46cd02de3a04cbdc64a71e443a76215c80daf5832094d762e3fc056",
+      "release": "media-history-2026-12-24",
+      "id": 932538104
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0001-of-0004",
+      "size": 96468992,
+      "sha256": "ddda1375b4b82b66967cce8fa0ad0e3ef6be49edc5910ed1077b87459023b465",
+      "release": "media-history-2026-12-24",
+      "id": 932546624
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0002-of-0004",
+      "size": 96468992,
+      "sha256": "13bd339bfeb3f48d20a2a2bb28740845cc8d0d52445c3b8eae990f6bf53692f2",
+      "release": "media-history-2026-12-24",
+      "id": 932551732
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0003-of-0004",
+      "size": 96468992,
+      "sha256": "46b2ac3db7e3e189b813a219e801bcfd7ff1f90e56b45df8608c94220059e2e2",
+      "release": "media-history-2026-12-24",
+      "id": 932555555
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0004-of-0004",
+      "size": 32870226,
+      "sha256": "204ab6f12b2f6c60258a3888967f12c32e964862cdfdf553b88628c84ba03c0d",
+      "release": "media-history-2026-12-24",
+      "id": 932559168
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "faacb5a2c338b83d23b82f3890b1fc189c841bc20577491733320097328a820d",
+      "release": "media-history-2026-12-24",
+      "id": 932562421
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "bb68f529d18ad37ad3224f0c584f1dae08f9706124ce13fece7771059a68881c",
+      "release": "media-history-2026-12-24",
+      "id": 932566880
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0003-of-0003",
+      "size": 59664007,
+      "sha256": "57dd70823ee1a97446a75d1334fd6c965e5e9c839c8246614c3f18873b8c38b7",
+      "release": "media-history-2026-12-24",
+      "id": 932570040
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-010-Hamlet-Canopy1080.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "786c6a6ab32343966c62dfd4a7528ce02648bb26ababcec05cf44f94591a2e05",
+      "release": "media-history-2026-12-24",
+      "id": 932573267
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-010-Hamlet-Canopy1080.mp4.part-0002-of-0002",
+      "size": 21876136,
+      "sha256": "8131bf551db24132c0484f3f5259455418d54cd92e3ce8013cbc16c0f2b0f987",
+      "release": "media-history-2026-12-24",
+      "id": 932576502
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-011-Hamlet-ForestWalk.mp4",
+      "size": 35974099,
+      "sha256": "8e919744536092850611fe7112d82e11ac10261377a5a329631f1c6b75580f20",
+      "release": "media-history-2026-12-24",
+      "id": 932577523
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-012-Hamlet-Gust-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "4e498b2417d2235bf8f0310e87185eb5902162cc7d04107bc8fc70bc53ff774d",
+      "release": "media-history-2026-12-24",
+      "id": 932579486
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-012-Hamlet-Gust-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "15d79eaec8254d3c9a687d568d36ec474ab605f84ffde7147b75ce5e7f2e014c",
+      "release": "media-history-2026-12-24",
+      "id": 932582250
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-012-Hamlet-Gust-Walk.mp4.part-0003-of-0003",
+      "size": 62852704,
+      "sha256": "c2ae22aeda685993871de18407bc258f8e87fa0d35467bd2365cffc32c30a961",
+      "release": "media-history-2026-12-24",
+      "id": 932585133
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-013-Hamlet-Joinery-Bell.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "5d15b2ca93fa4770f19f90ca1c9b49458d6dcb1b8116a57d1ed28cf97f3e5c45",
+      "release": "media-history-2026-12-24",
+      "id": 932587038
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-013-Hamlet-Joinery-Bell.mp4.part-0002-of-0002",
+      "size": 19152196,
+      "sha256": "c7fe8e24838ec27e9be9f056ba4f5fa28d8d41093b034a196910454caee23523",
+      "release": "media-history-2026-12-24",
+      "id": 932590588
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0001-of-0004",
+      "size": 96468992,
+      "sha256": "4029a5ce942761cd988ff2ee6210650e6aa9bd604fd5f6d8b4e5c17dd5393dd6",
+      "release": "media-history-2026-12-24",
+      "id": 932591514
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0002-of-0004",
+      "size": 96468992,
+      "sha256": "9baaadc90e0410594290cffcdbf47ad6a020ba8a2ab5a0f77f0d6a51166f3576",
+      "release": "media-history-2026-12-24",
+      "id": 932594595
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0003-of-0004",
+      "size": 96468992,
+      "sha256": "69f182dcf560f08576ec2f8e1fe8ceadb8277bf57175751f300aaf73f9245efd",
+      "release": "media-history-2026-12-24",
+      "id": 932597797
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0004-of-0004",
+      "size": 29189366,
+      "sha256": "393e5e7f9c9965d295582e700e50dab68965c314b6c0f23619a2c855a8acaf39",
+      "release": "media-history-2026-12-24",
+      "id": 932600066
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-015-Hamlet-Suntrail.mp4",
+      "size": 49801583,
+      "sha256": "a950396686bbfed5a27100f287ad3190dde52ae49bb87b375a2745c92e2844a4",
+      "release": "media-history-2026-12-24",
+      "id": 932602609
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-016-Hamlet-Suntrail30.mp4",
+      "size": 69987377,
+      "sha256": "23b22c0babc34cf2bfffcf41be54266ee662f77c2c859c8bd51c1c8de733ec1a",
+      "release": "media-history-2026-12-24",
+      "id": 932603941
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-017-Hamlet-Sward-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "3235473435be981ab25e2034b09b173102aa8eeb6852ab544fe43f7817f80d59",
+      "release": "media-history-2026-12-24",
+      "id": 932606558
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-017-Hamlet-Sward-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "3c1bec0e233fb4a0aa10e66aa22b6177d94ddc60c4052f3436544e6aed425fb4",
+      "release": "media-history-2026-12-24",
+      "id": 932609120
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-017-Hamlet-Sward-Walk.mp4.part-0003-of-0003",
+      "size": 9263609,
+      "sha256": "b014ad269cff96c971b6887d896b489187e281b9ffa824719726a09d5d40ce9a",
+      "release": "media-history-2026-12-24",
+      "id": 932611285
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-018-Hamlet-Tour1425-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "8a136a5908da40b8ef2d27e9b5049ebcfe5568a7055185ed5569890ad0a5ee6e",
+      "release": "media-history-2026-12-24",
+      "id": 932612938
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-018-Hamlet-Tour1425-Walk.mp4.part-0002-of-0002",
+      "size": 22032357,
+      "sha256": "c5a3cb0380cee5e69bb9cebb411d8390f90a3281a29158060480f827328d42a7",
+      "release": "media-history-2026-12-24",
+      "id": 932615634
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-019-Hamlet-Tour1528-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "7a0033cc5987f479299690d9641eca37c80eb6a195c5ad630926f2ef43e815c9",
+      "release": "media-history-2026-12-24",
+      "id": 932617480
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-019-Hamlet-Tour1528-Walk.mp4.part-0002-of-0002",
+      "size": 26479599,
+      "sha256": "1ac421e607dba839d2cb0038953803b3da69a23d92f3da03d464e62be2f00219",
+      "release": "media-history-2026-12-24",
+      "id": 932620481
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-020-Hamlet-Tour1625-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "9f6216647eb310fde2caf13823e35708baef850fa19477a866bdec950022f5d4",
+      "release": "media-history-2026-12-24",
+      "id": 932622307
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-020-Hamlet-Tour1625-Walk.mp4.part-0002-of-0002",
+      "size": 29807970,
+      "sha256": "e6cf5fd29b5de317aca798b11e7e6aa7186dda7c3ea5228344b41e19e74d6811",
+      "release": "media-history-2026-12-24",
+      "id": 932625926
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-021-Hamlet-Tour1735-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "12416e836ad40a66c8b1346f9bda6e1421994d6aa7128680ae7428b55447b8dd",
+      "release": "media-history-2026-12-24",
+      "id": 932482969
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-021-Hamlet-Tour1735-Walk.mp4.part-0002-of-0002",
+      "size": 71357165,
+      "sha256": "12e9695742706cd09386f3790b82ea9b095c07231acdbaecc54ce8564f3f753a",
+      "release": "media-history-2026-12-24",
+      "id": 932486212
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-022-Hamlet-Tour1827-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "bf93434f77ace9cbff9265fd94418a7c9fec1318eeceff4e8da9f67971d15487",
+      "release": "media-history-2026-12-24",
+      "id": 932490924
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-022-Hamlet-Tour1827-Walk.mp4.part-0002-of-0002",
+      "size": 55544262,
+      "sha256": "239d5623685f6c6135d8d9feb9fc834869ab29ee091b49d113a4a8459e4f0aeb",
+      "release": "media-history-2026-12-24",
+      "id": 932495492
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-023-Hamlet-Tour19-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "3c97fdd046fc4895ea10a0d3c9d6b0b8fb35c9edbaaac570cb5e8fb36eeb6049",
+      "release": "media-history-2026-12-24",
+      "id": 932498168
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-023-Hamlet-Tour19-Walk.mp4.part-0002-of-0002",
+      "size": 87349284,
+      "sha256": "61235714a9c4fce9c00224ac4a5b8282cdcdf7e0b4e6db447c72cd568ee8c7e5",
+      "release": "media-history-2026-12-24",
+      "id": 932501581
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-024-Hamlet-Tour20-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "6ccfb2b12c7d62c290bddf426f68951e47ce7912c75a96ac6f5301ad85483122",
+      "release": "media-history-2026-12-24",
+      "id": 932506386
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-024-Hamlet-Tour20-Walk.mp4.part-0002-of-0002",
+      "size": 18974616,
+      "sha256": "c2b4107f812611330065e410301088a6ab57f8558c12bb671066b0666cf23d7a",
+      "release": "media-history-2026-12-24",
+      "id": 932509772
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-025-Hamlet-Tour21-Walk.mp4",
+      "size": 57598378,
+      "sha256": "ae9f9bf62286b67f52c42faf61ca9b997a642b6ade8162fa518d7bd06551c03f",
+      "release": "media-history-2026-12-24",
+      "id": 932511281
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-026-Hamlet-Tour22-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "927414ae051edc6e6981da1c45aa12557e85a78f9804b66532d5de998e9123c4",
+      "release": "media-history-2026-12-24",
+      "id": 932514399
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-026-Hamlet-Tour22-Walk.mp4.part-0002-of-0002",
+      "size": 91138584,
+      "sha256": "4587b789496d48d72631f1b592c39c4d4b6270378ab04d7e006a2cc5af4b2425",
+      "release": "media-history-2026-12-24",
+      "id": 932517935
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-027-Hamlet-Tour23-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "8095a6a79db46507c7ee12b651ea744c54520c76f5d82a185c05c50c655962dc",
+      "release": "media-history-2026-12-24",
+      "id": 932522373
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-027-Hamlet-Tour23-Walk.mp4.part-0002-of-0002",
+      "size": 90948842,
+      "sha256": "71fb123c428e531799850a0b7bbeea8afeffc19515c666d6f75e33285de6a232",
+      "release": "media-history-2026-12-24",
+      "id": 932527217
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-028-Hamlet-Tour24-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "ba2c9584219151ff86d9a2ad2543967263f87bd942f735da2468062a8c07501f",
+      "release": "media-history-2026-12-24",
+      "id": 932530892
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-028-Hamlet-Tour24-Walk.mp4.part-0002-of-0002",
+      "size": 83988454,
+      "sha256": "7fad3419aef0d3ad95ec06cfa19c24fd8af63610430e1ac5085c5280134aeefb",
+      "release": "media-history-2026-12-24",
+      "id": 932534480
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-029-Hamlet-Tour25-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "c51ed29ec26f172e6d02b0e900670b154b46c6e32b07f3a5850532ee9b677986",
+      "release": "media-history-2026-12-24",
+      "id": 932538378
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-029-Hamlet-Tour25-Walk.mp4.part-0002-of-0002",
+      "size": 91444090,
+      "sha256": "b1579145fb9aeb93be4fd302058267e36a31e1aa0807ff9d1d9c36e2f9df5c2c",
+      "release": "media-history-2026-12-24",
+      "id": 932542192
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-030-Hamlet-Tour26-Walk.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "3be1bc9bb04b6ce26d0aed5cb3900cfa30d52bb2c3fd9ae749e68282ec55abf5",
+      "release": "media-history-2026-12-24",
+      "id": 932544337
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-030-Hamlet-Tour26-Walk.mp4.part-0002-of-0002",
+      "size": 91348351,
+      "sha256": "2b6c0c3a4d58cb164602bd3c85eabf9816f64ad406d6434db202cace628736d8",
+      "release": "media-history-2026-12-24",
+      "id": 932548577
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-031-Hamlet-TwinCities-Streets.mp4.part-0001-of-0002",
+      "size": 96468992,
+      "sha256": "b681e619c5bcf00a3112376274ef975dc0fee73f5a45567ca208f3f73bca9dfb",
+      "release": "media-history-2026-12-24",
+      "id": 932552424
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-031-Hamlet-TwinCities-Streets.mp4.part-0002-of-0002",
+      "size": 6557856,
+      "sha256": "dcd4d60b28fe15c7ddbf3b5eaab12cd73e0ec0895ef71dc28245ae346aa8c129",
+      "release": "media-history-2026-12-24",
+      "id": 932556824
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "3ed791a729d811b7a8eddd37ddd31ceddbbda45b82ae4c66ca9a5820b5b16064",
+      "release": "media-history-2026-12-24",
+      "id": 932558162
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "c6069a9f7c18408bf3a3fb8577feb85daf9d77cd0010e9ad95c7695f20226771",
+      "release": "media-history-2026-12-24",
+      "id": 932563300
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0003-of-0003",
+      "size": 86211243,
+      "sha256": "5300f0081a4f7c668fe33f7d74bd0d253ac434d4c666ed4e5ef321336d58e6fa",
+      "release": "media-history-2026-12-24",
+      "id": 932566937
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "be5d7269acb1574a44f026fea97b8a9ba144674a98a6352d5f2c6d62c3ff4b0d",
+      "release": "media-history-2026-12-24",
+      "id": 932569869
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "d8f43e728250587cee62f6e590affde54582d13287592c7a9549afaa2d9081b7",
+      "release": "media-history-2026-12-24",
+      "id": 932572808
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0003-of-0003",
+      "size": 27622567,
+      "sha256": "f25ad5588d5b1b96c8af716f3a51d0622167412333155e3af412b63468b9e01f",
+      "release": "media-history-2026-12-24",
+      "id": 932575810
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "5deb8521eafe781628094ed1f16e1fa6fe5e54859dfc0913bd2a9cd80eb0ebad",
+      "release": "media-history-2026-12-24",
+      "id": 932576883
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "14f05b0e85340d2af5cf6476fcb52de1894b9597654ea0118d44c47b5ca0a636",
+      "release": "media-history-2026-12-24",
+      "id": 932580017
+    },
+    {
+      "category": "hamlet-videos",
+      "name": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0003-of-0003",
+      "size": 75615700,
+      "sha256": "e9c21233f1dd4cba49d28f8e14ec36c3b03d7294e601614efe7c4396c80c4165",
+      "release": "media-history-2026-12-24",
+      "id": 932583092
+    },
+    {
+      "category": "map-before-after",
+      "name": "map-history-hamlet-before-after-01.zip.part-0001-of-0003",
+      "size": 96468992,
+      "sha256": "fa897a3be94754eb5e0627d16e7c59ab5c0d6dc9b9768af8e55d9849a9309e9b",
+      "release": "media-history-2026-12-24",
+      "id": 932485363
+    },
+    {
+      "category": "map-before-after",
+      "name": "map-history-hamlet-before-after-01.zip.part-0002-of-0003",
+      "size": 96468992,
+      "sha256": "c61ca17779754509fb929ce6c2ed18d470f638c92d2d0cbfee4450d4bd8c0803",
+      "release": "media-history-2026-12-24",
+      "id": 932489514
+    },
+    {
+      "category": "map-before-after",
+      "name": "map-history-hamlet-before-after-01.zip.part-0003-of-0003",
+      "size": 46955274,
+      "sha256": "c3f6cf0a101c91e2be4833f2f70d759903d1d05fa44690e7d2db0033c34ea046",
+      "release": "media-history-2026-12-24",
+      "id": 932493647
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0001-of-0008",
+      "size": 96468992,
+      "sha256": "0a5fa906ea0aa4f2e5e55203eafda8660f3414802268db48a89a209385e720fb",
+      "release": "media-history-2026-12-24",
+      "id": 932495371
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0002-of-0008",
+      "size": 96468992,
+      "sha256": "8be1591e2d0b3b17bdcd1114ac297e236ceeac6c13d68ecfcbd30d1806408ad1",
+      "release": "media-history-2026-12-24",
+      "id": 932497889
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0003-of-0008",
+      "size": 96468992,
+      "sha256": "a202079f0f869049f2bc122e780798912ca36e4d9a132fc0fdc38aaf15f806b4",
+      "release": "media-history-2026-12-24",
+      "id": 932501302
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0004-of-0008",
+      "size": 96468992,
+      "sha256": "738b49bc35d0a98385d70141e257d421262cabe56cc129741ffc1c81e624d3b2",
+      "release": "media-history-2026-12-24",
+      "id": 932505411
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0005-of-0008",
+      "size": 96468992,
+      "sha256": "07e5ae5b49e77228fb600bbb76b3982cfe5902847ff21648c31d35595573026a",
+      "release": "media-history-2026-12-24",
+      "id": 932508806
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0006-of-0008",
+      "size": 96468992,
+      "sha256": "cf1319bb97f7bb208ae57b68e0f95273fb39f7a74db8de43445cba8b8d14050e",
+      "release": "media-history-2026-12-24",
+      "id": 932513077
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0007-of-0008",
+      "size": 96468992,
+      "sha256": "2626fdd6f36b05276f63a0e5aeaf48c2a32db9a70dae168f0b46b5ab8d3e82ff",
+      "release": "media-history-2026-12-24",
+      "id": 932516424
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-canopye-01.zip.part-0008-of-0008",
+      "size": 11365506,
+      "sha256": "f57cb71ea5424de5d7925cb6516b6ef8e3251b164bf9bd4fcfd93c40cfda285b",
+      "release": "media-history-2026-12-24",
+      "id": 932520463
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-polish-01.zip.part-0001-of-0005",
+      "size": 96468992,
+      "sha256": "387f35bee3eecc20f8d84ef7c8c19cb63b59e8be1e13318affe127f17d342ceb",
+      "release": "media-history-2026-12-24",
+      "id": 932521495
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-polish-01.zip.part-0002-of-0005",
+      "size": 96468992,
+      "sha256": "e02ee25e623170bc9791d3ce0759f176b39be920ff81da86cecc441392ce7339",
+      "release": "media-history-2026-12-24",
+      "id": 932526427
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-polish-01.zip.part-0003-of-0005",
+      "size": 96468992,
+      "sha256": "e9b858bfbacf1fa13fe34d50e33573a1c6e1650d8d61270435c4e29901dadbb2",
+      "release": "media-history-2026-12-24",
+      "id": 932530295
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-polish-01.zip.part-0004-of-0005",
+      "size": 96468992,
+      "sha256": "857bb1759e3aadbff6425539feb33b21a096f415c563f0eacdcd0a02e28c3b74",
+      "release": "media-history-2026-12-24",
+      "id": 932534404
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-polish-01.zip.part-0005-of-0005",
+      "size": 30017204,
+      "sha256": "4b50b275d64afe4b142131ac598567b443ba79416c6bd859ba159660c92a510c",
+      "release": "media-history-2026-12-24",
+      "id": 932538780
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0001-of-0007",
+      "size": 96468992,
+      "sha256": "f88e95e9668a29ed3bc5306e223f11ca819466662154cfc4894ad805fcc4cd33",
+      "release": "media-history-2026-12-24",
+      "id": 932540824
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0002-of-0007",
+      "size": 96468992,
+      "sha256": "a0f8d60a37f72cbac910952c2a2c06fca71849d0cf2a62c873766764b6080363",
+      "release": "media-history-2026-12-24",
+      "id": 932543531
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0003-of-0007",
+      "size": 96468992,
+      "sha256": "b7fca0576b90aa11fdfb799e5bed0fae66a7ce3d92f9a73bf0d8233fba60faae",
+      "release": "media-history-2026-12-24",
+      "id": 932546747
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0004-of-0007",
+      "size": 96468992,
+      "sha256": "404fa521e3ccdcec745a672713ccdfaf0db303220c3d528f0405200571dd5df2",
+      "release": "media-history-2026-12-24",
+      "id": 932550913
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0005-of-0007",
+      "size": 96468992,
+      "sha256": "ef038d01fdd522a0e1bc2e51a437af17dcaa8df911173106f5a6d5cf7bcc799c",
+      "release": "media-history-2026-12-24",
+      "id": 932554852
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0006-of-0007",
+      "size": 96468992,
+      "sha256": "6135010c699a2c56c3f4aba10bf9f9d09ed483cd87139b2d29e12d5bddb8dd66",
+      "release": "media-history-2026-12-24",
+      "id": 932558511
+    },
+    {
+      "category": "map-frame-sequences",
+      "name": "map-history-unrendered-trailh-01.zip.part-0007-of-0007",
+      "size": 55313592,
+      "sha256": "5dffc178e3c3197bacf56f800f6118a0f93998253b745bb3399455024bc4283d",
+      "release": "media-history-2026-12-24",
+      "id": 932562429
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-001.zip",
+      "size": 92834141,
+      "sha256": "f693aa55378fd1764aecba8df6e497e49ec3f976938d0c55b68b5640619aa8ba",
+      "release": "media-history-2026-12-24",
+      "id": 932501785
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-002.zip",
+      "size": 94295940,
+      "sha256": "da80cbabffc64e8e872226a93dad4a129634f76eb6160b96cfe8820eed7cec66",
+      "release": "media-history-2026-12-24",
+      "id": 932507302
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-003.zip",
+      "size": 94219978,
+      "sha256": "cd23efd7dc8574373bcc4bd6fb77f359ceef7385c48092c1c93f82dfaf01449d",
+      "release": "media-history-2026-12-24",
+      "id": 932510944
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-004.zip",
+      "size": 92875638,
+      "sha256": "ebbe87c90081edd6175491aea7a8bfb3ec65df5a43b0fb16ceaa6b603eaf5323",
+      "release": "media-history-2026-12-24",
+      "id": 932515551
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-005.zip",
+      "size": 91731523,
+      "sha256": "6f5f288bc32e0986ec166d7c7cdf7b0ad6b2802f08c26893d708e4506cf4d18f",
+      "release": "media-history-2026-12-24",
+      "id": 932520272
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-006.zip",
+      "size": 92876558,
+      "sha256": "50c92d15f12ae4d6c8c9a80ce37fda40c0cdaf59c22bbff451c787680f2d2ad9",
+      "release": "media-history-2026-12-24",
+      "id": 932524215
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-007.zip",
+      "size": 93237357,
+      "sha256": "351137abed95556b848ca06682d84305498d455d0186347facdc8678bd11ebaf",
+      "release": "media-history-2026-12-24",
+      "id": 932527927
+    },
+    {
+      "category": "map-stills-world25",
+      "name": "map-stills-world25-008.zip",
+      "size": 74370878,
+      "sha256": "120afa92299bc87c471d5d0c3c9fc6040ccce42d989700a859598867325170f5",
+      "release": "media-history-2026-12-24",
+      "id": 932531681
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-001.zip",
+      "size": 94385493,
+      "sha256": "e076c41f43270a2d0bfa0012c23716a5b635ceda59816673cca10f7d8842c18d",
+      "release": "media-history-2026-12-24",
+      "id": 932534515
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-002.zip",
+      "size": 91867636,
+      "sha256": "1b17aa060f00f1721ee69b83a7841e3a75f62d417de4c6ba2e0a83332a631d7a",
+      "release": "media-history-2026-12-24",
+      "id": 932538721
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-003.zip",
+      "size": 94117356,
+      "sha256": "a7bb44c2091bd13a11fd6efb94305d1af5198e6bb4c6f42ecc4f7f61952211d1",
+      "release": "media-history-2026-12-24",
+      "id": 932543159
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-004.zip",
+      "size": 94092812,
+      "sha256": "5eff7ac338d4545d09a7bf01172f685eb1ca3beede583ada29fa266b7272c623",
+      "release": "media-history-2026-12-24",
+      "id": 932546525
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-005.zip",
+      "size": 93312021,
+      "sha256": "9727c2f785e8a85b15be034a1bddeeb8403486ba06cb80ee271c9ef7a5413da5",
+      "release": "media-history-2026-12-24",
+      "id": 932550546
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-006.zip",
+      "size": 92944575,
+      "sha256": "a2356b176829e0098556ce91ae1b098cd0bdfa5d2a7353a516b3e546e8423c8d",
+      "release": "media-history-2026-12-24",
+      "id": 932553562
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-007.zip",
+      "size": 91735324,
+      "sha256": "bb19bdbf314103e1bd5cb4d05b881ba4f5add4b4bb32ce51daee8fa834e07b36",
+      "release": "media-history-2026-12-24",
+      "id": 932557204
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-008.zip",
+      "size": 93734402,
+      "sha256": "a9cb25f76679f23c7dc98fc0b18c8d613d4624e2fde8bb90d37a72b744b2181e",
+      "release": "media-history-2026-12-24",
+      "id": 932561187
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-009.zip",
+      "size": 93435778,
+      "sha256": "cd6025288bb750698db479c7dcd61cce4170839baea107ef245d0ea57a16ee73",
+      "release": "media-history-2026-12-24",
+      "id": 932563872
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-010.zip",
+      "size": 92761558,
+      "sha256": "5876350381b2f34ea05993fccd3fc4e2fdba466e7be8d80c7f28870c56a80110",
+      "release": "media-history-2026-12-24",
+      "id": 932566608
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-011.zip",
+      "size": 93832462,
+      "sha256": "7f3df74abfcf66880546f27a7961cc2374108a99b5ba34f96406c9c56d3d2af9",
+      "release": "media-history-2026-12-24",
+      "id": 932570547
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-012.zip",
+      "size": 93015368,
+      "sha256": "22bcf02597cf3fe52622299e04b51afdb88547584c1c3d328570937b84223755",
+      "release": "media-history-2026-12-24",
+      "id": 932573559
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-013.zip",
+      "size": 93908567,
+      "sha256": "ac095fc106e316f06428fa0f67a5a57f3c2abd02a5147f59b3a46dd11bb67e97",
+      "release": "media-history-2026-12-24",
+      "id": 932577159
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-014.zip",
+      "size": 93033195,
+      "sha256": "e52ddd36798b21e7ccc694cb1baee9d787e142066eb92c1112bf4066920d56f8",
+      "release": "media-history-2026-12-24",
+      "id": 932581063
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-015.zip",
+      "size": 93457595,
+      "sha256": "1e82bdc9e4e2d392b27f7eb01bd56af791c17a0a054ca1147a1e621dfe1af60e",
+      "release": "media-history-2026-12-24",
+      "id": 932584118
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-016.zip",
+      "size": 94325153,
+      "sha256": "cb75da2e128dd2200dafdaf7bd16e74ae04be64c6999733c26e95a4b930b8a9f",
+      "release": "media-history-2026-12-24",
+      "id": 932587710
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-017.zip",
+      "size": 92985231,
+      "sha256": "64499d6498ffd980686a2ad55afad9ba455a0c4eaff0b61015ec0a1032151b78",
+      "release": "media-history-2026-12-24",
+      "id": 932590977
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-018.zip",
+      "size": 91153049,
+      "sha256": "586fad8355ff9718308d8779538e960b5d7a9b267e6f1d4f6bf03a7b23b15a19",
+      "release": "media-history-2026-12-24",
+      "id": 932593464
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-019.zip",
+      "size": 92232148,
+      "sha256": "60d6614900f4283db3a2be266e3a43795c59a1e5d01b588ecf1d64913d634497",
+      "release": "media-history-2026-12-24",
+      "id": 932595304
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-020.zip",
+      "size": 91470405,
+      "sha256": "4f168d79b94c15dbcdd5185e0b845cdad693a4168fae0245d242f9ddf7d31d79",
+      "release": "media-history-2026-12-24",
+      "id": 932598676
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-021.zip",
+      "size": 93979465,
+      "sha256": "13218fc7ee09aab0e96a76c513f9e8b62d6ad3ef6cdd66b9439449d7c942b685",
+      "release": "media-history-2026-12-24",
+      "id": 932600796
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-022.zip",
+      "size": 93353586,
+      "sha256": "d1dccee6c452cf2bf7ca5061acc8deb506f3d731cbd303dfd8ba8c21ce4eb26b",
+      "release": "media-history-2026-12-24",
+      "id": 932603045
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-023.zip",
+      "size": 94148077,
+      "sha256": "ea3a33336cba56ebc8493ff041abeab35101c52cf88c1148ede11d98f075e176",
+      "release": "media-history-2026-12-24",
+      "id": 932605155
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-024.zip",
+      "size": 93788738,
+      "sha256": "831f7d12a8d00d7061da64d0268fe7e0b7ff17e2df1c834ad32026ce91158000",
+      "release": "media-history-2026-12-24",
+      "id": 932607763
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-025.zip",
+      "size": 93212969,
+      "sha256": "ddc22019d667162ba5e5a55200c61676f5c1dfdca38351a050e5709cf4377f24",
+      "release": "media-history-2026-12-24",
+      "id": 932609617
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-026.zip",
+      "size": 91822229,
+      "sha256": "51c05b276cdb02ca544224f8b3b4ca30cb3e8940874aadfb8a807d9e6721bf24",
+      "release": "media-history-2026-12-24",
+      "id": 932611884
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-027.zip",
+      "size": 94115040,
+      "sha256": "bff9fadcbd5259ec57eb11269aca8ce4eeffeb773cbf319150a49ac5f478db52",
+      "release": "media-history-2026-12-24",
+      "id": 932614796
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-028.zip",
+      "size": 92772675,
+      "sha256": "b49d5beb37c5b6cfec19d335c7a0fda2a7311c6eee143170598e47077061e4e2",
+      "release": "media-history-2026-12-24",
+      "id": 932617724
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-029.zip",
+      "size": 93984296,
+      "sha256": "96739c708edd955f5bb4bbd8d0bca08b0468cd13ff7dd3f1230aeb53cad587c6",
+      "release": "media-history-2026-12-24",
+      "id": 932620205
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-030.zip",
+      "size": 92907366,
+      "sha256": "093d8b57bcccd9cc23081e6acbd61d2b09b39e6c86ad184ec29d052ad65b51cd",
+      "release": "media-history-2026-12-24",
+      "id": 932622208
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-031.zip",
+      "size": 92992932,
+      "sha256": "0dfb076ff791dffeae27191704892821799b6d0927900300ed4bda057ef73d6e",
+      "release": "media-history-2026-12-24",
+      "id": 932625580
+    },
+    {
+      "category": "map-stills-hamlet",
+      "name": "map-stills-hamlet-032.zip",
+      "size": 34962709,
+      "sha256": "d1bbe8e7da4c50e320f2ecced383b77c5acbb4016cfe4cebdbc9bc76b2c9a7f2",
+      "release": "media-history-2026-12-24",
+      "id": 932628280
+    },
+    {
+      "category": "map-stills-early-map",
+      "name": "map-stills-early-map-001.zip",
+      "size": 38566196,
+      "sha256": "d04b7c2b794490dbbd094b751131596f0b8716229eacb2602a33b7037cadc86b",
+      "release": "media-history-2026-12-24",
+      "id": 932629319
+    },
+    {
+      "category": "visual-test-excerpts",
+      "name": "historical-visuals-and-test-excerpts.zip",
+      "size": 27546121,
+      "sha256": "83a5a61a37da8d2a29d6956ec43063f436f96562ba3a96d8bf84a36752a612fc",
+      "release": "media-history-2026-12-24",
+      "id": 932455627
+    },
+    {
+      "category": "historical-geometry",
+      "name": "Historical-Geometry-and-Code-v2.zip",
+      "size": 19329380,
+      "sha256": "3454a87c3fdc80803453594ab337735a340a43f21ac0d5deee261a4e0635aae5",
+      "release": "media-history-2026-12-24",
+      "id": 932464985
+    },
+    {
+      "category": "redacted-map-visuals",
+      "name": "Historical-Map-Visuals-Redacted.zip",
+      "size": 24741643,
+      "sha256": "6bb4923b6004c9e70cd287f88d5889c82a1a17f5d6bd409ce73671167786ba65",
+      "release": "media-history-2026-12-24",
+      "id": 932510779
+    },
+    {
+      "category": "media-manifests",
+      "name": "Fetch-ProjectArchives.py",
+      "size": 5252,
+      "sha256": "dcba50da0ccfb1eaa2c84ce90bfb83b861946f73aab9a16cf762f088e5fcc12d",
+      "release": "media-history-2026-12-24",
+      "id": 932499220
+    },
+    {
+      "category": "media-manifests",
+      "name": "MapArchivePartsManifest.json",
+      "size": 7580,
+      "sha256": "bbed0d68a18ee100642b3d767d60d6f030a2b5193f8bdd28fe14e82d1161a03f",
+      "release": "media-history-2026-12-24",
+      "id": 932499547
+    },
+    {
+      "category": "media-manifests",
+      "name": "MapMedia-README.md",
+      "size": 991,
+      "sha256": "aa66038d729cdf9b281485f82b2297afb3ddab2c958c2223359d297919ee03c0",
+      "release": "media-history-2026-12-24",
+      "id": 932500020
+    },
+    {
+      "category": "media-manifests",
+      "name": "MapVideoPartsManifest.json",
+      "size": 33816,
+      "sha256": "b4d5b0a324215f5ac3075635c97d1fd08f4f07f19279ec9b90cc6503e9e262bb",
+      "release": "media-history-2026-12-24",
+      "id": 932500282
+    },
+    {
+      "category": "media-manifests",
+      "name": "Restore-HistoricalGeometry.py",
+      "size": 2277,
+      "sha256": "66b889860d4068aac241ccc844a9ad9d955fe1ec6cca40793805f209efdfcfd1",
+      "release": "media-history-2026-12-24",
+      "id": 932500602
+    },
+    {
+      "category": "media-manifests",
+      "name": "Restore-MapMedia.py",
+      "size": 3831,
+      "sha256": "e26c65ac4dc1245b49ee5965b62339b1b8339f7c17d566e109555078468f0d69",
+      "release": "media-history-2026-12-24",
+      "id": 932500867
+    },
+    {
+      "category": "media-manifests",
+      "name": "Restore-MapStills.py",
+      "size": 3279,
+      "sha256": "77b1a9102ca72e134c5d020b55f01a761c2f7e0206ce743d679daf88f65a41c3",
+      "release": "media-history-2026-12-24",
+      "id": 932512148
+    },
+    {
+      "category": "media-manifests",
+      "name": "MapMediaCatalog.json",
+      "size": 2583910,
+      "sha256": "a5276c8397ca67c4e4785db3a8040dfaa45f770921439326ae8b11eec24140b4",
+      "release": "media-history-2026-12-24",
+      "id": 932631218
+    },
+    {
+      "category": "media-manifests",
+      "name": "MapStillsManifest.json",
+      "size": 473950,
+      "sha256": "d4e38a590f05c783012c191737cf2fbda3205d879d03b85ac63f27330ad42add",
+      "release": "media-history-2026-12-24",
+      "id": 932631680
+    },
+    {
+      "category": "media-manifests",
+      "name": "Metadata-Redacted-Manifest.json",
+      "size": 13262,
+      "sha256": "aec27c06a790e4019eafcbecd9f0eaed924cb4ecf2d24d92cdb0e53af8808f06",
+      "release": "media-history-2026-12-24",
+      "id": 932632164
+    },
+    {
+      "category": "media-manifests",
+      "name": "Media-History-README.md",
+      "size": 11209,
+      "sha256": "f8269909ddff9298495565b032ab449ae7212e33d5ae2986f90bfc1392aa7b67",
+      "release": "media-history-2026-12-24",
+      "id": 932631905
+    }
+  ],
+  "media_release": "media-history-2026-12-24",
+  "note": "All listed assets state=uploaded and verified GitHub SHA256 vs local reviewed manifest. The download catalogue itself is omitted to avoid recursive self-hash."
+}

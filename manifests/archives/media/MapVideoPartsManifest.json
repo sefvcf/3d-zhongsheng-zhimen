@@ -1,0 +1,876 @@
+{
+  "format": 1,
+  "max_part_bytes": 96468992,
+  "repo": "sefvcf/3d-zhongsheng-zhimen",
+  "release_id": 495644478,
+  "tag": "media-history-2026-12-24",
+  "sources": [
+    {
+      "path": "outputs/World25/CanopyF/Traverse.mp4",
+      "bytes": 233940516,
+      "sha256": "fd58d55b0eeeb9ad15eb4e5c675b111b5560d1d51c6bc5b51916fdb8216404a2",
+      "category": "map-history-video",
+      "duration_seconds": 30.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-001-World25-CanopyF-Traverse.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "cd15105cbccaab2172fb853b1589ab734339cad23c19778e36719bd121fe9401"
+        },
+        {
+          "asset": "map-video-001-World25-CanopyF-Traverse.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "3614c72c83bd3c1f6ef110a94b2e6d8a5168c49ad3e80e09783479368237baf0"
+        },
+        {
+          "asset": "map-video-001-World25-CanopyF-Traverse.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 41002532,
+          "sha256": "a2c8a6e19a7f63f8d1c06357ea168e9009debb3d851e289aac391f4c01b8d080"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/GrovePerf/GroveWalk.mp4",
+      "bytes": 8862962,
+      "sha256": "045e685906c2849919abf9848356fd1c35b5f7d2b53ed6bbce0e6b9ace4a3103",
+      "category": "map-history-video",
+      "duration_seconds": 48.23,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-002-World25-GrovePerf-GroveWalk.mp4",
+          "offset": 0,
+          "bytes": 8862962,
+          "sha256": "045e685906c2849919abf9848356fd1c35b5f7d2b53ed6bbce0e6b9ace4a3103"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/MillC/CrossingAndMill.mp4",
+      "bytes": 226683334,
+      "sha256": "1784b0b1cc22f400e39d96622a513ec64beafafe597a73f4965a59cda214b2ca",
+      "category": "map-history-video",
+      "duration_seconds": 48.23,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "605003f9065e0d50c29ab07c6e1fcb4722626d2964f11bbd5e7ea309b3e0e9a7"
+        },
+        {
+          "asset": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "f661cf95373df637db63f4cff8220e4db9f295772832acd4a7f3178919785e9d"
+        },
+        {
+          "asset": "map-video-003-World25-MillC-CrossingAndMill.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 33745350,
+          "sha256": "003881cc35344867dbe0da65688090ac59c8f5772c7b027c37b40cab8f44fa5b"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/North/NorthPass.mp4",
+      "bytes": 436650050,
+      "sha256": "513b40b698ea36f097ea7341c975f9feeebc27d851f63220bddf5ccf6747c395",
+      "category": "map-history-video",
+      "duration_seconds": 62.95,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-004-World25-North-NorthPass.mp4.part-0001-of-0005",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "4694b187d36aaa03f50069443d15154c1e43c1eb036f6acdd2e0848619f3a029"
+        },
+        {
+          "asset": "map-video-004-World25-North-NorthPass.mp4.part-0002-of-0005",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "d843520856b5857eb523af98e4c2945f6cf9b3f1b1a4fbcb65afcbeb0297e114"
+        },
+        {
+          "asset": "map-video-004-World25-North-NorthPass.mp4.part-0003-of-0005",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "cb1a2592065592214e378c2c37c0e45c0dc3ad1da12c1584271d193131192232"
+        },
+        {
+          "asset": "map-video-004-World25-North-NorthPass.mp4.part-0004-of-0005",
+          "offset": 289406976,
+          "bytes": 96468992,
+          "sha256": "b7a7b75e473724b2858cd7262d61b145e200264e0d61ca35fd2d57d89c837eea"
+        },
+        {
+          "asset": "map-video-004-World25-North-NorthPass.mp4.part-0005-of-0005",
+          "offset": 385875968,
+          "bytes": 50774082,
+          "sha256": "1f1930dfa8662eebb643a68468b059581b9b345086f81308a9891e5b4a49163c"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/PolishB/Traverse.mp4",
+      "bytes": 170378076,
+      "sha256": "55d3fb9d3701c2cb4eefd25cc43f96fd9105548ac3c7d90919a18a8df80ef9ff",
+      "category": "map-history-video",
+      "duration_seconds": 24.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-005-World25-PolishB-Traverse.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "7b3941a5fbd4a0b087ecc9785738552d0d9e46f691f88859c2ecf96ac857c687"
+        },
+        {
+          "asset": "map-video-005-World25-PolishB-Traverse.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 73909084,
+          "sha256": "d2868f191010d48cb93bf044b7ca8972cb8b702304318b56be52fa3fad252e45"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/Rim/Walk60.mp4",
+      "bytes": 501520928,
+      "sha256": "c369b9ce3a8d081444ce3b6e2ba3f565a07fbfef10340886f3bc25eafa03b4aa",
+      "category": "map-history-video",
+      "duration_seconds": 50.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0001-of-0006",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "e7438fda023f507afc74e227f50da9d01175c88b2469bd9db1b1dac81c2d7500"
+        },
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0002-of-0006",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "ab6746227d7ae8fede5e1a8e04c8e7e78ea8a13e2477d61c2c7b128c2ee238f3"
+        },
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0003-of-0006",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "cea1ed1b11dcfbe947871645817b65a7b85a42c0dd9774ed9f3b0caa77ca1802"
+        },
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0004-of-0006",
+          "offset": 289406976,
+          "bytes": 96468992,
+          "sha256": "c597c037dcb5225a425663b2d4ae23e03c3a28fbff073275b024ec24cd47d27a"
+        },
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0005-of-0006",
+          "offset": 385875968,
+          "bytes": 96468992,
+          "sha256": "a9d045c277ee57a4fb82223ccad1ffeab04643e709859de78cd3bda96912094c"
+        },
+        {
+          "asset": "map-video-006-World25-Rim-Walk60.mp4.part-0006-of-0006",
+          "offset": 482344960,
+          "bytes": 19175968,
+          "sha256": "88974d8438629fc280c9a711845b922e4480e460986e8a372b6a69fe2e8a02fd"
+        }
+      ]
+    },
+    {
+      "path": "outputs/World25/TrailI/Reedwater.mp4",
+      "bytes": 157759959,
+      "sha256": "1847757045cbdc3dc1b9b0e85eeca0e470846ea38afc9f58f3da5907652c06d7",
+      "category": "map-history-video",
+      "duration_seconds": 26.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-007-World25-TrailI-Reedwater.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "0e915accb2b9c363ec01a32e6928ca2e327a748733c8f839bc276ce7fb1a1ee2"
+        },
+        {
+          "asset": "map-video-007-World25-TrailI-Reedwater.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 61290967,
+          "sha256": "5d27a750e46cd02de3a04cbdc64a71e443a76215c80daf5832094d762e3fc056"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Ascent/Towers.mp4",
+      "bytes": 322277202,
+      "sha256": "4062cea6d60ef45c010ba41c0fba59301692138dcab571226c0bd883220bca38",
+      "category": "map-history-video",
+      "duration_seconds": 141.33,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0001-of-0004",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "ddda1375b4b82b66967cce8fa0ad0e3ef6be49edc5910ed1077b87459023b465"
+        },
+        {
+          "asset": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0002-of-0004",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "13bd339bfeb3f48d20a2a2bb28740845cc8d0d52445c3b8eae990f6bf53692f2"
+        },
+        {
+          "asset": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0003-of-0004",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "46b2ac3db7e3e189b813a219e801bcfd7ff1f90e56b45df8608c94220059e2e2"
+        },
+        {
+          "asset": "map-video-008-Hamlet-Ascent-Towers.mp4.part-0004-of-0004",
+          "offset": 289406976,
+          "bytes": 32870226,
+          "sha256": "204ab6f12b2f6c60258a3888967f12c32e964862cdfdf553b88628c84ba03c0d"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Breeze/Walk.mp4",
+      "bytes": 252601991,
+      "sha256": "eb178d870b77d5ebb2efd59699c3430de759f4fc99ddff1287e8879a9e856cc0",
+      "category": "map-history-video",
+      "duration_seconds": 40.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "faacb5a2c338b83d23b82f3890b1fc189c841bc20577491733320097328a820d"
+        },
+        {
+          "asset": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "bb68f529d18ad37ad3224f0c584f1dae08f9706124ce13fece7771059a68881c"
+        },
+        {
+          "asset": "map-video-009-Hamlet-Breeze-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 59664007,
+          "sha256": "57dd70823ee1a97446a75d1334fd6c965e5e9c839c8246614c3f18873b8c38b7"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Canopy1080.mp4",
+      "bytes": 118345128,
+      "sha256": "066f42d8cdf198aef83912af91e8c189b1bf79e438c5fd1f7f17a538be2554a6",
+      "category": "map-history-video",
+      "duration_seconds": 15.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-010-Hamlet-Canopy1080.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "786c6a6ab32343966c62dfd4a7528ce02648bb26ababcec05cf44f94591a2e05"
+        },
+        {
+          "asset": "map-video-010-Hamlet-Canopy1080.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 21876136,
+          "sha256": "8131bf551db24132c0484f3f5259455418d54cd92e3ce8013cbc16c0f2b0f987"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/ForestWalk.mp4",
+      "bytes": 35974099,
+      "sha256": "8e919744536092850611fe7112d82e11ac10261377a5a329631f1c6b75580f20",
+      "category": "map-history-video",
+      "duration_seconds": 12.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-011-Hamlet-ForestWalk.mp4",
+          "offset": 0,
+          "bytes": 35974099,
+          "sha256": "8e919744536092850611fe7112d82e11ac10261377a5a329631f1c6b75580f20"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Gust/Walk.mp4",
+      "bytes": 255790688,
+      "sha256": "2c08d93fce95b8ca9c4f8cabdf7fb349062e117cbc065dfe54c4cc9a83f4ecdc",
+      "category": "map-history-video",
+      "duration_seconds": 40.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-012-Hamlet-Gust-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "4e498b2417d2235bf8f0310e87185eb5902162cc7d04107bc8fc70bc53ff774d"
+        },
+        {
+          "asset": "map-video-012-Hamlet-Gust-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "15d79eaec8254d3c9a687d568d36ec474ab605f84ffde7147b75ce5e7f2e014c"
+        },
+        {
+          "asset": "map-video-012-Hamlet-Gust-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 62852704,
+          "sha256": "c2ae22aeda685993871de18407bc258f8e87fa0d35467bd2365cffc32c30a961"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Joinery/Bell.mp4",
+      "bytes": 115621188,
+      "sha256": "c86f70ded0bc54747d26a5bc50842f74e805ce52a1537ac99735a50eb8cb2715",
+      "category": "map-history-video",
+      "duration_seconds": 51.67,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-013-Hamlet-Joinery-Bell.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "5d15b2ca93fa4770f19f90ca1c9b49458d6dcb1b8116a57d1ed28cf97f3e5c45"
+        },
+        {
+          "asset": "map-video-013-Hamlet-Joinery-Bell.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 19152196,
+          "sha256": "c7fe8e24838ec27e9be9f056ba4f5fa28d8d41093b034a196910454caee23523"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Pastures/GrassWalk.mp4",
+      "bytes": 318596342,
+      "sha256": "fa3b9edca54674a6f68fa807e9f29d7a1d726df4436fc2b12f26d8d43dca5a12",
+      "category": "map-history-video",
+      "duration_seconds": 36.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0001-of-0004",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "4029a5ce942761cd988ff2ee6210650e6aa9bd604fd5f6d8b4e5c17dd5393dd6"
+        },
+        {
+          "asset": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0002-of-0004",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "9baaadc90e0410594290cffcdbf47ad6a020ba8a2ab5a0f77f0d6a51166f3576"
+        },
+        {
+          "asset": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0003-of-0004",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "69f182dcf560f08576ec2f8e1fe8ceadb8277bf57175751f300aaf73f9245efd"
+        },
+        {
+          "asset": "map-video-014-Hamlet-Pastures-GrassWalk.mp4.part-0004-of-0004",
+          "offset": 289406976,
+          "bytes": 29189366,
+          "sha256": "393e5e7f9c9965d295582e700e50dab68965c314b6c0f23619a2c855a8acaf39"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Suntrail.mp4",
+      "bytes": 49801583,
+      "sha256": "a950396686bbfed5a27100f287ad3190dde52ae49bb87b375a2745c92e2844a4",
+      "category": "map-history-video",
+      "duration_seconds": 18.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-015-Hamlet-Suntrail.mp4",
+          "offset": 0,
+          "bytes": 49801583,
+          "sha256": "a950396686bbfed5a27100f287ad3190dde52ae49bb87b375a2745c92e2844a4"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Suntrail30.mp4",
+      "bytes": 69987377,
+      "sha256": "23b22c0babc34cf2bfffcf41be54266ee662f77c2c859c8bd51c1c8de733ec1a",
+      "category": "map-history-video",
+      "duration_seconds": 18.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-016-Hamlet-Suntrail30.mp4",
+          "offset": 0,
+          "bytes": 69987377,
+          "sha256": "23b22c0babc34cf2bfffcf41be54266ee662f77c2c859c8bd51c1c8de733ec1a"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Sward/Walk.mp4",
+      "bytes": 202201593,
+      "sha256": "1673a0d143d3763f360840b29aafb1c4769cd367b13ac4106705b399dff9f200",
+      "category": "map-history-video",
+      "duration_seconds": 30.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-017-Hamlet-Sward-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "3235473435be981ab25e2034b09b173102aa8eeb6852ab544fe43f7817f80d59"
+        },
+        {
+          "asset": "map-video-017-Hamlet-Sward-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "3c1bec0e233fb4a0aa10e66aa22b6177d94ddc60c4052f3436544e6aed425fb4"
+        },
+        {
+          "asset": "map-video-017-Hamlet-Sward-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 9263609,
+          "sha256": "b014ad269cff96c971b6887d896b489187e281b9ffa824719726a09d5d40ce9a"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour1425/Walk.mp4",
+      "bytes": 118501349,
+      "sha256": "b619a373d8d03b43c07f91a5e104bd91662d24b129228fd16f78062d9cf94ae3",
+      "category": "map-history-video",
+      "duration_seconds": 15.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-018-Hamlet-Tour1425-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "8a136a5908da40b8ef2d27e9b5049ebcfe5568a7055185ed5569890ad0a5ee6e"
+        },
+        {
+          "asset": "map-video-018-Hamlet-Tour1425-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 22032357,
+          "sha256": "c5a3cb0380cee5e69bb9cebb411d8390f90a3281a29158060480f827328d42a7"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour1528/Walk.mp4",
+      "bytes": 122948591,
+      "sha256": "fa6531a6d7be8a44795dad3f2f5aa4ff372cfba9203cd17c454839a0547464a1",
+      "category": "map-history-video",
+      "duration_seconds": 15.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-019-Hamlet-Tour1528-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "7a0033cc5987f479299690d9641eca37c80eb6a195c5ad630926f2ef43e815c9"
+        },
+        {
+          "asset": "map-video-019-Hamlet-Tour1528-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 26479599,
+          "sha256": "1ac421e607dba839d2cb0038953803b3da69a23d92f3da03d464e62be2f00219"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour1625/Walk.mp4",
+      "bytes": 126276962,
+      "sha256": "197e5e30ec3283066ebb8b8249473a1a12403d4252fd0e075330bc0eb60d8b14",
+      "category": "map-history-video",
+      "duration_seconds": 15.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-020-Hamlet-Tour1625-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "9f6216647eb310fde2caf13823e35708baef850fa19477a866bdec950022f5d4"
+        },
+        {
+          "asset": "map-video-020-Hamlet-Tour1625-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 29807970,
+          "sha256": "e6cf5fd29b5de317aca798b11e7e6aa7186dda7c3ea5228344b41e19e74d6811"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour1735/Walk.mp4",
+      "bytes": 167826157,
+      "sha256": "0e9bfafb6533460aff96ea7c055dba361f721ad6c6e6bdcc39c2281cc80ad8d3",
+      "category": "map-history-video",
+      "duration_seconds": 24.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-021-Hamlet-Tour1735-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "12416e836ad40a66c8b1346f9bda6e1421994d6aa7128680ae7428b55447b8dd"
+        },
+        {
+          "asset": "map-video-021-Hamlet-Tour1735-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 71357165,
+          "sha256": "12e9695742706cd09386f3790b82ea9b095c07231acdbaecc54ce8564f3f753a"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour1827/Walk.mp4",
+      "bytes": 152013254,
+      "sha256": "6c74e06ec8b9260abff219446ed3474e5f84c5cf6ccfb1a94559fab1691ee382",
+      "category": "map-history-video",
+      "duration_seconds": 24.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-022-Hamlet-Tour1827-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "bf93434f77ace9cbff9265fd94418a7c9fec1318eeceff4e8da9f67971d15487"
+        },
+        {
+          "asset": "map-video-022-Hamlet-Tour1827-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 55544262,
+          "sha256": "239d5623685f6c6135d8d9feb9fc834869ab29ee091b49d113a4a8459e4f0aeb"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour19/Walk.mp4",
+      "bytes": 183818276,
+      "sha256": "35f822a863e081114e9e489e277d0b5f9fe0823b48ad571c8745dd8c4a0cd5b0",
+      "category": "map-history-video",
+      "duration_seconds": 24.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-023-Hamlet-Tour19-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "3c97fdd046fc4895ea10a0d3c9d6b0b8fb35c9edbaaac570cb5e8fb36eeb6049"
+        },
+        {
+          "asset": "map-video-023-Hamlet-Tour19-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 87349284,
+          "sha256": "61235714a9c4fce9c00224ac4a5b8282cdcdf7e0b4e6db447c72cd568ee8c7e5"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour20/Walk.mp4",
+      "bytes": 115443608,
+      "sha256": "fe648e8081110b861b5671b59228cbd38cb2b238f87786465f33339a15e3fb8f",
+      "category": "map-history-video",
+      "duration_seconds": 18.03,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-024-Hamlet-Tour20-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "6ccfb2b12c7d62c290bddf426f68951e47ce7912c75a96ac6f5301ad85483122"
+        },
+        {
+          "asset": "map-video-024-Hamlet-Tour20-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 18974616,
+          "sha256": "c2b4107f812611330065e410301088a6ab57f8558c12bb671066b0666cf23d7a"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour21/Walk.mp4",
+      "bytes": 57598378,
+      "sha256": "ae9f9bf62286b67f52c42faf61ca9b997a642b6ade8162fa518d7bd06551c03f",
+      "category": "map-history-video",
+      "duration_seconds": 8.03,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-025-Hamlet-Tour21-Walk.mp4",
+          "offset": 0,
+          "bytes": 57598378,
+          "sha256": "ae9f9bf62286b67f52c42faf61ca9b997a642b6ade8162fa518d7bd06551c03f"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour22/Walk.mp4",
+      "bytes": 187607576,
+      "sha256": "7b2bf6062a2d49dc78e3ce0ec467efa33ba62756dbb70e823b95bd491f79263f",
+      "category": "map-history-video",
+      "duration_seconds": 32.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-026-Hamlet-Tour22-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "927414ae051edc6e6981da1c45aa12557e85a78f9804b66532d5de998e9123c4"
+        },
+        {
+          "asset": "map-video-026-Hamlet-Tour22-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 91138584,
+          "sha256": "4587b789496d48d72631f1b592c39c4d4b6270378ab04d7e006a2cc5af4b2425"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour23/Walk.mp4",
+      "bytes": 187417834,
+      "sha256": "8ba4de3fad51d24939acc9d392908eb91bcf11ea3d909da86b1d8ca04df93198",
+      "category": "map-history-video",
+      "duration_seconds": 32.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-027-Hamlet-Tour23-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "8095a6a79db46507c7ee12b651ea744c54520c76f5d82a185c05c50c655962dc"
+        },
+        {
+          "asset": "map-video-027-Hamlet-Tour23-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 90948842,
+          "sha256": "71fb123c428e531799850a0b7bbeea8afeffc19515c666d6f75e33285de6a232"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour24/Walk.mp4",
+      "bytes": 180457446,
+      "sha256": "1f58836cc264d722297349a4869a4b2447fb7462c2352a29366972648c5fe205",
+      "category": "map-history-video",
+      "duration_seconds": 32.03,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-028-Hamlet-Tour24-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "ba2c9584219151ff86d9a2ad2543967263f87bd942f735da2468062a8c07501f"
+        },
+        {
+          "asset": "map-video-028-Hamlet-Tour24-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 83988454,
+          "sha256": "7fad3419aef0d3ad95ec06cfa19c24fd8af63610430e1ac5085c5280134aeefb"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour25/Walk.mp4",
+      "bytes": 187913082,
+      "sha256": "bd5b4f621434de55e447f57ad8b7a2eb456942ac24de2efcd1f9fed09db3db00",
+      "category": "map-history-video",
+      "duration_seconds": 32.03,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-029-Hamlet-Tour25-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "c51ed29ec26f172e6d02b0e900670b154b46c6e32b07f3a5850532ee9b677986"
+        },
+        {
+          "asset": "map-video-029-Hamlet-Tour25-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 91444090,
+          "sha256": "b1579145fb9aeb93be4fd302058267e36a31e1aa0807ff9d1d9c36e2f9df5c2c"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Tour26/Walk.mp4",
+      "bytes": 187817343,
+      "sha256": "37499d56fe57d3cd3a2a0851a7a42ac31ec6ce17b8eb034883edbcbe792eb945",
+      "category": "map-history-video",
+      "duration_seconds": 32.03,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-030-Hamlet-Tour26-Walk.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "3be1bc9bb04b6ce26d0aed5cb3900cfa30d52bb2c3fd9ae749e68282ec55abf5"
+        },
+        {
+          "asset": "map-video-030-Hamlet-Tour26-Walk.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 91348351,
+          "sha256": "2b6c0c3a4d58cb164602bd3c85eabf9816f64ad406d6434db202cace628736d8"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/TwinCities/Streets.mp4",
+      "bytes": 103026848,
+      "sha256": "acd6b0e3ccc59ab007b76cf5ce99a9259d0038bbd3c2373a78505f9ac201a7d8",
+      "category": "map-history-video",
+      "duration_seconds": 28.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-031-Hamlet-TwinCities-Streets.mp4.part-0001-of-0002",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "b681e619c5bcf00a3112376274ef975dc0fee73f5a45567ca208f3f73bca9dfb"
+        },
+        {
+          "asset": "map-video-031-Hamlet-TwinCities-Streets.mp4.part-0002-of-0002",
+          "offset": 96468992,
+          "bytes": 6557856,
+          "sha256": "dcd4d60b28fe15c7ddbf3b5eaab12cd73e0ec0895ef71dc28245ae346aa8c129"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Upstairs/Walk.mp4",
+      "bytes": 279149227,
+      "sha256": "472259c1d88eabcb355c38b1466743f8e93b47c51dd4413c0253977affb27c6a",
+      "category": "map-history-video",
+      "duration_seconds": 126.83,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "3ed791a729d811b7a8eddd37ddd31ceddbbda45b82ae4c66ca9a5820b5b16064"
+        },
+        {
+          "asset": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "c6069a9f7c18408bf3a3fb8577feb85daf9d77cd0010e9ad95c7695f20226771"
+        },
+        {
+          "asset": "map-video-032-Hamlet-Upstairs-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 86211243,
+          "sha256": "5300f0081a4f7c668fe33f7d74bd0d253ac434d4c666ed4e5ef321336d58e6fa"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Wilds/Walk.mp4",
+      "bytes": 220560551,
+      "sha256": "2966e2fe4e6055ecbe3ff5b3ecf74ef6330143f0846dd4d9fbad97cfc26bbf3b",
+      "category": "map-history-video",
+      "duration_seconds": 30.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "be5d7269acb1574a44f026fea97b8a9ba144674a98a6352d5f2c6d62c3ff4b0d"
+        },
+        {
+          "asset": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "d8f43e728250587cee62f6e590affde54582d13287592c7a9549afaa2d9081b7"
+        },
+        {
+          "asset": "map-video-033-Hamlet-Wilds-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 27622567,
+          "sha256": "f25ad5588d5b1b96c8af716f3a51d0622167412333155e3af412b63468b9e01f"
+        }
+      ]
+    },
+    {
+      "path": "outputs/Hamlet/Zephyr/Walk.mp4",
+      "bytes": 268553684,
+      "sha256": "802485bc25a2494a676e2ea1e2c8e7531839691583d4e028537432c043f2d248",
+      "category": "map-history-video",
+      "duration_seconds": 40.0,
+      "audio_streams": 0,
+      "visual_review": "project in-engine traversal; first/mid/last frames checked",
+      "parts": [
+        {
+          "asset": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "5deb8521eafe781628094ed1f16e1fa6fe5e54859dfc0913bd2a9cd80eb0ebad"
+        },
+        {
+          "asset": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "14f05b0e85340d2af5cf6476fcb52de1894b9597654ea0118d44c47b5ca0a636"
+        },
+        {
+          "asset": "map-video-034-Hamlet-Zephyr-Walk.mp4.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 75615700,
+          "sha256": "e9c21233f1dd4cba49d28f8e14ec36c3b03d7294e601614efe7c4396c80c4165"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

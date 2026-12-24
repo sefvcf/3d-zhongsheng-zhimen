@@ -1,0 +1,191 @@
+{
+  "format": 1,
+  "repo": "sefvcf/3d-zhongsheng-zhimen",
+  "release_id": 495644478,
+  "tag": "media-history-2026-12-24",
+  "max_part_bytes": 96468992,
+  "sources": [
+    {
+      "path": "map-history-hamlet-before-after-01.zip",
+      "restore_name": "map-history-hamlet-before-after-01.zip",
+      "category": "before-after-map-stills",
+      "bytes": 239893258,
+      "sha256": "953e9954459afa417fbf27d5ec919675e73be7f5e6e1a31822997ebcc1f20fc6",
+      "entries": 175,
+      "parts": [
+        {
+          "asset": "map-history-hamlet-before-after-01.zip.part-0001-of-0003",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "fa897a3be94754eb5e0627d16e7c59ab5c0d6dc9b9768af8e55d9849a9309e9b"
+        },
+        {
+          "asset": "map-history-hamlet-before-after-01.zip.part-0002-of-0003",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "c61ca17779754509fb929ce6c2ed18d470f638c92d2d0cbfee4450d4bd8c0803"
+        },
+        {
+          "asset": "map-history-hamlet-before-after-01.zip.part-0003-of-0003",
+          "offset": 192937984,
+          "bytes": 46955274,
+          "sha256": "c3f6cf0a101c91e2be4833f2f70d759903d1d05fa44690e7d2db0033c34ea046"
+        }
+      ]
+    },
+    {
+      "path": "map-history-unrendered-canopye-01.zip",
+      "restore_name": "map-history-unrendered-canopye-01.zip",
+      "category": "unique-unrendered-jpeg-sequence",
+      "bytes": 686648450,
+      "sha256": "0f42cf5408925f1e8087d1a936b6598eb92677f817c10ff3623cd4fd9ced2005",
+      "entries": 900,
+      "parts": [
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0001-of-0008",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "0a5fa906ea0aa4f2e5e55203eafda8660f3414802268db48a89a209385e720fb"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0002-of-0008",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "8be1591e2d0b3b17bdcd1114ac297e236ceeac6c13d68ecfcbd30d1806408ad1"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0003-of-0008",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "a202079f0f869049f2bc122e780798912ca36e4d9a132fc0fdc38aaf15f806b4"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0004-of-0008",
+          "offset": 289406976,
+          "bytes": 96468992,
+          "sha256": "738b49bc35d0a98385d70141e257d421262cabe56cc129741ffc1c81e624d3b2"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0005-of-0008",
+          "offset": 385875968,
+          "bytes": 96468992,
+          "sha256": "07e5ae5b49e77228fb600bbb76b3982cfe5902847ff21648c31d35595573026a"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0006-of-0008",
+          "offset": 482344960,
+          "bytes": 96468992,
+          "sha256": "cf1319bb97f7bb208ae57b68e0f95273fb39f7a74db8de43445cba8b8d14050e"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0007-of-0008",
+          "offset": 578813952,
+          "bytes": 96468992,
+          "sha256": "2626fdd6f36b05276f63a0e5aeaf48c2a32db9a70dae168f0b46b5ab8d3e82ff"
+        },
+        {
+          "asset": "map-history-unrendered-canopye-01.zip.part-0008-of-0008",
+          "offset": 675282944,
+          "bytes": 11365506,
+          "sha256": "f57cb71ea5424de5d7925cb6516b6ef8e3251b164bf9bd4fcfd93c40cfda285b"
+        }
+      ]
+    },
+    {
+      "path": "map-history-unrendered-polish-01.zip",
+      "restore_name": "map-history-unrendered-polish-01.zip",
+      "category": "unique-unrendered-jpeg-sequence",
+      "bytes": 415893172,
+      "sha256": "6ee14277b555e7a703307d7f896f8f371ecdea8d3954c04ac56ec9e338b2da63",
+      "entries": 720,
+      "parts": [
+        {
+          "asset": "map-history-unrendered-polish-01.zip.part-0001-of-0005",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "387f35bee3eecc20f8d84ef7c8c19cb63b59e8be1e13318affe127f17d342ceb"
+        },
+        {
+          "asset": "map-history-unrendered-polish-01.zip.part-0002-of-0005",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "e02ee25e623170bc9791d3ce0759f176b39be920ff81da86cecc441392ce7339"
+        },
+        {
+          "asset": "map-history-unrendered-polish-01.zip.part-0003-of-0005",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "e9b858bfbacf1fa13fe34d50e33573a1c6e1650d8d61270435c4e29901dadbb2"
+        },
+        {
+          "asset": "map-history-unrendered-polish-01.zip.part-0004-of-0005",
+          "offset": 289406976,
+          "bytes": 96468992,
+          "sha256": "857bb1759e3aadbff6425539feb33b21a096f415c563f0eacdcd0a02e28c3b74"
+        },
+        {
+          "asset": "map-history-unrendered-polish-01.zip.part-0005-of-0005",
+          "offset": 385875968,
+          "bytes": 30017204,
+          "sha256": "4b50b275d64afe4b142131ac598567b443ba79416c6bd859ba159660c92a510c"
+        }
+      ]
+    },
+    {
+      "path": "map-history-unrendered-trailh-01.zip",
+      "restore_name": "map-history-unrendered-trailh-01.zip",
+      "category": "unique-unrendered-jpeg-sequence",
+      "bytes": 634127544,
+      "sha256": "02c04b28914bba74f967c301f07860010da53201ddc3de1a49347ba633f619de",
+      "entries": 780,
+      "parts": [
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0001-of-0007",
+          "offset": 0,
+          "bytes": 96468992,
+          "sha256": "f88e95e9668a29ed3bc5306e223f11ca819466662154cfc4894ad805fcc4cd33"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0002-of-0007",
+          "offset": 96468992,
+          "bytes": 96468992,
+          "sha256": "a0f8d60a37f72cbac910952c2a2c06fca71849d0cf2a62c873766764b6080363"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0003-of-0007",
+          "offset": 192937984,
+          "bytes": 96468992,
+          "sha256": "b7fca0576b90aa11fdfb799e5bed0fae66a7ce3d92f9a73bf0d8233fba60faae"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0004-of-0007",
+          "offset": 289406976,
+          "bytes": 96468992,
+          "sha256": "404fa521e3ccdcec745a672713ccdfaf0db303220c3d528f0405200571dd5df2"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0005-of-0007",
+          "offset": 385875968,
+          "bytes": 96468992,
+          "sha256": "ef038d01fdd522a0e1bc2e51a437af17dcaa8df911173106f5a6d5cf7bcc799c"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0006-of-0007",
+          "offset": 482344960,
+          "bytes": 96468992,
+          "sha256": "6135010c699a2c56c3f4aba10bf9f9d09ed483cd87139b2d29e12d5bddb8dd66"
+        },
+        {
+          "asset": "map-history-unrendered-trailh-01.zip.part-0007-of-0007",
+          "offset": 578813952,
+          "bytes": 55313592,
+          "sha256": "5dffc178e3c3197bacf56f800f6118a0f93998253b745bb3399455024bc4283d"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Exact original archive bytes; all member SHA and images checked. No videos/audio inside. Restore by concatenating in order and verify archive SHA.",
+    "Survey group excluded; same-content Qinglan-470 is separate parent archive."
+  ]
+}

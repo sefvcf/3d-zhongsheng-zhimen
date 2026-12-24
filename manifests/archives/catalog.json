@@ -71,20 +71,23 @@
   },
   "withheld": [
     {
-      "class": "historical gameplay and source video",
-      "reason": "Additional redistribution rights for depicted rig/UI prototypes remain unverified; 9 finished and 38 source clips held locally."
+      "class": "independent concept reference",
+      "path": "outputs/Qinglan.png",
+      "bytes": 3921475,
+      "reason": "Not a game runtime render; independent origin and public redistribution permission unverified."
     },
     {
-      "class": "historical map renders/raw frames",
-      "reason": "Raw frame sequences duplicate assembled movies or contain unreviewed visual material; not part of new procedural-only map source packet; incomplete ZIP must not be distributed."
+      "class": "external UI originals and private metadata/raw logs",
+      "reason": "Do not publish external original prototypes, actual personal paths/credentials, private metadata or raw network identities. Safe redacted copies and summaries provided when possible."
     },
     {
-      "class": "external UI prototype/detailed logs",
-      "reason": "No verified redistribution licence for the prototype; raw logs can contain private paths, test peer IDs and other metadata."
-    },
-    {
-      "class": "caches/backups/redundant exe",
-      "reason": "Generated, duplicated or installation artifacts not needed for a reproducible checkout."
+      "class": "duplicate originals/intermediate caches",
+      "reason": "Identical wrappers/byte-identical members and intermediate frames represented by completed films plus representative stills; malformed old ZIP containers rebuilt from useful surviving source members. Full exclusions in map media catalogue."
     }
-  ]
+  ],
+  "media_release": "media-history-2026-12-24",
+  "media_download_catalog": "manifests/archives/download-catalog.json",
+  "media_history_catalog": "manifests/archives/media/MapMediaCatalog.json",
+  "media_verified_indexed_assets": 189,
+  "media_verified_indexed_bytes": 14194727097
 }

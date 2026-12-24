@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "category": "Metadata-redacted map render history",
+  "entries": [
+    {
+      "original_path": "outputs/Frame.png",
+      "original_sha256": "8abd5f9d3f9acb13e104e83f817ec172819b3d464fe06c6ebcc78664556e422e",
+      "original_bytes": 2412026,
+      "restore_path": "outputs/Frame.png",
+      "member": "outputs/Frame.png",
+      "redacted_sha256": "83b7cdea463c77cfb0883cd705145ce52d8ab77acc75ba31351294dcb73cb071",
+      "redacted_bytes": 2411704,
+      "pixel_sha256": "479a88d32038e5a289c2a9d9f61417eb7e536b67025665b68a7bd26d0ffcc409",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "metadata_removed_types": [
+        "eXIf",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Structure.png",
+      "original_sha256": "85cc8c1253a5b0421d18e8c25ac5600160c23e1dc9cca05eec0562e191f3ab2d",
+      "original_bytes": 2606164,
+      "restore_path": "outputs/Structure.png",
+      "member": "outputs/Structure.png",
+      "redacted_sha256": "38384ee141d4ead70929610c4d7585c01f2899cf123f4658a157c35fd5f2cb6e",
+      "redacted_bytes": 2605842,
+      "pixel_sha256": "ac2db116d2dc1208c0f479bbbaee1e11d259b2f5a816aabca61c7785b701a6ff",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "metadata_removed_types": [
+        "eXIf",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Trees.png",
+      "original_sha256": "634b4c296cefe0eb5d853eae58e64914dbfa1617de282d802b55691b8348b6da",
+      "original_bytes": 2488832,
+      "restore_path": "outputs/Trees.png",
+      "member": "outputs/Trees.png",
+      "redacted_sha256": "ae300ca45e5c297998d4285a3d898782914c3e9bbe4ffe1d36e6cd1e73dc2938",
+      "redacted_bytes": 2488510,
+      "pixel_sha256": "f821f244a739b2ae39b10765453161c2a6ab2846fdb60089ed75b49179ac7d12",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "metadata_removed_types": [
+        "eXIf",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Village.png",
+      "original_sha256": "6d9ed858ee508777942a065d22d2efc20493205a54ba047fa232d3250fd1b048",
+      "original_bytes": 2299358,
+      "restore_path": "outputs/Village.png",
+      "member": "outputs/Village.png",
+      "redacted_sha256": "583eaa599becf1d3d7347d6fbee1b3a5c40c43c53c7dd7f2f746914de17c7c0c",
+      "redacted_bytes": 2299036,
+      "pixel_sha256": "ae79da958de35b59982dca273fa9d82a0df970bb7d56166da093429e46af721d",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "metadata_removed_types": [
+        "eXIf",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt",
+        "tEXt"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Evening/Changes.jpg",
+      "original_sha256": "2b181bed9931b814e8722b8cb9a39c604b56257de17b5ef383caf96ca9e2fdca",
+      "original_bytes": 371318,
+      "restore_path": "outputs/Hamlet/Evening/Changes.jpg",
+      "member": "outputs/Hamlet/Evening/Changes.jpg",
+      "redacted_sha256": "5364238926dc6b8d38581a6e7a53226d74acfabe4f423decbf7308bd08b3b03f",
+      "redacted_bytes": 371301,
+      "pixel_sha256": "24df40f0d7d118a439797d98ce3e43e62c18496d852b5971b7caf0e7eec05e64",
+      "width": 1930,
+      "height": 725,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Evening/Field.jpg",
+      "original_sha256": "f5bb5fef513940e05ae8d58415c7e05fb5d2a44822909db6ff9d8e48cff1f20a",
+      "original_bytes": 832755,
+      "restore_path": "outputs/Hamlet/Evening/Field.jpg",
+      "member": "outputs/Hamlet/Evening/Field.jpg",
+      "redacted_sha256": "881987d3f7eb2c453d9eb8495140f87db912cd74332217ee99059879d0ace249",
+      "redacted_bytes": 832738,
+      "pixel_sha256": "a9fa83df69203d43020db6e4fad2af383366c1bb922e7ed55fe0e51daa65706f",
+      "width": 1930,
+      "height": 1090,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Evening/Forest.jpg",
+      "original_sha256": "0c002fbd4a6832209b3b02e71469725c44535861dee721bcb5c2f705a5fa1d84",
+      "original_bytes": 1087184,
+      "restore_path": "outputs/Hamlet/Evening/Forest.jpg",
+      "member": "outputs/Hamlet/Evening/Forest.jpg",
+      "redacted_sha256": "4a93be85d18853e75462f44b4a44a6997f7c664a5b72b2b27d58caf694d67539",
+      "redacted_bytes": 1087167,
+      "pixel_sha256": "8d87f179b291065c3681ffe9348ffe4f34bd128d1c094ae8d4a718be27f6084e",
+      "width": 1930,
+      "height": 1090,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Evening/Outskirts.jpg",
+      "original_sha256": "714fa065f1b3956ffe228136983ef62796bde6390e0f5772c7e02baf618700ec",
+      "original_bytes": 941306,
+      "restore_path": "outputs/Hamlet/Evening/Outskirts.jpg",
+      "member": "outputs/Hamlet/Evening/Outskirts.jpg",
+      "redacted_sha256": "c6af05045c0299f242bcb239a84adf3b1aada7cfdf286533fb3c4cac4d61267f",
+      "redacted_bytes": 941289,
+      "pixel_sha256": "f12aa936be7137a349ab071c0abb189584d9504d14869ea38722cbe9dff90457",
+      "width": 1930,
+      "height": 1090,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Evening/Town.jpg",
+      "original_sha256": "b83449db406cd2da88aac28e2d7a8ecfa113d921af1d9e616f01fc747a57d371",
+      "original_bytes": 1222102,
+      "restore_path": "outputs/Hamlet/Evening/Town.jpg",
+      "member": "outputs/Hamlet/Evening/Town.jpg",
+      "redacted_sha256": "4bd7bf390d2c3e996483c256217522f975b4f811fc4e362d23a875d49ff7f3b9",
+      "redacted_bytes": 1222085,
+      "pixel_sha256": "92c6e693e2bafc69575431c389f93828b4a0d0116cd2b42d0a1cec9f814f97b9",
+      "width": 1402,
+      "height": 1597,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour19/Compare.jpg",
+      "original_sha256": "cfcb530649ea4e594b3286e3690df2014a04682b61eae24caae7a4219fd4cb81",
+      "original_bytes": 1212767,
+      "restore_path": "outputs/Hamlet/Tour19/Compare.jpg",
+      "member": "outputs/Hamlet/Tour19/Compare.jpg",
+      "redacted_sha256": "7382c9d81f6110ac8b1b21d47ed9a7adf97f1578ac8b9e0c2ba85000aaf43561",
+      "redacted_bytes": 1212750,
+      "pixel_sha256": "ffddec711f01e64803095cf6885f98d96d950e4c2c939e908fb60779e179926c",
+      "width": 1668,
+      "height": 1412,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour20/Compare.jpg",
+      "original_sha256": "08a85a4a2f5d6bfd690ee3e83da62d75af39969fdb4c4df45fa725a5e4aa8aa2",
+      "original_bytes": 2155814,
+      "restore_path": "outputs/Hamlet/Tour20/Compare.jpg",
+      "member": "outputs/Hamlet/Tour20/Compare.jpg",
+      "redacted_sha256": "c185fb558a8010d9ae87a03dc1b1912243e0d87964c4ad04b2cc84bb8d5bfa3d",
+      "redacted_bytes": 2155797,
+      "pixel_sha256": "4fc65e203616911a550f3634f8a7cd2466b84c32d8916133a88c9185304ac436",
+      "width": 1924,
+      "height": 2172,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour21/Compare.jpg",
+      "original_sha256": "3ac35e59c31963e78c999d3637d76902bf772eafe0f5644d893ae1bb5c35b434",
+      "original_bytes": 1556591,
+      "restore_path": "outputs/Hamlet/Tour21/Compare.jpg",
+      "member": "outputs/Hamlet/Tour21/Compare.jpg",
+      "redacted_sha256": "6eb3421193e3c069d2dc78f4b6f3772d2e0799996e317dad08006675509230bf",
+      "redacted_bytes": 1556574,
+      "pixel_sha256": "72fe2b1f08a5415dfc39f42f25b0de3c1253eb27564541b46633af3de2c5938f",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour22/Compare.jpg",
+      "original_sha256": "a282a0958959fc3482457e1fc89019a1f80285e2d1dd0b2a9a049a92f194cded",
+      "original_bytes": 1547614,
+      "restore_path": "outputs/Hamlet/Tour22/Compare.jpg",
+      "member": "outputs/Hamlet/Tour22/Compare.jpg",
+      "redacted_sha256": "d03656fa1328a6b38d462586722c33d58da359b0da19a5f370fc49df3906a46e",
+      "redacted_bytes": 1547597,
+      "pixel_sha256": "1616915b087db45cf8b211b571a09a7215f95b80b4e470e126009cda9d99d342",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour23/Compare.jpg",
+      "original_sha256": "fd54753a5ab596cef639a37fa834bb6a71dc5990ba24117c438a9c39685e010b",
+      "original_bytes": 1504153,
+      "restore_path": "outputs/Hamlet/Tour23/Compare.jpg",
+      "member": "outputs/Hamlet/Tour23/Compare.jpg",
+      "redacted_sha256": "c6dbd8eb6d77e3867a37192d5952202f1bbd1e8940419a21ec55d87f611535c0",
+      "redacted_bytes": 1504136,
+      "pixel_sha256": "5d4690f819fbe3f2d0a8c00a9a02849c8f51ede6e2184ae60afc358955035d7a",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour24/Compare.jpg",
+      "original_sha256": "e3ad7b1fd7632577c4e70a51b0445c8ace9549c32e5d74d16e504a60aa4f6202",
+      "original_bytes": 1512909,
+      "restore_path": "outputs/Hamlet/Tour24/Compare.jpg",
+      "member": "outputs/Hamlet/Tour24/Compare.jpg",
+      "redacted_sha256": "5cc918356a66ab263a82a7a4259c7d0f47a62329b7e618c8133ef8736a3c2fc3",
+      "redacted_bytes": 1512892,
+      "pixel_sha256": "6a2dca27b4f1d1210ae3552edbeff43c8db83c6c8c9f1ccfd601efbe7f53315f",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour25/Compare.jpg",
+      "original_sha256": "e3ad7b1fd7632577c4e70a51b0445c8ace9549c32e5d74d16e504a60aa4f6202",
+      "original_bytes": 1512909,
+      "restore_path": "outputs/Hamlet/Tour25/Compare.jpg",
+      "member": "outputs/Hamlet/Tour24/Compare.jpg",
+      "redacted_sha256": "5cc918356a66ab263a82a7a4259c7d0f47a62329b7e618c8133ef8736a3c2fc3",
+      "redacted_bytes": 1512892,
+      "pixel_sha256": "6a2dca27b4f1d1210ae3552edbeff43c8db83c6c8c9f1ccfd601efbe7f53315f",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "same_redacted_sha"
+    },
+    {
+      "original_path": "outputs/Hamlet/Tour26/Compare.jpg",
+      "original_sha256": "e3ad7b1fd7632577c4e70a51b0445c8ace9549c32e5d74d16e504a60aa4f6202",
+      "original_bytes": 1512909,
+      "restore_path": "outputs/Hamlet/Tour26/Compare.jpg",
+      "member": "outputs/Hamlet/Tour24/Compare.jpg",
+      "redacted_sha256": "5cc918356a66ab263a82a7a4259c7d0f47a62329b7e618c8133ef8736a3c2fc3",
+      "redacted_bytes": 1512892,
+      "pixel_sha256": "6a2dca27b4f1d1210ae3552edbeff43c8db83c6c8c9f1ccfd601efbe7f53315f",
+      "width": 1924,
+      "height": 1628,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "same_redacted_sha"
+    },
+    {
+      "original_path": "outputs/Hamlet/TwinCities/Compare.jpg",
+      "original_sha256": "edb7ddc9a22895048af168d70954b8ec9d37888a8efc85b02f34de08d7ab5583",
+      "original_bytes": 976386,
+      "restore_path": "outputs/Hamlet/TwinCities/Compare.jpg",
+      "member": "outputs/Hamlet/TwinCities/Compare.jpg",
+      "redacted_sha256": "51abece6b0875db9da4924c4d5fc80305903286a5f70da97038f9aa76496520f",
+      "redacted_bytes": 976369,
+      "pixel_sha256": "56ad1b7f565cd329a9cd1d944c3d1f5d75cacdf749ca24b0cc0fdc5a0084792d",
+      "width": 1924,
+      "height": 1084,
+      "mode": "RGB",
+      "metadata_removed_types": [
+        "0xfe"
+      ],
+      "status": "stored_redacted"
+    }
+  ],
+  "original_count": 18,
+  "stored_count": 16,
+  "notes": "PNG textual+EXIF chunks and JPEG COM/APP1/APP13 markers stripped without re-encoding compressed image data; decoded pixels and dimensions verified unchanged. Original images kept locally."
+}

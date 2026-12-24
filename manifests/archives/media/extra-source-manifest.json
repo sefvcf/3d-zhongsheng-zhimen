@@ -1,0 +1,1470 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "path": "work/retired-canopy-20261222091733/bankleaf.gdshader",
+      "bytes": 717,
+      "sha256": "7a5b9741bf88b96307e3a66b1951e11f8c87f1057cb4ff01a4959492019b1f08",
+      "status": "covered_by_companion",
+      "reference": "work/retired-canopy-20261222091733/bankleaf.gdshader"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/bend.gdshader",
+      "bytes": 1064,
+      "sha256": "1ca31d39e99e0de7021a580c9f3c1728a3ff74154a4e6b520fc5e75126b8976a",
+      "status": "covered_by_companion",
+      "reference": "work/retired-canopy-20261222091733/bend.gdshader"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/commons.gd",
+      "bytes": 51075,
+      "sha256": "6ac47cde72dd5d6251f57ae3c133f4a65072d3f06a3a80ac8002a9e7ad0c6d6d",
+      "status": "covered_by_companion",
+      "reference": "work/PuffInitial.gd"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear0.res",
+      "bytes": 1381304,
+      "sha256": "d1d96d19013e87eef97e782faaa8d819de27b160346e5d34f02545486198a564",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear0.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear0Form1.res",
+      "bytes": 1370816,
+      "sha256": "8f455e128ebd840aa2157a39ad952863c09546fb4e93fa51382a88e96c0860fc",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear0Form1.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear0Form2.res",
+      "bytes": 1364192,
+      "sha256": "bb8e921dffc8ac3eba10b08e0751c764aa1c8183d4c31036dcc920dd349aa95e",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear0Form2.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear0Form3.res",
+      "bytes": 1376336,
+      "sha256": "52efc54fba7a7bdbbb6e12e6250bc0fd81272c74812ac1a947492812033ca539",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear0Form3.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear1.res",
+      "bytes": 1516896,
+      "sha256": "02f096d4a08e0eabe35fa1e0f9f9adc7d7201008a01a8d3e5fb578ee526719c5",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear1.res",
+      "review": "Godot RSRC generated foliage geometry; email-like eight-byte raw binary false positive, no local path/token."
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear1Form1.res",
+      "bytes": 1527384,
+      "sha256": "edc273327e38bebcfd14977190e96ca9a3dd8c2a7aa6679b12f844b97bcc2c9c",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear1Form1.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear1Form2.res",
+      "bytes": 1504200,
+      "sha256": "f71c1ce1de38e6550a3d2739a09bf87963d1b10cda696c0d1378306381a978d6",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear1Form2.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear1Form3.res",
+      "bytes": 1512480,
+      "sha256": "d49ff5679933609433e9db253616fc2ebe42ec60fca6fc6a7188384ee959e03b",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear1Form3.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear2.res",
+      "bytes": 1381340,
+      "sha256": "7161c35d2a92a6b245cdfd04f0546adcd3fb6ba392a750a89ee93e892150ab11",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear2.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear2Form1.res",
+      "bytes": 1396244,
+      "sha256": "538a0ec15e14cfa3e768757734610a7dfd4cb9d6c8a233be1c6b92ae6dbbd86b",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear2Form1.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear2Form2.res",
+      "bytes": 1400660,
+      "sha256": "7feb1208ef8c8dde7aae0c51bc71a6f47bcc351cb1bafdf08d5348ab43880fe5",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear2Form2.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear2Form3.res",
+      "bytes": 1373060,
+      "sha256": "7c7d8d58b291de6d4e28024d773f7557b091417b349a5d653d52c7a91dc67d0b",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear2Form3.res",
+      "review": "Godot RSRC generated foliage geometry; email-like eight-byte raw binary false positive, no local path/token."
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear3.res",
+      "bytes": 1626924,
+      "sha256": "f78a34d923fdd09522434bd21f9672082a2e6b1a343354cac786f2ae8fe599f1",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear3.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear3Form1.res",
+      "bytes": 1635204,
+      "sha256": "6211b4444485a0ec100045b99ca0dfe277da1f89f3b113461e4d931a01d15b22",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear3Form1.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear3Form2.res",
+      "bytes": 1621956,
+      "sha256": "a973b7531330a9444c0fbd25d2306292eb59cf1617da401a961e4aacd6bfa4ca",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear3Form2.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/FanLaurelNear3Form3.res",
+      "bytes": 1626372,
+      "sha256": "f52bad86afd6f1432fd03ec43cc05672c2421581a944bf4b7d5e5446f96abcd4",
+      "status": "stored",
+      "member": "work/retired-canopy-20261222091733/FanLaurelNear3Form3.res"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/forest.gdshader",
+      "bytes": 5498,
+      "sha256": "07356755a269538d441ee2bc7434a31b4955646108d06632fbc1e03e326b2acd",
+      "status": "covered_by_companion",
+      "reference": "work/retired-canopy-20261222091733/forest.gdshader"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/grove.gdshader",
+      "bytes": 3876,
+      "sha256": "fe42a4706a67f5906f8a7701e850c044ae1db6d392db6995bf6b45b50fea2012",
+      "status": "covered_by_companion",
+      "reference": "work/retired-canopy-20261222091733/grove.gdshader"
+    },
+    {
+      "path": "work/retired-canopy-20261222091733/land.gdshader",
+      "bytes": 4774,
+      "sha256": "e3460184a5cf16d9838bd1016a5a3c3872598ace8cd85ed6e635e27007b43077",
+      "status": "covered_by_companion",
+      "reference": "work/retired-canopy-20261222091733/land.gdshader"
+    },
+    {
+      "path": "work/r1625/bend.gdshader",
+      "bytes": 875,
+      "sha256": "9d1452c6a1d0e2b0d27eda3729365021c0d13b59c7448b0d88663bf01c27d392",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/bend.gdshader"
+    },
+    {
+      "path": "work/r1625/botany.gd",
+      "bytes": 3916,
+      "sha256": "8aad54591227b580296de611ddc48297c7ecf7baa634817d8817062fa44d7b91",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gd"
+    },
+    {
+      "path": "work/r1625/botany.gdshader",
+      "bytes": 655,
+      "sha256": "fe6228cff1a58f4148f44b04fa42c5f2ff64f955a1adbb0ff904cd919c1f6c37",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gdshader"
+    },
+    {
+      "path": "work/r1625/clouds.gdshader",
+      "bytes": 1177,
+      "sha256": "5e2d446b4d39b199000cd1e613c14d3a3935ca1bffd6898bcb7aeecc568753d1",
+      "status": "covered_by_companion",
+      "reference": "work/Net12/clouds.gdshader"
+    },
+    {
+      "path": "work/r1625/commons.gd",
+      "bytes": 29692,
+      "sha256": "ca3bd92103bcd91d6a9ccc841eb766aeb8d7945d8218a1ea5d02457971ed38b5",
+      "status": "stored",
+      "member": "work/r1625/commons.gd"
+    },
+    {
+      "path": "work/r1625/duel.gd",
+      "bytes": 22163,
+      "sha256": "bd29fccd15456dd998f409e10ecfb8852883b418cb76b18d445f2e01df295b0a",
+      "status": "covered_by_companion",
+      "reference": "work/beforeBorough/duel.gd"
+    },
+    {
+      "path": "work/r1625/evening.gd",
+      "bytes": 1981,
+      "sha256": "4f7a5e0a3bbd37e5a1fa9f337e62064f78d11410caef2b7a804bc5cb96e5820a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/evening.gd"
+    },
+    {
+      "path": "work/r1625/field.gd",
+      "bytes": 4468,
+      "sha256": "c120e916c918f9680f8bc4aa01216a363804fd10a7f1139ecc1fecf93337f6f5",
+      "status": "stored",
+      "member": "work/r1625/field.gd"
+    },
+    {
+      "path": "work/r1625/forest.gdshader",
+      "bytes": 2808,
+      "sha256": "20fef28ed682d1d9bd6e9685561b9c8d88730ae6aba793dd3343a1fdd43f5f92",
+      "status": "stored",
+      "member": "work/r1625/forest.gdshader"
+    },
+    {
+      "path": "work/r1625/grove.gdshader",
+      "bytes": 1638,
+      "sha256": "55dc34b3d5ef51a2ec1943292bce2174ad40710b62f53e3edfeef2fa6fcfb76f",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/grove.gdshader"
+    },
+    {
+      "path": "work/r1625/jet.gdshader",
+      "bytes": 541,
+      "sha256": "60a674b560f700d4715667b08891b0002e8077244ad025bddbecbbd6d9fcde6b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/jet.gdshader"
+    },
+    {
+      "path": "work/r1625/land.gdshader",
+      "bytes": 4396,
+      "sha256": "56b45a02d69fbe0c97a0ac80d86f2105f74462681279b6f9b89e9f9ac70292fc",
+      "status": "stored",
+      "member": "work/r1625/land.gdshader"
+    },
+    {
+      "path": "work/r1625/LaurelMidLite.res",
+      "bytes": 664737,
+      "sha256": "4a6fe7bedbd80ea245f6eca24e70f57537dd341053b03e29a4b810752664c1c1",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidLite.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct0.res",
+      "bytes": 79985,
+      "sha256": "4d9860b0187f09e594dc9b994cf71dfa06609b123186f19e75e82648c090f721",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct0.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct1.res",
+      "bytes": 101749,
+      "sha256": "bd9ab6b7a9123245c95db622f9dbf99fb7473d33ad0f9bfc4035c9bc45c52a63",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct1.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct2.res",
+      "bytes": 61205,
+      "sha256": "084b36e79cd86958b6cbd2e4e8cd481552bdae57147088c1f53911e7c7a7b8c1",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct2.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct3.res",
+      "bytes": 91305,
+      "sha256": "a79c075c43a3d9becdb9afa13ff365faf1ca73f856e62575a2b7edd36b631510",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct3.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct4.res",
+      "bytes": 127481,
+      "sha256": "0559445d8f9fdca92a76de3fb06750f9e1680d13a28a4efb954bc294ad000384",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct4.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct5.res",
+      "bytes": 123705,
+      "sha256": "d546f8752c2b4ed32cc286abda40e1c8ed4bdbb254b4bbd5a76d983f29693a5f",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct5.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct6.res",
+      "bytes": 148697,
+      "sha256": "50c6c9bfd6fc0cc1b632090588d9186f4f42a4390fc7ba4ac9f681a83e35fd44",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct6.res"
+    },
+    {
+      "path": "work/r1625/LaurelMidOct7.res",
+      "bytes": 152753,
+      "sha256": "9cee2e79a010da4606a67ca1cd558ebaddfacb5dc1b282527e56d3df278e794f",
+      "status": "stored",
+      "member": "work/r1625/LaurelMidOct7.res"
+    },
+    {
+      "path": "work/r1625/lichen.gdshader",
+      "bytes": 1015,
+      "sha256": "82d1d0dbcf2be898ba618393564ea74044695897f7c0d0f04b6db1c94e72afe4",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/lichen.gdshader"
+    },
+    {
+      "path": "work/r1625/moors.gdshader",
+      "bytes": 1217,
+      "sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "status": "covered_by_companion",
+      "reference": "work/NorthBack/moors.gdshader"
+    },
+    {
+      "path": "work/r1625/nature.gdshader",
+      "bytes": 774,
+      "sha256": "1448a4ce8415e00c55ce8c2f3010080395ef83bba9ede473158b877f234d873d",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/nature.gdshader"
+    },
+    {
+      "path": "work/r1625/NeedlesMidLite.res",
+      "bytes": 662845,
+      "sha256": "8ea8781085dbdebfde28b1cfe3598de645dec36c1f45a63d679eab4d52c28a67",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidLite.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct0.res",
+      "bytes": 87625,
+      "sha256": "9faa07d4c6f4b78e0cb8387f25f37d4a9ea943118bdd56c3e134f4b443ef1379",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct0.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct1.res",
+      "bytes": 118173,
+      "sha256": "cb62cab8fa45f2fcb6af092e2d84ce98de902466b8dfc385bf885ee6da12305e",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct1.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct2.res",
+      "bytes": 57109,
+      "sha256": "27a8468b8960001068f41ae8d518ee5c51c45013821aeca965aa3dd566c27d77",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct2.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct3.res",
+      "bytes": 111501,
+      "sha256": "92aa9299615012b3af22616f8c1728e84a71099bbff97754c328918e414397dc",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct3.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct4.res",
+      "bytes": 100469,
+      "sha256": "b77feb6dc233bd572928a63de4a7835ef1266057df64bbcc185c154be32ad317",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct4.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct5.res",
+      "bytes": 134845,
+      "sha256": "97884459429bff1a7a9a4cb4633e01ed9982a953b55f80514626bfc643387886",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct5.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct6.res",
+      "bytes": 131273,
+      "sha256": "efbd94f55e97c6c6f9f4036231bc8e31f6eec1465b7216c80751c64d5cc0db9d",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct6.res"
+    },
+    {
+      "path": "work/r1625/NeedlesMidOct7.res",
+      "bytes": 153697,
+      "sha256": "f266dcfa638be967b4c7e473e4a4ccb1fb54ed48cba82cb7096318baefdb6a10",
+      "status": "stored",
+      "member": "work/r1625/NeedlesMidOct7.res"
+    },
+    {
+      "path": "work/r1625/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/r1625/quarter.gdshader",
+      "bytes": 4563,
+      "sha256": "1e7d153c1f9bac3c50a697256dd58c4de533c46ba442bfe1dd715d3e760e37af",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/quarter.gdshader"
+    },
+    {
+      "path": "work/r1625/ridge.gdshader",
+      "bytes": 1346,
+      "sha256": "c92560aa964cce1f95b5433cb3d11d0c6c811375b201ce604620e3efe5511743",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/ridge.gdshader"
+    },
+    {
+      "path": "work/r1625/rill.gdshader",
+      "bytes": 2250,
+      "sha256": "a52ca8e172623a22a21893da25437f59a136fe8272370efd1864a7714fd6a39d",
+      "status": "stored",
+      "member": "work/r1625/rill.gdshader"
+    },
+    {
+      "path": "work/r1625/sandstone.gdshader",
+      "bytes": 882,
+      "sha256": "9568312f5b68b3a00a37bd3a2ae01827bde7a9549e94ddc6ef1e391dfad3783c",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sandstone.gdshader"
+    },
+    {
+      "path": "work/r1625/sedge.gdshader",
+      "bytes": 454,
+      "sha256": "f6ff1d4051e5823b0f241f42b1a7e60ff611450251360b1240191cb5e181ba1b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sedge.gdshader"
+    },
+    {
+      "path": "work/r1625/silkgrass.gdshader",
+      "bytes": 1136,
+      "sha256": "8d1ecaf98abebbc99c1874672f6b2b1768e560da9b8b9f792818d4aba5117909",
+      "status": "stored",
+      "member": "work/r1625/silkgrass.gdshader"
+    },
+    {
+      "path": "work/r1625/spray.gdshader",
+      "bytes": 925,
+      "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/spray.gdshader"
+    },
+    {
+      "path": "work/r1625/steppe.gdshader",
+      "bytes": 4640,
+      "sha256": "c52fa31120b89e4126f12f3b908f55e437b7221ebf8c80a360cec9590e8a73e9",
+      "status": "stored",
+      "member": "work/r1625/steppe.gdshader"
+    },
+    {
+      "path": "work/r1625/timber.gdshader",
+      "bytes": 2530,
+      "sha256": "113a3d0eef1588b3dacb0f2f261dcfb780708ec6c34b9821f47b2b6ca34c0284",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/timber.gdshader"
+    },
+    {
+      "path": "work/r1625/walk.gd",
+      "bytes": 31612,
+      "sha256": "97720d2a62e9f8036340eaaa9f678a03a66082b4fc8833ac8168b2597619b05d",
+      "status": "covered_by_companion",
+      "reference": "work/bak39/walk.gd"
+    },
+    {
+      "path": "work/r1625/water.gdshader",
+      "bytes": 2459,
+      "sha256": "89ebf0249120dd8cb06adf606d794a13f785fa5c2bd5a50e07f14612c30d6123",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/water.gdshader"
+    },
+    {
+      "path": "work/r1625/windarch.gdshader",
+      "bytes": 826,
+      "sha256": "42ed7451deb46f7cebeb327581362a0adbaff3c47effb5bfaf9a88ecdf664ef5",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/windarch.gdshader"
+    },
+    {
+      "path": "work/r1625/woodfar.gdshader",
+      "bytes": 1468,
+      "sha256": "c335256d1353d1fb5ffb03929816e957bc92fdc708dd58043bae3e236f3df42a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/woodfar.gdshader"
+    },
+    {
+      "path": "work/r1827/bend.gdshader",
+      "bytes": 875,
+      "sha256": "9d1452c6a1d0e2b0d27eda3729365021c0d13b59c7448b0d88663bf01c27d392",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/bend.gdshader"
+    },
+    {
+      "path": "work/r1827/botany.gd",
+      "bytes": 3916,
+      "sha256": "8aad54591227b580296de611ddc48297c7ecf7baa634817d8817062fa44d7b91",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gd"
+    },
+    {
+      "path": "work/r1827/botany.gdshader",
+      "bytes": 655,
+      "sha256": "fe6228cff1a58f4148f44b04fa42c5f2ff64f955a1adbb0ff904cd919c1f6c37",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gdshader"
+    },
+    {
+      "path": "work/r1827/clouds.gdshader",
+      "bytes": 1177,
+      "sha256": "5e2d446b4d39b199000cd1e613c14d3a3935ca1bffd6898bcb7aeecc568753d1",
+      "status": "covered_by_companion",
+      "reference": "work/Net12/clouds.gdshader"
+    },
+    {
+      "path": "work/r1827/commons.gd",
+      "bytes": 31509,
+      "sha256": "944b361e79aecd9002c8406eba1fef495410731264f3c698fdac247ba36a1fae",
+      "status": "stored",
+      "member": "work/r1827/commons.gd"
+    },
+    {
+      "path": "work/r1827/duel.gd",
+      "bytes": 22163,
+      "sha256": "bd29fccd15456dd998f409e10ecfb8852883b418cb76b18d445f2e01df295b0a",
+      "status": "covered_by_companion",
+      "reference": "work/beforeBorough/duel.gd"
+    },
+    {
+      "path": "work/r1827/evening.gd",
+      "bytes": 1981,
+      "sha256": "4f7a5e0a3bbd37e5a1fa9f337e62064f78d11410caef2b7a804bc5cb96e5820a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/evening.gd"
+    },
+    {
+      "path": "work/r1827/field.gd",
+      "bytes": 4468,
+      "sha256": "c120e916c918f9680f8bc4aa01216a363804fd10a7f1139ecc1fecf93337f6f5",
+      "status": "same_sha",
+      "member": "work/r1625/field.gd"
+    },
+    {
+      "path": "work/r1827/forest.gdshader",
+      "bytes": 2876,
+      "sha256": "80f211194b01fd9aad41e54ea3e13c718d787c7831cc0ad7e048ac2a40cd0845",
+      "status": "stored",
+      "member": "work/r1827/forest.gdshader"
+    },
+    {
+      "path": "work/r1827/grove.gdshader",
+      "bytes": 1638,
+      "sha256": "55dc34b3d5ef51a2ec1943292bce2174ad40710b62f53e3edfeef2fa6fcfb76f",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/grove.gdshader"
+    },
+    {
+      "path": "work/r1827/jet.gdshader",
+      "bytes": 541,
+      "sha256": "60a674b560f700d4715667b08891b0002e8077244ad025bddbecbbd6d9fcde6b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/jet.gdshader"
+    },
+    {
+      "path": "work/r1827/land.gdshader",
+      "bytes": 4396,
+      "sha256": "56b45a02d69fbe0c97a0ac80d86f2105f74462681279b6f9b89e9f9ac70292fc",
+      "status": "same_sha",
+      "member": "work/r1625/land.gdshader"
+    },
+    {
+      "path": "work/r1827/LaurelMidStem0.res",
+      "bytes": 199665,
+      "sha256": "deca5ba11710980efc7fcf8f4e7f102f7e88111327d15599d41111e22dd531fa",
+      "status": "stored",
+      "member": "work/r1827/LaurelMidStem0.res"
+    },
+    {
+      "path": "work/r1827/LaurelMidStem1.res",
+      "bytes": 216765,
+      "sha256": "05b6b79a31ec9696b2d278097e1797747ad3216376d9d9dd75795928529ba80a",
+      "status": "stored",
+      "member": "work/r1827/LaurelMidStem1.res"
+    },
+    {
+      "path": "work/r1827/LaurelMidStem2.res",
+      "bytes": 202381,
+      "sha256": "791db18b903e771fee83f3ea38934627a7970ff61babc826876b45458610d4a8",
+      "status": "stored",
+      "member": "work/r1827/LaurelMidStem2.res"
+    },
+    {
+      "path": "work/r1827/LaurelMidStem3.res",
+      "bytes": 235985,
+      "sha256": "1de98373a11fc719606d9426dfc3e19ff9474aff07d21d4fe79747701f9bf501",
+      "status": "stored",
+      "member": "work/r1827/LaurelMidStem3.res"
+    },
+    {
+      "path": "work/r1827/LaurelMidStem4.res",
+      "bytes": 18465,
+      "sha256": "ec9c4589a77bafbe506684ab779c53849379124c2806c5e19b37ed826c6065a1",
+      "status": "stored",
+      "member": "work/r1827/LaurelMidStem4.res"
+    },
+    {
+      "path": "work/r1827/lichen.gdshader",
+      "bytes": 1015,
+      "sha256": "82d1d0dbcf2be898ba618393564ea74044695897f7c0d0f04b6db1c94e72afe4",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/lichen.gdshader"
+    },
+    {
+      "path": "work/r1827/moors.gdshader",
+      "bytes": 1217,
+      "sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "status": "covered_by_companion",
+      "reference": "work/NorthBack/moors.gdshader"
+    },
+    {
+      "path": "work/r1827/nature.gdshader",
+      "bytes": 774,
+      "sha256": "1448a4ce8415e00c55ce8c2f3010080395ef83bba9ede473158b877f234d873d",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/nature.gdshader"
+    },
+    {
+      "path": "work/r1827/NeedlesMidStem0.res",
+      "bytes": 174505,
+      "sha256": "cb8a7a7af0f913593e758641b6e5277c046425a8a9b3037215e2864001230017",
+      "status": "stored",
+      "member": "work/r1827/NeedlesMidStem0.res"
+    },
+    {
+      "path": "work/r1827/NeedlesMidStem1.res",
+      "bytes": 239121,
+      "sha256": "0bb085c8c795460e8dacd10b7d058e9020e4ffc903ec969e160e9b0a09bf9f7c",
+      "status": "stored",
+      "member": "work/r1827/NeedlesMidStem1.res"
+    },
+    {
+      "path": "work/r1827/NeedlesMidStem2.res",
+      "bytes": 185157,
+      "sha256": "85f4914a04f14d9ce02326e8afcdb722f3a046a7daa229e5c4ea24b8cdc6347f",
+      "status": "stored",
+      "member": "work/r1827/NeedlesMidStem2.res"
+    },
+    {
+      "path": "work/r1827/NeedlesMidStem3.res",
+      "bytes": 248653,
+      "sha256": "f645cea0fccd2024fbca01bead380d13109794aaace856864d5ee790798f3cfc",
+      "status": "stored",
+      "member": "work/r1827/NeedlesMidStem3.res"
+    },
+    {
+      "path": "work/r1827/NeedlesMidStem4.res",
+      "bytes": 39737,
+      "sha256": "920bba1ffa8d29f89f6a8df9adffecf1aae47d421d76683e2c6d2bafa9ebed4c",
+      "status": "stored",
+      "member": "work/r1827/NeedlesMidStem4.res"
+    },
+    {
+      "path": "work/r1827/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/r1827/quarter.gdshader",
+      "bytes": 4563,
+      "sha256": "1e7d153c1f9bac3c50a697256dd58c4de533c46ba442bfe1dd715d3e760e37af",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/quarter.gdshader"
+    },
+    {
+      "path": "work/r1827/ridge.gdshader",
+      "bytes": 1346,
+      "sha256": "c92560aa964cce1f95b5433cb3d11d0c6c811375b201ce604620e3efe5511743",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/ridge.gdshader"
+    },
+    {
+      "path": "work/r1827/rill.gdshader",
+      "bytes": 2250,
+      "sha256": "a52ca8e172623a22a21893da25437f59a136fe8272370efd1864a7714fd6a39d",
+      "status": "same_sha",
+      "member": "work/r1625/rill.gdshader"
+    },
+    {
+      "path": "work/r1827/sandstone.gdshader",
+      "bytes": 882,
+      "sha256": "9568312f5b68b3a00a37bd3a2ae01827bde7a9549e94ddc6ef1e391dfad3783c",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sandstone.gdshader"
+    },
+    {
+      "path": "work/r1827/sedge.gdshader",
+      "bytes": 454,
+      "sha256": "f6ff1d4051e5823b0f241f42b1a7e60ff611450251360b1240191cb5e181ba1b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sedge.gdshader"
+    },
+    {
+      "path": "work/r1827/silkgrass.gdshader",
+      "bytes": 1563,
+      "sha256": "e3a241f3bfeadd9ad611ac81c50054cca2a82a2e2f829211a762d616af605923",
+      "status": "stored",
+      "member": "work/r1827/silkgrass.gdshader"
+    },
+    {
+      "path": "work/r1827/spray.gdshader",
+      "bytes": 925,
+      "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/spray.gdshader"
+    },
+    {
+      "path": "work/r1827/steppe.gdshader",
+      "bytes": 5693,
+      "sha256": "e95d00737e127bf954afb0b9fd06717361a28358e2b0363f78dfe42829d60a05",
+      "status": "stored",
+      "member": "work/r1827/steppe.gdshader"
+    },
+    {
+      "path": "work/r1827/timber.gdshader",
+      "bytes": 2530,
+      "sha256": "113a3d0eef1588b3dacb0f2f261dcfb780708ec6c34b9821f47b2b6ca34c0284",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/timber.gdshader"
+    },
+    {
+      "path": "work/r1827/walk.gd",
+      "bytes": 31612,
+      "sha256": "97720d2a62e9f8036340eaaa9f678a03a66082b4fc8833ac8168b2597619b05d",
+      "status": "covered_by_companion",
+      "reference": "work/bak39/walk.gd"
+    },
+    {
+      "path": "work/r1827/water.gdshader",
+      "bytes": 2459,
+      "sha256": "89ebf0249120dd8cb06adf606d794a13f785fa5c2bd5a50e07f14612c30d6123",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/water.gdshader"
+    },
+    {
+      "path": "work/r1827/windarch.gdshader",
+      "bytes": 826,
+      "sha256": "42ed7451deb46f7cebeb327581362a0adbaff3c47effb5bfaf9a88ecdf664ef5",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/windarch.gdshader"
+    },
+    {
+      "path": "work/r1827/woodfar.gdshader",
+      "bytes": 1468,
+      "sha256": "c335256d1353d1fb5ffb03929816e957bc92fdc708dd58043bae3e236f3df42a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/woodfar.gdshader"
+    },
+    {
+      "path": "work/r1730/bend.gdshader",
+      "bytes": 875,
+      "sha256": "9d1452c6a1d0e2b0d27eda3729365021c0d13b59c7448b0d88663bf01c27d392",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/bend.gdshader"
+    },
+    {
+      "path": "work/r1730/botany.gd",
+      "bytes": 3916,
+      "sha256": "8aad54591227b580296de611ddc48297c7ecf7baa634817d8817062fa44d7b91",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gd"
+    },
+    {
+      "path": "work/r1730/botany.gdshader",
+      "bytes": 655,
+      "sha256": "fe6228cff1a58f4148f44b04fa42c5f2ff64f955a1adbb0ff904cd919c1f6c37",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gdshader"
+    },
+    {
+      "path": "work/r1730/clouds.gdshader",
+      "bytes": 1177,
+      "sha256": "5e2d446b4d39b199000cd1e613c14d3a3935ca1bffd6898bcb7aeecc568753d1",
+      "status": "covered_by_companion",
+      "reference": "work/Net12/clouds.gdshader"
+    },
+    {
+      "path": "work/r1730/commons.gd",
+      "bytes": 29750,
+      "sha256": "e0bc6cf874845a851d2322917731a81bf061e871889db5ce65ba416281b2b3f8",
+      "status": "stored",
+      "member": "work/r1730/commons.gd"
+    },
+    {
+      "path": "work/r1730/duel.gd",
+      "bytes": 22163,
+      "sha256": "bd29fccd15456dd998f409e10ecfb8852883b418cb76b18d445f2e01df295b0a",
+      "status": "covered_by_companion",
+      "reference": "work/beforeBorough/duel.gd"
+    },
+    {
+      "path": "work/r1730/evening.gd",
+      "bytes": 1981,
+      "sha256": "4f7a5e0a3bbd37e5a1fa9f337e62064f78d11410caef2b7a804bc5cb96e5820a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/evening.gd"
+    },
+    {
+      "path": "work/r1730/field.gd",
+      "bytes": 4468,
+      "sha256": "c120e916c918f9680f8bc4aa01216a363804fd10a7f1139ecc1fecf93337f6f5",
+      "status": "same_sha",
+      "member": "work/r1625/field.gd"
+    },
+    {
+      "path": "work/r1730/forest.gdshader",
+      "bytes": 2808,
+      "sha256": "20fef28ed682d1d9bd6e9685561b9c8d88730ae6aba793dd3343a1fdd43f5f92",
+      "status": "same_sha",
+      "member": "work/r1625/forest.gdshader"
+    },
+    {
+      "path": "work/r1730/grove.gdshader",
+      "bytes": 1638,
+      "sha256": "55dc34b3d5ef51a2ec1943292bce2174ad40710b62f53e3edfeef2fa6fcfb76f",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/grove.gdshader"
+    },
+    {
+      "path": "work/r1730/jet.gdshader",
+      "bytes": 541,
+      "sha256": "60a674b560f700d4715667b08891b0002e8077244ad025bddbecbbd6d9fcde6b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/jet.gdshader"
+    },
+    {
+      "path": "work/r1730/land.gdshader",
+      "bytes": 4396,
+      "sha256": "56b45a02d69fbe0c97a0ac80d86f2105f74462681279b6f9b89e9f9ac70292fc",
+      "status": "same_sha",
+      "member": "work/r1625/land.gdshader"
+    },
+    {
+      "path": "work/r1730/lichen.gdshader",
+      "bytes": 1015,
+      "sha256": "82d1d0dbcf2be898ba618393564ea74044695897f7c0d0f04b6db1c94e72afe4",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/lichen.gdshader"
+    },
+    {
+      "path": "work/r1730/moors.gdshader",
+      "bytes": 1217,
+      "sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "status": "covered_by_companion",
+      "reference": "work/NorthBack/moors.gdshader"
+    },
+    {
+      "path": "work/r1730/nature.gdshader",
+      "bytes": 774,
+      "sha256": "1448a4ce8415e00c55ce8c2f3010080395ef83bba9ede473158b877f234d873d",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/nature.gdshader"
+    },
+    {
+      "path": "work/r1730/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/r1730/quarter.gdshader",
+      "bytes": 4563,
+      "sha256": "1e7d153c1f9bac3c50a697256dd58c4de533c46ba442bfe1dd715d3e760e37af",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/quarter.gdshader"
+    },
+    {
+      "path": "work/r1730/ridge.gdshader",
+      "bytes": 1346,
+      "sha256": "c92560aa964cce1f95b5433cb3d11d0c6c811375b201ce604620e3efe5511743",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/ridge.gdshader"
+    },
+    {
+      "path": "work/r1730/rill.gdshader",
+      "bytes": 2250,
+      "sha256": "a52ca8e172623a22a21893da25437f59a136fe8272370efd1864a7714fd6a39d",
+      "status": "same_sha",
+      "member": "work/r1625/rill.gdshader"
+    },
+    {
+      "path": "work/r1730/sandstone.gdshader",
+      "bytes": 882,
+      "sha256": "9568312f5b68b3a00a37bd3a2ae01827bde7a9549e94ddc6ef1e391dfad3783c",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sandstone.gdshader"
+    },
+    {
+      "path": "work/r1730/sedge.gdshader",
+      "bytes": 454,
+      "sha256": "f6ff1d4051e5823b0f241f42b1a7e60ff611450251360b1240191cb5e181ba1b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sedge.gdshader"
+    },
+    {
+      "path": "work/r1730/silkgrass.gdshader",
+      "bytes": 1136,
+      "sha256": "8d1ecaf98abebbc99c1874672f6b2b1768e560da9b8b9f792818d4aba5117909",
+      "status": "same_sha",
+      "member": "work/r1625/silkgrass.gdshader"
+    },
+    {
+      "path": "work/r1730/spray.gdshader",
+      "bytes": 925,
+      "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/spray.gdshader"
+    },
+    {
+      "path": "work/r1730/steppe.gdshader",
+      "bytes": 4640,
+      "sha256": "c52fa31120b89e4126f12f3b908f55e437b7221ebf8c80a360cec9590e8a73e9",
+      "status": "same_sha",
+      "member": "work/r1625/steppe.gdshader"
+    },
+    {
+      "path": "work/r1730/timber.gdshader",
+      "bytes": 2530,
+      "sha256": "113a3d0eef1588b3dacb0f2f261dcfb780708ec6c34b9821f47b2b6ca34c0284",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/timber.gdshader"
+    },
+    {
+      "path": "work/r1730/walk.gd",
+      "bytes": 31612,
+      "sha256": "97720d2a62e9f8036340eaaa9f678a03a66082b4fc8833ac8168b2597619b05d",
+      "status": "covered_by_companion",
+      "reference": "work/bak39/walk.gd"
+    },
+    {
+      "path": "work/r1730/water.gdshader",
+      "bytes": 2459,
+      "sha256": "89ebf0249120dd8cb06adf606d794a13f785fa5c2bd5a50e07f14612c30d6123",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/water.gdshader"
+    },
+    {
+      "path": "work/r1730/windarch.gdshader",
+      "bytes": 826,
+      "sha256": "42ed7451deb46f7cebeb327581362a0adbaff3c47effb5bfaf9a88ecdf664ef5",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/windarch.gdshader"
+    },
+    {
+      "path": "work/r1730/woodfar.gdshader",
+      "bytes": 1468,
+      "sha256": "c335256d1353d1fb5ffb03929816e957bc92fdc708dd58043bae3e236f3df42a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/woodfar.gdshader"
+    },
+    {
+      "path": "work/r1528/commons.gd",
+      "bytes": 29325,
+      "sha256": "7c4f5d84561a8267a47f8c85e7df3551bb2eeb8f8a5ae2c56de582078d9f289b",
+      "status": "stored",
+      "member": "work/r1528/commons.gd"
+    },
+    {
+      "path": "work/r1528/duel.gd",
+      "bytes": 21772,
+      "sha256": "14b9c04d73b25ca0e497f67af08d60bbc7931c74aa69f309d8083b82e6f81790",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/duel.gd"
+    },
+    {
+      "path": "work/r1528/forest.gdshader",
+      "bytes": 2405,
+      "sha256": "341fa7414385a0b58bf2564bb90cf333052514267eceacac2c68096aa2950750",
+      "status": "stored",
+      "member": "work/r1528/forest.gdshader"
+    },
+    {
+      "path": "work/r1528/grove.gdshader",
+      "bytes": 1638,
+      "sha256": "55dc34b3d5ef51a2ec1943292bce2174ad40710b62f53e3edfeef2fa6fcfb76f",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/grove.gdshader"
+    },
+    {
+      "path": "work/r1528/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/preHD/bend.gdshader",
+      "bytes": 875,
+      "sha256": "9d1452c6a1d0e2b0d27eda3729365021c0d13b59c7448b0d88663bf01c27d392",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/bend.gdshader"
+    },
+    {
+      "path": "work/preHD/botany.gd",
+      "bytes": 3916,
+      "sha256": "8aad54591227b580296de611ddc48297c7ecf7baa634817d8817062fa44d7b91",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gd"
+    },
+    {
+      "path": "work/preHD/botany.gdshader",
+      "bytes": 655,
+      "sha256": "fe6228cff1a58f4148f44b04fa42c5f2ff64f955a1adbb0ff904cd919c1f6c37",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/botany.gdshader"
+    },
+    {
+      "path": "work/preHD/clouds.gdshader",
+      "bytes": 1177,
+      "sha256": "5e2d446b4d39b199000cd1e613c14d3a3935ca1bffd6898bcb7aeecc568753d1",
+      "status": "covered_by_companion",
+      "reference": "work/Net12/clouds.gdshader"
+    },
+    {
+      "path": "work/preHD/commons.gd",
+      "bytes": 27638,
+      "sha256": "ed43eaf28d035c91ed1ad98964bd49566a57e05062b62d1bcb2a4668a89eeeb6",
+      "status": "stored",
+      "member": "work/preHD/commons.gd"
+    },
+    {
+      "path": "work/preHD/duel.gd",
+      "bytes": 21772,
+      "sha256": "14b9c04d73b25ca0e497f67af08d60bbc7931c74aa69f309d8083b82e6f81790",
+      "status": "covered_by_companion",
+      "reference": "work/r1425/duel.gd"
+    },
+    {
+      "path": "work/preHD/evening.gd",
+      "bytes": 1981,
+      "sha256": "4f7a5e0a3bbd37e5a1fa9f337e62064f78d11410caef2b7a804bc5cb96e5820a",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/evening.gd"
+    },
+    {
+      "path": "work/preHD/field.gd",
+      "bytes": 4468,
+      "sha256": "c120e916c918f9680f8bc4aa01216a363804fd10a7f1139ecc1fecf93337f6f5",
+      "status": "same_sha",
+      "member": "work/r1625/field.gd"
+    },
+    {
+      "path": "work/preHD/forest.gdshader",
+      "bytes": 2071,
+      "sha256": "8da79b235497872be027b3a9eddea0b0ec0d85f53d7031ff33ef5f7af10bdd2f",
+      "status": "stored",
+      "member": "work/preHD/forest.gdshader"
+    },
+    {
+      "path": "work/preHD/jet.gdshader",
+      "bytes": 541,
+      "sha256": "60a674b560f700d4715667b08891b0002e8077244ad025bddbecbbd6d9fcde6b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/jet.gdshader"
+    },
+    {
+      "path": "work/preHD/land.gdshader",
+      "bytes": 4396,
+      "sha256": "56b45a02d69fbe0c97a0ac80d86f2105f74462681279b6f9b89e9f9ac70292fc",
+      "status": "same_sha",
+      "member": "work/r1625/land.gdshader"
+    },
+    {
+      "path": "work/preHD/lichen.gdshader",
+      "bytes": 1015,
+      "sha256": "82d1d0dbcf2be898ba618393564ea74044695897f7c0d0f04b6db1c94e72afe4",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/lichen.gdshader"
+    },
+    {
+      "path": "work/preHD/moors.gdshader",
+      "bytes": 1217,
+      "sha256": "9ebca2873bc00a9cce1a73bbf2e90fbd743ae45d39ca75fe05865609d72ff4c5",
+      "status": "covered_by_companion",
+      "reference": "work/NorthBack/moors.gdshader"
+    },
+    {
+      "path": "work/preHD/nature.gdshader",
+      "bytes": 774,
+      "sha256": "1448a4ce8415e00c55ce8c2f3010080395ef83bba9ede473158b877f234d873d",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/nature.gdshader"
+    },
+    {
+      "path": "work/preHD/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/preHD/quarter.gdshader",
+      "bytes": 4563,
+      "sha256": "1e7d153c1f9bac3c50a697256dd58c4de533c46ba442bfe1dd715d3e760e37af",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/quarter.gdshader"
+    },
+    {
+      "path": "work/preHD/ridge.gdshader",
+      "bytes": 1346,
+      "sha256": "c92560aa964cce1f95b5433cb3d11d0c6c811375b201ce604620e3efe5511743",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/ridge.gdshader"
+    },
+    {
+      "path": "work/preHD/rill.gdshader",
+      "bytes": 2250,
+      "sha256": "a52ca8e172623a22a21893da25437f59a136fe8272370efd1864a7714fd6a39d",
+      "status": "same_sha",
+      "member": "work/r1625/rill.gdshader"
+    },
+    {
+      "path": "work/preHD/sandstone.gdshader",
+      "bytes": 882,
+      "sha256": "9568312f5b68b3a00a37bd3a2ae01827bde7a9549e94ddc6ef1e391dfad3783c",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sandstone.gdshader"
+    },
+    {
+      "path": "work/preHD/sedge.gdshader",
+      "bytes": 454,
+      "sha256": "f6ff1d4051e5823b0f241f42b1a7e60ff611450251360b1240191cb5e181ba1b",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/sedge.gdshader"
+    },
+    {
+      "path": "work/preHD/silkgrass.gdshader",
+      "bytes": 1136,
+      "sha256": "8d1ecaf98abebbc99c1874672f6b2b1768e560da9b8b9f792818d4aba5117909",
+      "status": "same_sha",
+      "member": "work/r1625/silkgrass.gdshader"
+    },
+    {
+      "path": "work/preHD/spray.gdshader",
+      "bytes": 925,
+      "sha256": "b7a357fe8155822b9882a7488e12344f9df6ddb0a82da68547ddabcd4777c943",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/spray.gdshader"
+    },
+    {
+      "path": "work/preHD/steppe.gdshader",
+      "bytes": 4640,
+      "sha256": "c52fa31120b89e4126f12f3b908f55e437b7221ebf8c80a360cec9590e8a73e9",
+      "status": "same_sha",
+      "member": "work/r1625/steppe.gdshader"
+    },
+    {
+      "path": "work/preHD/timber.gdshader",
+      "bytes": 2530,
+      "sha256": "113a3d0eef1588b3dacb0f2f261dcfb780708ec6c34b9821f47b2b6ca34c0284",
+      "status": "covered_by_companion",
+      "reference": "work/bak43/timber.gdshader"
+    },
+    {
+      "path": "work/preHD/walk.gd",
+      "bytes": 31612,
+      "sha256": "97720d2a62e9f8036340eaaa9f678a03a66082b4fc8833ac8168b2597619b05d",
+      "status": "covered_by_companion",
+      "reference": "work/bak39/walk.gd"
+    },
+    {
+      "path": "work/preHD/water.gdshader",
+      "bytes": 2459,
+      "sha256": "89ebf0249120dd8cb06adf606d794a13f785fa5c2bd5a50e07f14612c30d6123",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/water.gdshader"
+    },
+    {
+      "path": "work/preHD/windarch.gdshader",
+      "bytes": 826,
+      "sha256": "42ed7451deb46f7cebeb327581362a0adbaff3c47effb5bfaf9a88ecdf664ef5",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/windarch.gdshader"
+    },
+    {
+      "path": "work/bak37/commons.gd",
+      "bytes": 47422,
+      "sha256": "079923f7457ff2d5e625389e472e886927645c81f315ee29bbdd4d6033766317",
+      "status": "stored",
+      "member": "work/bak37/commons.gd"
+    },
+    {
+      "path": "work/bak37/outcrop.gdshader",
+      "bytes": 2194,
+      "sha256": "354d105e558d615042cc657682e312fc3a69b7832de7f63a877af079463ec944",
+      "status": "stored",
+      "member": "work/bak37/outcrop.gdshader"
+    },
+    {
+      "path": "work/bak37/project.godot",
+      "bytes": 255,
+      "sha256": "cd19fc5a607972a26e44c2963593c2acf031548cbef23e04eb3514292439cb28",
+      "status": "stored",
+      "member": "work/bak37/project.godot"
+    },
+    {
+      "path": "work/bak37/silkgrass.gdshader",
+      "bytes": 3482,
+      "sha256": "5deb5ae2f9834662c4ea5cb1ea04e81bc3610829585002bdfbec40e321b77432",
+      "status": "stored",
+      "member": "work/bak37/silkgrass.gdshader"
+    },
+    {
+      "path": "work/leafBackup/commons.gd",
+      "bytes": 26309,
+      "sha256": "731d1d0725444674a2bc6c2434afecdd364c87bfdfe882a6accf9a311419016a",
+      "status": "stored",
+      "member": "work/leafBackup/commons.gd"
+    },
+    {
+      "path": "work/leafBackup/duel.gd",
+      "bytes": 20537,
+      "sha256": "1d93f2cad11a9bdb0b3f71005e1dd6e160daffebb13a62b867833fd91bb89bfd",
+      "status": "stored",
+      "member": "work/leafBackup/duel.gd"
+    },
+    {
+      "path": "work/leafBackup/forest.gdshader",
+      "bytes": 1374,
+      "sha256": "851c37b0d1302f4d7539e1f2ea2557772b8e2a98b68c5592792c103d0c60975d",
+      "status": "stored",
+      "member": "work/leafBackup/forest.gdshader"
+    },
+    {
+      "path": "work/leafBackup/project.godot",
+      "bytes": 205,
+      "sha256": "61796c2260f3438e99c12e8c44d199204192c7e501b2b4d907227d1d079231e0",
+      "status": "covered_by_companion",
+      "reference": "outputs/Court/Walk/project.godot"
+    },
+    {
+      "path": "work/SaveBefore/duel.gd",
+      "bytes": 25965,
+      "sha256": "f8e1a156fdb998ce91748d697544e9c5005c2158edbf03ad2d544b689b276640",
+      "status": "stored",
+      "member": "work/SaveBefore/duel.gd"
+    },
+    {
+      "path": "work/SaveBefore/project.godot",
+      "bytes": 289,
+      "sha256": "c6049430b3f4ab168bb87477bd1e3d71425c60ad47c71df9357f06e4a8513d3a",
+      "status": "stored",
+      "member": "work/SaveBefore/project.godot"
+    },
+    {
+      "path": "work/SaveBefore/vitals.gd",
+      "bytes": 2845,
+      "sha256": "038c0e686440779875d4fafa04d3fb7fea91030d42bc106003c834a8f35961ed",
+      "status": "covered_by_companion",
+      "reference": "work/ArtsBefore/vitals.gd"
+    },
+    {
+      "path": "work/SaveBefore/walk.gd",
+      "bytes": 33763,
+      "sha256": "3ef1782227d91f474a4696cf63cc759ed5db988b1be1eb0b23886f84de57afbc",
+      "status": "stored",
+      "member": "work/SaveBefore/walk.gd"
+    },
+    {
+      "path": "work/BeforeTraverse/atlas_water.gdshader",
+      "bytes": 1715,
+      "sha256": "5f38d657f3853cc5b1c81fd870d3d0b6fa2050d233b932535b79fe0e5fa46562",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/atlas_water.gdshader"
+    },
+    {
+      "path": "work/BeforeTraverse/commons.gd",
+      "bytes": 72745,
+      "sha256": "e0085b74e670db23084ff4b4f399b35bc15b037f0d49b7c6a6d7c212274aeb8f",
+      "status": "covered_by_companion",
+      "reference": "work/BeforeF/commons.gd"
+    },
+    {
+      "path": "work/BeforeTraverse/duel.gd",
+      "bytes": 23475,
+      "sha256": "016a552bc4b38ca913023433ea557ad0789e050daff0b06c06398258f158aa65",
+      "status": "stored",
+      "member": "work/BeforeTraverse/duel.gd"
+    },
+    {
+      "path": "work/BeforeTraverse/forest.gdshader",
+      "bytes": 5500,
+      "sha256": "2d82bd8868b53ab6503f5c0736448a92253a5e153b57d5552bdf6a77b973c611",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/forest.gdshader"
+    },
+    {
+      "path": "work/BeforeTraverse/grove.gdshader",
+      "bytes": 3878,
+      "sha256": "d256067a8715258c20b67090b8bf6ca07130875da40244770346d59e11db784c",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/grove.gdshader"
+    },
+    {
+      "path": "work/BeforeTraverse/project.godot",
+      "bytes": 289,
+      "sha256": "c6049430b3f4ab168bb87477bd1e3d71425c60ad47c71df9357f06e4a8513d3a",
+      "status": "same_sha",
+      "member": "work/SaveBefore/project.godot"
+    },
+    {
+      "path": "work/BeforeTraverse/silkgrass.gdshader",
+      "bytes": 4600,
+      "sha256": "589732c340927a48d0c38f77495701f1c32fb0c4aa37686552fcdb5cce1fb983",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/silkgrass.gdshader"
+    },
+    {
+      "path": "work/BeforeTraverse/steppe.gdshader",
+      "bytes": 19190,
+      "sha256": "5337e65ef84f7d7473675d005dacc76781f6d76245df0d96a2c5ff89793e43f2",
+      "status": "covered_by_companion",
+      "reference": "work/BeforeTraverse/steppe.gdshader"
+    },
+    {
+      "path": "work/Net14/anchors.gd",
+      "bytes": 3651,
+      "sha256": "12130b63adae30f0fe4194e372b51f1a83ddfa1f9781c1422285e5f7302c4bae",
+      "status": "covered_by_companion",
+      "reference": "work/Net14/anchors.gd"
+    },
+    {
+      "path": "work/Net14/Bake.gd",
+      "bytes": 1000,
+      "sha256": "44e40c74b2b8b043a853b104854311bc2ab55792e6cc7bd59d258dd36c07fdf8",
+      "status": "covered_by_companion",
+      "reference": "work/Net14/Bake.gd"
+    },
+    {
+      "path": "work/Net14/grid.raw",
+      "bytes": 640000,
+      "sha256": "c0378f29b1814962cec3c062c0f5c5d3382427ffe95680131ff6be92784dd2a8",
+      "status": "stored",
+      "member": "work/Net14/grid.raw"
+    },
+    {
+      "path": "work/Net14/height.raw",
+      "bytes": 11316496,
+      "sha256": "bf6e988b38f47985a00d19d49cb39a66458ab56fbc22ee118fe3d7fd5141fc7d",
+      "status": "stored",
+      "member": "work/Net14/height.raw"
+    },
+    {
+      "path": "work/Net14/land_chart.gd",
+      "bytes": 2519,
+      "sha256": "6791888346153f8e3d6fbc2b94862de63364c963d2a9563da037dede7153b1ba",
+      "status": "covered_by_companion",
+      "reference": "work/Net10/land_chart.gd"
+    },
+    {
+      "path": "work/Net14/mask.raw",
+      "bytes": 640000,
+      "sha256": "d11b90404d03f6179f3706c292d6a8b7852ff9df887aee913d8236b70d43d804",
+      "status": "stored",
+      "member": "work/Net14/mask.raw"
+    },
+    {
+      "path": "work/Net14/territory.gd",
+      "bytes": 2437,
+      "sha256": "6446c6782b639f2a7f28a9ba9199ccbdf9758273b08a14f79d1ea1d5e47539d1",
+      "status": "covered_by_companion",
+      "reference": "work/Net10/territory.gd"
+    },
+    {
+      "path": "work/Net14/View.gd",
+      "bytes": 375,
+      "sha256": "5fe3f8eb0d02341ed19b911340d11c49c620944856255d1ca0b7784c45ad2904",
+      "status": "covered_by_companion",
+      "reference": "work/Net14/View.gd"
+    },
+    {
+      "path": "outputs/Gemini-Handoff.zip/交接文档.md",
+      "bytes": 38256,
+      "sha256": "7620a3c2459b170df51112e01c8029c3bdeedb2a83c504acbbc9345c285313ea",
+      "status": "stored",
+      "member": "historical-handoffs/Qinglan-V2-AI-Handoff.redacted.md",
+      "original_sha256": "8288f974eb2d6891887543c65ccab7a2486965c0c1d3c949eecddad3a1f8223e",
+      "original_bytes": 38328,
+      "review": "historical project handoff, absolute local profile paths replaced by placeholders"
+    }
+  ],
+  "source_wrappers": [
+    {
+      "archive": "outputs/Gemini-Handoff.zip",
+      "member": "交接文档.md",
+      "sha256": "8288f974eb2d6891887543c65ccab7a2486965c0c1d3c949eecddad3a1f8223e",
+      "status": "stored_redacted",
+      "bytes": 38328,
+      "reference": "historical-handoffs/Qinglan-V2-AI-Handoff.redacted.md"
+    },
+    {
+      "archive": "outputs/Gemini-Handoff.zip",
+      "member": "Run-West.ps1",
+      "sha256": "e0f440e07d096fa40a5a4d762fa79648c20d40c1394fc8dc3d7d7afc8e582b31",
+      "status": "covered_by_companion",
+      "reference": "outputs/Gemini/Run-West.ps1"
+    },
+    {
+      "archive": "outputs/Gemini-Handoff.zip",
+      "member": "stats.py",
+      "sha256": "307e390982060851ab9043673ef8821fff360ddb429cc60e62fd3d3147aa6758",
+      "status": "covered_by_companion",
+      "reference": "outputs/Gemini/stats.py"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "FiveJian.blend",
+      "sha256": "34c42d5d2377b82e5d95d982d1a7d34ba7be43219c24486f0b136b92a7d85c13",
+      "status": "covered_by_companion",
+      "reference": "outputs/Swords/FiveJian.blend"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "JinChi.glb",
+      "sha256": "eecec4ef7396861abbbffeb6fb12fd515bf2d4dec675284729ddc781fff3fc6e",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/JinChi.glb"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "JinDai.glb",
+      "sha256": "79e7054dda7087999116365cecdd745051cc2ce19dbdab68b5c0393d39d930ef",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/JinDai.glb"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "JinLian.glb",
+      "sha256": "d0e870a084c6e75d399071e736aab90c7ffb4aacf9139fb3ce202246f01506c2",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/JinLian.glb"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "JinYan.glb",
+      "sha256": "ed46ff4defd1db6f488a02f03cf238186338aeea3948f00f5a7726d3fd14b4ff",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/JinYan.glb"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "JinYue.glb",
+      "sha256": "0b24ae220971a721e04099cc6d790538c0c1e23d5744fc07607027f7af877750",
+      "status": "covered_by_companion",
+      "reference": "outputs/Hamlet/Walk/JinYue.glb"
+    },
+    {
+      "archive": "outputs/Swords/FiveJian.zip",
+      "member": "forge.py",
+      "sha256": "efcdcffd1cc5ed4aa5d6615a1b6b718354bce6f27ad90363574db0f1e8fd799c",
+      "status": "covered_by_companion",
+      "reference": "work/Swords/forge.py"
+    }
+  ],
+  "notes": "No historical script execution. Source paths relative to local game project. Packet contains only reviewed prior scripts, generated vegetation resource and procedural terrain grid data."
+}

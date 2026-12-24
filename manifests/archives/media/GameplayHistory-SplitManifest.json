@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "chunk_bytes": 100663296,
+  "archives": [
+    {
+      "file": "GameplayHistory-SourceClips.zip",
+      "size": 511889500,
+      "sha256": "0bc1d1099f987b9d0c6a49de1868102795583bd5bd6026ded5d7dc0812626f11",
+      "parts": [
+        {
+          "index": 1,
+          "file": "GameplayHistory-SourceClips.zip.part001",
+          "size": 100663296,
+          "sha256": "b2e3088d9490b988f91c58a4f72fb9018c6bc6b49bbcaa66e2ad71226276ff24"
+        },
+        {
+          "index": 2,
+          "file": "GameplayHistory-SourceClips.zip.part002",
+          "size": 100663296,
+          "sha256": "02f453385dfad921b4a3cbc9e4f25399d67c9b69cded2cb10b6053ec23282aa2"
+        },
+        {
+          "index": 3,
+          "file": "GameplayHistory-SourceClips.zip.part003",
+          "size": 100663296,
+          "sha256": "ffe2e191aed3f5ba63d50e28aa3ad0a63d4171f5afbd495ae2589206dc72e3da"
+        },
+        {
+          "index": 4,
+          "file": "GameplayHistory-SourceClips.zip.part004",
+          "size": 100663296,
+          "sha256": "768aeca9c9c42ef897d938b0eb087945dfc55603730c4a8a1ab29792ba4f970e"
+        },
+        {
+          "index": 5,
+          "file": "GameplayHistory-SourceClips.zip.part005",
+          "size": 100663296,
+          "sha256": "fe94417cc7aa26672d9d34a2d56e8f09cab1f4eef54f84e327d631ec45f34ff6"
+        },
+        {
+          "index": 6,
+          "file": "GameplayHistory-SourceClips.zip.part006",
+          "size": 8573020,
+          "sha256": "6d53b1e09580dcb7473330bbd790602744b4068d8d3c79afa58b5f989aa993e5"
+        }
+      ]
+    },
+    {
+      "file": "GameplayHistory-FinalVideos.zip",
+      "size": 1054422055,
+      "sha256": "b3f8da81610b8ece45e310f48fab69bf057308e08cdbaf08a23c7aa1e2575dd0",
+      "parts": [
+        {
+          "index": 1,
+          "file": "GameplayHistory-FinalVideos.zip.part001",
+          "size": 100663296,
+          "sha256": "831467b1de3a97bc8a34b0289e6c3236b01302a94579abb7a3f05cf2a1e81bd7"
+        },
+        {
+          "index": 2,
+          "file": "GameplayHistory-FinalVideos.zip.part002",
+          "size": 100663296,
+          "sha256": "31329c6125c88ed7e51683fd3f7d4b3ca7330630aa8f50c1c2df8a964720eb37"
+        },
+        {
+          "index": 3,
+          "file": "GameplayHistory-FinalVideos.zip.part003",
+          "size": 100663296,
+          "sha256": "185e8442c8fdbf498ea110af6926b4b2632848a3609c888266b0012ffd4ed3b0"
+        },
+        {
+          "index": 4,
+          "file": "GameplayHistory-FinalVideos.zip.part004",
+          "size": 100663296,
+          "sha256": "4084da1a0b6ea7a315198413710c0b3d65bf43b52818e1042117b97a246c7e29"
+        },
+        {
+          "index": 5,
+          "file": "GameplayHistory-FinalVideos.zip.part005",
+          "size": 100663296,
+          "sha256": "a8f177f014c5c64b63f3b681d9036992490c5fb46833def5fd25c9a911824c87"
+        },
+        {
+          "index": 6,
+          "file": "GameplayHistory-FinalVideos.zip.part006",
+          "size": 100663296,
+          "sha256": "b0270d7278efb9362c54a78884a9b006c6a36147c06f4bbcc8eacd9fd16499bd"
+        },
+        {
+          "index": 7,
+          "file": "GameplayHistory-FinalVideos.zip.part007",
+          "size": 100663296,
+          "sha256": "90331b0385efd8299a4e5d16b7ad67edf82589e0b754d81c1d11737c4be084c1"
+        },
+        {
+          "index": 8,
+          "file": "GameplayHistory-FinalVideos.zip.part008",
+          "size": 100663296,
+          "sha256": "9c9ac82d1f1507aef19ead4a1f396930589208eb56371fe443bf3c27a2e8f969"
+        },
+        {
+          "index": 9,
+          "file": "GameplayHistory-FinalVideos.zip.part009",
+          "size": 100663296,
+          "sha256": "2ee02c2a52c3261682926cee75724d45445011d274220da5cfbb200bfcd48cc3"
+        },
+        {
+          "index": 10,
+          "file": "GameplayHistory-FinalVideos.zip.part010",
+          "size": 100663296,
+          "sha256": "86a4f94c89f83ac42b9ed1b6ca2eff62651e869cf800216119cf765d037c123a"
+        },
+        {
+          "index": 11,
+          "file": "GameplayHistory-FinalVideos.zip.part011",
+          "size": 47789095,
+          "sha256": "2b469677e69a2cf3293587b26559e1d975fab6a3d0d276c7476efb5fd3cdabb8"
+        }
+      ]
+    }
+  ]
+}
