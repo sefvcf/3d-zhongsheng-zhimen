@@ -207,10 +207,10 @@ func rock_collision(m):
  hit.shape=rock_shapes[m.mesh]
  body.add_child(hit)
  m.add_child(body)
-func crags(fir,slate,clay):
+func crags(fir,slate,clay,physics_only=false):
  var r=RandomNumberGenerator.new()
  r.seed=79361
- var broad=load("res://Camphor.glb")
+ var broad=null if physics_only else load("res://Camphor.glb")
  var blocks=[]
  for j in 5:blocks.append(load("res://Crag%d.glb"%j))
  for i in 3:
@@ -233,7 +233,12 @@ func crags(fir,slate,clay):
     for m in rock.find_children("*","MeshInstance3D",true,false):
      m.material_override=clay if i==1 else slate
      if size>.76:rock_collision(m)
-   for t in 8:
+    if physics_only:
+     for m in rock.find_children("*","MeshInstance3D",true,false):
+      for body in m.get_children():
+       if body is StaticBody3D:body.reparent(self,true)
+     rock.free()
+   for t in (0 if physics_only else 8):
     var p=c+Vector2(sin(t*4.19+k)*a.w*1.28,-a.w*(.73+.42*cos(t*1.64))).rotated(-angle)
     if p.distance_to(CENTERS[i])<55.:continue
     var chip=stones[t%3].instantiate()
@@ -248,7 +253,7 @@ func crags(fir,slate,clay):
     var pos=c+Vector2((a.w+3.+j*3.85)*(-1 if k%2==0 else 1),r.randf_range(-4.,6.)+2.8).rotated(-angle)
     if pos.distance_to(CENTERS[i])<58. or bed(pos.x,pos.y)<5.:continue
     var pine=(j+k)%3==1 and i!=1
-    var tree=(fir if pine else broad).instantiate()
+    var tree=Node3D.new() if physics_only else (fir if pine else broad).instantiate()
     add_child(tree)
     var scale_factor=r.randf_range(.74,1.42)*(1.12 if j==0 else .88)
     tree.position=Vector3(pos.x,surface(pos.x,pos.y)-.28,-pos.y)
@@ -262,6 +267,7 @@ func crags(fir,slate,clay):
     col.shape.radius=.31*scale_factor
     col.shape.height=4.5
     trunk.add_child(col)
+    if physics_only:tree.free()
 func rise(x,d):
  var u=x+38.*sin(d*.013)
  var v=d+29.*sin(x*.015)

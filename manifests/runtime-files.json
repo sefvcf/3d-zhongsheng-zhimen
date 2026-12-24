@@ -222,8 +222,8 @@
     },
     {
       "path": "outputs/Hamlet/Walk/commons.gd",
-      "size": 77142,
-      "sha256": "b256bef72000ffded9ec7b12224b6c16e31f7caff026d28348681272ce09a801",
+      "size": 77481,
+      "sha256": "03a8d0668a599f9095a93e1342f9cc399d60a7da2b064243af56136fbffb1dbf",
       "storage": "git"
     },
     {
@@ -306,8 +306,8 @@
     },
     {
       "path": "outputs/Hamlet/Walk/duel.gd",
-      "size": 40903,
-      "sha256": "1fcf88b821ad69605e738e5e240c83e0edefe8eca62b6ed6ae8ae81beca93076",
+      "size": 41157,
+      "sha256": "6aba56c35b84d186f2fa531f645938f829897712c93fd76f8bacb55bb7a24909",
       "storage": "git"
     },
     {
@@ -1374,8 +1374,8 @@
     },
     {
       "path": "outputs/Hamlet/Walk/runtime/conduct.gd",
-      "size": 9863,
-      "sha256": "66494477b3dcdbd771d06d479aa95ac5d360ce8fb052f03093af3d259731a65c",
+      "size": 10512,
+      "sha256": "017e0d5b7aaf3ce99ebccca1922a7095b1d9cf230d33a2c750e9298503bedea4",
       "storage": "git"
     },
     {
@@ -1422,14 +1422,14 @@
     },
     {
       "path": "outputs/Hamlet/Walk/runtime/field_link.gd",
-      "size": 9796,
-      "sha256": "03fd77e9d3ca1cfd54538eb08b1c31baf3ef38c55a0e3834c5f9c26751b14484",
+      "size": 13216,
+      "sha256": "30f1e48ecaf7d04ceadb12a270c9921a96dd88e6129836b74f70cdd59020ea31",
       "storage": "git"
     },
     {
       "path": "outputs/Hamlet/Walk/runtime/field_wolf.gd",
-      "size": 3765,
-      "sha256": "8bcd30239aff85e9d1c1e30174fe3f2a5e529579033b8cd8e127517bbd695ea1",
+      "size": 3800,
+      "sha256": "23233b0c961852322d4ab48c3696fc0d77ea2b0c5181c8420dd77f0ff48d9b5e",
       "storage": "git"
     },
     {
@@ -1518,8 +1518,8 @@
     },
     {
       "path": "outputs/Hamlet/Walk/runtime/river_root.gd",
-      "size": 8314,
-      "sha256": "72d7d17e301d61e48dcce93f19b104e469722a07320e3a9a02a348ac7b264252",
+      "size": 8736,
+      "sha256": "7d33594d63cb4d21d2af3e686245b92886cb567f53d51cb5284293d2aeceb039",
       "storage": "git"
     },
     {
@@ -2854,5 +2854,7 @@
       "sha256": "8ebbe6da12a97d420d71c03f2c9e98d51556f47533201b2d272d364a7dd7e654",
       "storage": "git"
     }
-  ]
+  ],
+  "source_snapshot": "development-2026-12-24",
+  "source_base_commit": "6d5fd2de50f5f925e0ee2e1e9d691c12289216ad"
 }

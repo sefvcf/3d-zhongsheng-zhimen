@@ -19,6 +19,7 @@ var probe=0.
 var engaged=false
 var path=PackedVector3Array()
 var progress=0.
+var tangent=Vector3.ZERO
 var forms=["束流","水幕","水球"]
 
 func surface_at(p,q):
@@ -143,6 +144,7 @@ func cycle(g,c):
 		shape=(shape+1)%3
 		g.inform("引水 · "+forms[shape]+" · 左键凝冰")
 	elif c.id=="wood":
+		c.caught={}
 		var old=tree
 		finish(g)
 		start(g,c,old)
@@ -220,6 +222,12 @@ func flow(g,c,dt):
 		if c.origin.distance_to(tree.global_position)>18. or not tree.is_visible_in_tree():
 			c.stop(g)
 			return
+		var toward_tree=tree.global_position-c.origin
+		toward_tree.y=0.
+		var contact=tree.global_position+Vector3.UP*2.-toward_tree.normalized()*maxf(.8,tree.scale.x*.66)
+		if not g.clear_line(c.origin,contact):
+			c.stop(g)
+			return
 		var root=rest.origin
 		var dir=c.center-root
 		dir.y=0
@@ -250,6 +258,7 @@ func flow(g,c,dt):
 		g.prairie.water.set_shader_parameter("intake",Vector3(water.x,water.z,stored*.103))
 	var elbow=c.origin+c.forward.cross(Vector3.UP)*.61
 	var tip=c.center
+	var obstructed=false
 	for i in 25:
 		var u=i/24.*progress
 		var part=minf(1.,u*2.)
@@ -263,13 +272,15 @@ func flow(g,c,dt):
 		if i>0:
 			var clipped=c.clip(g,path[-1],pt)
 			if clipped.distance_to(pt)>.03:
+				obstructed=true
 				path.append(clipped)
 				break
 		path.append(pt)
 	liquid.flow(path,c.elapsed,shape,stored,c.focus)
-	if c.focus and progress>=1. and path.size()==25:freeze(g,path[-1])
+	if c.focus and progress>=1. and not obstructed and path.size()==25:freeze(g,path[-1])
 
 func closest(pos):
+	tangent=Vector3.ZERO
 	var near=Vector3.INF
 	if path.size()<2:return near
 	if water.is_finite() and shape==2:return path[-1]
@@ -278,5 +289,7 @@ func closest(pos):
 		var b=path[j]
 		if a.distance_squared_to(b)<.00001:continue
 		var pt=Geometry3D.get_closest_point_to_segment(pos,a,b)
-		if pt.distance_squared_to(pos)<near.distance_squared_to(pos):near=pt
+		if pt.distance_squared_to(pos)<near.distance_squared_to(pos):
+			near=pt
+			tangent=Vector3(b.x-a.x,0.,b.z-a.z).normalized()
 	return near

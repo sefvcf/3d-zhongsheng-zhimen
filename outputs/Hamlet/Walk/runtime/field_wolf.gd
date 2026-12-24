@@ -20,6 +20,7 @@ func packet(tick):
 	return {"tick":tick,"pos":pos,"face":face,"hp":hp,"burn":burn,"hits":hits,"dots":dots,"bites":bites,"windup":windup,"stagger":stagger}
 
 func clear_ground(net,a,b):
+	if net.blocked(a,b):return false
 	var n=ceili(a.distance_to(b)*4.)
 	for i in range(1,n):
 		var p=a.lerp(b,float(i)/n)

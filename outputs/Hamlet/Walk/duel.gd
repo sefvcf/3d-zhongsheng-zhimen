@@ -392,7 +392,12 @@ func _notification(what):
   if field_link:field_link.cancel_fire()
 func _input(e):
  if pause_ui.is_inside_tree() and pause_ui.handle(e):return
- if field_link and field_link.fire_event(e):return
+ if field_link:
+  if e is InputEventKey and e.pressed and e.keycode==KEY_ALT:
+   var instant=axes()
+   field_link.desired=Vector2(instant.x,-instant.z)
+   field_link.look=Vector2(-sin(yaw),cos(yaw))
+  if field_link.fire_event(e):return
  if live_run and (satchel.panel.visible or lingli_ui.is_modal_open()):
   conduct.stop(self)
  if live_run and e is InputEventKey and not e.pressed:
@@ -953,7 +958,8 @@ func _physics_process(dt):
   vitals.sync(dt)
   satchel.refresh()
   if notice_time>0:status.text=notice
- if lingli_ui:lingli_ui.sync_march(self,dt)
+ if field_link and lingli_ui:field_link.draw_status(self,dt)
+ elif lingli_ui:lingli_ui.sync_march(self,dt)
 func record():
  for i in 402:
   await RenderingServer.frame_post_draw

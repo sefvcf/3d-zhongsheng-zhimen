@@ -19,12 +19,42 @@ func open(host,ground=null):
 		terrain.heights.resize(841*841)
 		for i in terrain.heights.size():terrain.heights[i]=terrain.atlas[i*4]
 		terrain.shape_snow_pass()
+		terrain.crags(null,null,null,true)
 	elif ground:
 		ranger=load("res://Qingshan.scn")
 		multiplayer.connection_failed.connect(func():DisplayServer.window_set_title("青岚溪谷 · 未连接到本地野外服务器"))
 		multiplayer.server_disconnected.connect(func():DisplayServer.window_set_title("青岚溪谷 · 野外连接已断开"))
 		DisplayServer.window_set_title("青岚溪谷 · 正在连接本地野外")
+	if not host:
+		multiplayer.server_disconnected.connect(reset_preview)
+		multiplayer.connection_failed.connect(reset_preview)
 	return start(host,PORT)
+
+func reset_preview():
+	connected=false
+	synced=false
+	last_air=0
+	last_frame=-1
+	last_count=-1
+	desired=Vector2.ZERO
+	fire_stamp=0
+	release_seq=0
+	fan=false
+	reach=6.
+	elevation=0.
+	look=Vector2.UP
+	clear_actors()
+	for data in [positions,avatar,health,fires,wolf_state]:data.clear()
+
+func reconnect():
+	if server or connected or peer.get_connection_status()==MultiplayerPeer.CONNECTION_CONNECTING:return false
+	reset_preview()
+	peer.close()
+	multiplayer.multiplayer_peer=OfflineMultiplayerPeer.new()
+	peer=ENetMultiplayerPeer.new()
+	if peer.create_client("127.0.0.1",PORT)!=OK:return false
+	multiplayer.multiplayer_peer=peer
+	return true
 
 func join(id):
 	super.join(id)
@@ -36,6 +66,26 @@ func join(id):
 			at=Vector2(-1+2*slot,12)
 		positions[id]=at
 
+func blocked(a:Vector3,b:Vector3):
+	if a.is_equal_approx(b):return false
+	var ray=PhysicsRayQueryParameters3D.create(a,b)
+	ray.hit_from_inside=true
+	return not terrain.get_world_3d().direct_space_state.intersect_ray(ray).is_empty()
+
+# Match the grounded duel.gd player. Only prop colliders live in the host space.
+var sweep:PhysicsShapeQueryParameters3D
+func prop_stops(start:Vector3,finish:Vector3):
+	if sweep==null:
+		sweep=PhysicsShapeQueryParameters3D.new()
+		var capsule=CapsuleShape3D.new()
+		capsule.height=1.81
+		capsule.radius=.31
+		sweep.shape=capsule
+	sweep.transform=Transform3D(Basis.IDENTITY,start+Vector3.UP*.91)
+	sweep.motion=finish-start
+	var fractions=terrain.get_world_3d().direct_space_state.cast_motion(sweep)
+	return fractions.size()!=2 or fractions[0]<1.
+
 func world_step(p,step):
 	# Same surface triangles and pass relief as the streamed March mesh.
 	var h=terrain.surface(p.x,p.y)
@@ -44,6 +94,7 @@ func world_step(p,step):
 		var q=super.world_step(p,axis)
 		var y=terrain.surface(q.x,q.y)
 		if absf(y-h)<=axis.length()*1.0+.001:
+			if prop_stops(Vector3(p.x,h,-p.y),Vector3(q.x,y,-q.y)):continue
 			p=q
 			h=y
 	return p
@@ -127,6 +178,7 @@ func _exit_tree():
 # Local field preview. Only input intent crosses from client to host.
 var fires={}
 var effects={}
+var release_seq:int=0
 var held=false
 var fan=false
 var focused=false
@@ -135,6 +187,7 @@ var elevation=0.
 var fire_stamp=0
 
 func cancel_fire():
+	if held:release_seq+=1
 	held=false
 	focused=false
 
@@ -159,6 +212,9 @@ func field_step(id,step,dt):
 
 func fire_event(e):
 	if e is InputEventKey:
+		if e.keycode==KEY_F9:
+			if e.pressed and not e.echo:reconnect()
+			return true
 		if e.keycode==KEY_SPACE:
 			if connected and synced and e.pressed and not e.echo:request_jump.rpc_id(1)
 			return true
@@ -167,8 +223,9 @@ func fire_event(e):
 				dodge.rpc_id(1,desired.normalized() if desired.length()>.08 else look)
 			return true
 		if e.keycode==KEY_Q:
-			if not e.echo:held=e.pressed
-			if not held:focused=false
+			if not e.echo:
+				if e.pressed and connected and synced:held=true
+				else:cancel_fire()
 			return true
 		if e.keycode==KEY_ESCAPE:cancel_fire()
 	if e is InputEventMouseButton and held:
@@ -188,10 +245,19 @@ func leave(id):
 	encounter.forget(id)
 
 @rpc("any_peer","call_remote","unreliable_ordered",1)
-func fire_input(on:bool,wide:bool,focus:bool,dist:float,tilt:float):
+func fire_input(on:bool,wide:bool,focus:bool,dist:float,tilt:float,seq:int=0):
 	var id=multiplayer.get_remote_sender_id()
 	if not server or not fires.has(id) or not is_finite(dist) or not is_finite(tilt):return
 	var f=fires[id]
+	# Carry the last release across lost packets and same-frame re-presses.
+	if seq<f.get("seq",0):return
+	if seq!=f.get("seq",0):
+		f.seq=seq
+		f.release=false
+		f.warm=0.
+		if f.live:f.delay=.65
+		f.live=false
+		f.axis=Vector3.ZERO
 	f.stamp=frame_id
 	f.want=on
 	f.wide=wide
@@ -209,7 +275,7 @@ func fire_state(data:Dictionary,wolf:Dictionary):
 func _physics_process(dt):
 	super._physics_process(dt)
 	if not server:
-		if connected and frame_id%2==0:fire_input.rpc_id(1,held,fan,focused,reach,elevation)
+		if connected and frame_id%2==0:fire_input.rpc_id(1,held,fan,focused,reach,elevation,release_seq)
 		return
 	var updates={}
 	for id in positions:
@@ -250,7 +316,7 @@ func _physics_process(dt):
 			f.axis=f.axis.move_toward(goal,32.*dt)
 		else:f.axis=Vector3.ZERO
 		if frame_id%3==0:
-			updates[id]={"axis":f.axis,"live":f.live,"fan":f.wide,"focus":f.focus,"heat":f.heat,"spirit":f.spirit,"locked":f.locked}
+			updates[id]={"axis":f.axis,"live":f.live,"fan":f.wide,"focus":f.focus,"heat":f.heat,"spirit":f.spirit,"locked":f.locked,"release":f.release}
 	encounter.step(self,dt)
 	for id in updates:
 		if avatar[id].hurt:
@@ -258,7 +324,12 @@ func _physics_process(dt):
 			fires[id].live=false
 			fires[id].warm=0.
 			updates[id].live=false
-	if frame_id%3==0 and not updates.is_empty():fire_state.rpc(updates,encounter.packet(frame_id))
+	if frame_id%3==0 and not updates.is_empty():
+		var state=encounter.packet(frame_id)
+		for id in multiplayer.get_peers():
+			var remote=peer.get_peer(id)
+			if remote and remote.get_state()==ENetPacketPeer.STATE_CONNECTED:
+				fire_state.rpc_id(id,updates,state)
 
 func paint_fire(g,me,dt):
 	var stale=Time.get_ticks_msec()-fire_stamp>360
@@ -289,3 +360,26 @@ func paint_fire(g,me,dt):
 		c.visual.paint(c)
 
 
+
+# Temporary HUD projection. Do not persist network vitals in the local atlas.
+func draw_status(g,dt):
+	var panel=g.lingli_ui
+	var original=panel._state.status
+	var id=multiplayer.get_unique_id() if connected else 0
+	var fresh=connected and synced and avatar.has(id) and health.has(id) and fires.has(id) and Time.get_ticks_msec()-fire_stamp<360
+	var prior=g.hp
+	if fresh:
+		var f=fires[id]
+		var a=avatar[id]
+		g.hp=health[id]
+		panel._state.status={"spirit":int(f.spirit),"stamina":int(a.energy)}
+		var state=("过热 · 松开 Q" if f.release else "过热 · 冷却中") if f.locked else ("受击中断" if a.hurt else ("闪避中" if a.roll else ("控焰" if f.live else "待机")))
+		if not f.locked and f.get("release",false):state="松开 Q 再控焰"
+		g.status.text="野外同行    %s    热量 %d%%"%[state,roundi(f.heat*100.)]
+	else:
+		panel._state.status={"spirit":0,"stamina":0}
+		g.hp=0
+		g.status.text="等待服务器同步 · 数值暂不可用" if connected else "未连接 · F9 重新加入"
+	panel.sync_march(g,dt)
+	panel._state.status=original
+	g.hp=prior

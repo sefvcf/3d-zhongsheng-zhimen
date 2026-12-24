@@ -241,9 +241,16 @@ func affect(g,e,dt):
 	if nature.engaged:
 		if id=="water":radius=[.95,1.84,1.47][nature.shape]
 		elif pos.distance_to(nature.path[-1])>1.5:radius=.77
+	if id=="wood" and not caught.is_empty():
+		if caught.hp<=0 or not is_instance_valid(caught.node) or not g.pack.has(caught):
+			caught={}
+		elif caught==e and gap>(6. if focus else radius):
+			caught={}
 	var pulling=id=="wood" and focus and caught==e
 	if gap>radius and not pulling:return
-	if not g.clear_line(origin,pos) or not g.clear_line(point,pos):return
+	if not g.clear_line(origin,pos) or not g.clear_line(point,pos):
+		if id=="wood" and caught==e:caught={}
+		return
 	var ready=lockouts.get(e.node,0.)<=elapsed
 	var power=.33
 	match id:
@@ -267,7 +274,9 @@ func affect(g,e,dt):
 				e.phase=0
 			else:
 				var dir=forward
-				if nature.engaged and nature.shape==2:dir=(pos-nature.path[-1]).normalized()
+				if nature.engaged:
+					if nature.shape==2:dir=(pos-nature.path[-1]).normalized()
+					elif not nature.tangent.is_zero_approx():dir=nature.tangent
 				dir.y=0.
 				g.weave.displace(g,e,dir.normalized(),dt*4.5)
 			power=.21
