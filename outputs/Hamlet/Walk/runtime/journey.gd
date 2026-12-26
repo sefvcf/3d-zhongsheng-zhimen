@@ -290,3 +290,23 @@ func checkpoint() -> bool:
 		push_error("角色存档替换失败")
 		return false
 	return true
+
+func wearing(i):
+	return bag.has("trail") and i in bag.trail.wear
+
+func evade() -> bool:
+	if not wearing(3) or test_has_stamina():return super.evade()
+	if stamina<17 or exhausted:return false
+	stamina-=17
+	stamina_delay=.85
+	exhausted=stamina<1
+	return true
+
+func tick(dt:float,sprint:bool)->bool:
+	var before=stamina
+	var fast=super.tick(dt,sprint)
+	if fast and wearing(2) and not test_has_stamina():
+		stamina=maxf(0,before-12*dt)
+		exhausted=stamina<=0
+	if wearing(4) and spirit_delay<=0:spirit=minf(100,spirit+3*dt)
+	return fast

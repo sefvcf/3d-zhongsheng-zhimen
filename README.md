@@ -1,3 +1,5 @@
+> **2026-12-26 开发快照** · 基于 12 月 24 日开发分支，补齐战斗、行囊、成长、工坊与狼群逻辑。运行 `python tools/restore_assets.py` 恢复十个大模型并校验 477 个工程文件。按 J 切换工坊、商路与身份。角色和场景的 [Blender 可编辑源文件及历史资料](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/dev-assets-2026-12-26) 单独下载，运行游戏无需下载这些美术原件。旧版 EXE 不含本次源码更新。以下为此前快照的说明。
+
 > **开发源码分支：2026-12-24。** 对照 [开发快照说明](docs/development-2026-12-24.md)。正式版 EXE 对应原发行标签，不是本分支的新导出。
 
 # 3D 众生之门 · Qinglan

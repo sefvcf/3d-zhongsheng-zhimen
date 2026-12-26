@@ -171,8 +171,12 @@ var pace=0.
 var blade_count=5
 func clear_line(a,b):
  return get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,[player.get_rid()])).is_empty()
+const Trail=preload("res://runtime/depth/trail.gd")
 func hit_target(e,amount):
  if e.hp<=0:return
+ if live_run and not field_link:
+  var t=Trail.init(vitals.bag)
+  amount=roundi(amount*(1.+(.16 if 1 in t.wear else (.08 if 0 in t.wear else 0.))+(.1 if t.role==1 else 0.)))
  e.hp=maxi(0,e.hp-amount)
  e.stun=.13
  if live_run and not touring:
@@ -185,6 +189,15 @@ func hit_target(e,amount):
   e.burn=0
   e.node.hide()
   e.cd=18.
+  if live_run and not field_link and not e.get("dev_spawned",false) and not vitals.test_session:
+   var loot=Trail.init(vitals.bag)
+   Trail.gain(loot,1)
+   Trail.add(loot,3,1)
+   if e.boss or int(loot.xp[1])%5==0:
+    Trail.add(loot,4,1)
+    inform("霜牙 +1   月髓 +1    J 工坊")
+   else:inform("霜牙 +1    J 工坊")
+   vitals.checkpoint()
   if e.boss and not e.get("dev_spawned",false):won=true
 func take_hit(incoming,dir,attacker=null):
  if live_run and not field_link and vitals.test_is_invulnerable():return
@@ -198,6 +211,7 @@ func take_hit(incoming,dir,attacker=null):
  hurt=.38
  recoil=dir.normalized()
  var loss=vitals.damage(incoming) if live_run else incoming
+ if live_run and 5 in Trail.init(vitals.bag).wear:loss=maxi(1,roundi(loss*.88))
  if live_run and vitals.bag.worn:loss=maxi(1,roundi(loss*.8))
  hp-=maxi(1,roundi(loss*.4)) if arts.ward>0 else loss
  spark(player.position+Vector3.UP,Color("ff5437"))
@@ -625,6 +639,7 @@ func fly(dt):
   if s.mode==3 and (o.position.distance_to(home)<.09 or s.return_age>1.65):
    store_sword(s)
    s.mode=0
+const Hunt=preload("res://runtime/depth/hunt.gd")
 const Roaming=preload("res://runtime/roaming.gd")
 func wolves(dt):
  var roam=live_run and not touring and not field_link
@@ -678,13 +693,14 @@ func wolves(dt):
   elif e.phase==0:
    var goal=player.position if chase else e.home
    if roam and not chase:goal=Roaming.goal(e,sky_clock.time,dt)
+   if roam and chase and not e.boss and not e.get("dev_spawned",false):goal=Hunt.steer(self,e,Hunt.flank(self,e))
    var diff=goal-n.position
    diff.y=0
    if diff.length()>.08:n.look_at(n.position+diff)
-   if chase and d< (9.5 if e.boss else 5.) and e.cd<=0:
+   if chase and d< (9.5 if e.boss else 5.) and e.cd<=0 and (not roam or clear_line(n.position+Vector3.UP,player.position+Vector3.UP)):
     e.phase=1;e.cd=.84;e.dir=delta.normalized();e.hit=false
     ring(player.position+Vector3.UP*.055,2.6 if e.boss else 1.45,Color("ff4217"),.92)
-   elif diff.length()>(2.8 if chase else .09):
+   elif diff.length()>(2.8 if chase and goal==player.position else .09):
     speed=5.1 if chase else 3.
     if roam and not chase and not e.get("returning",false):speed=1.55
     if e.slow_time>0:speed*=.4
@@ -698,7 +714,7 @@ func wolves(dt):
    if e.cd<=0:e.phase=2;e.cd=.48
   elif e.phase==2:
    var step_to=n.position+e.dir*dt*(19 if e.boss else 11)
-   if conduct.cover.blocks(n.position,step_to,1. if e.boss else .58):
+   if conduct.cover.blocks(n.position,step_to,1. if e.boss else .58) or (roam and not Hunt.clear(self,n.position,step_to)):
     e.hit=true
     e.phase=0
     e.cd=.85
@@ -708,7 +724,7 @@ func wolves(dt):
     continue
    if e.dir.dot(delta)>1.93 or not e.hit:n.position=step_to
    n.position.y=.82*sin(clampf(e.cd/.48,0,1)*PI)
-   if d<(3.25 if e.boss else 1.84) and not e.hit and not conduct.cover.blocks(n.position,player.position,0.):
+   if d<(3.25 if e.boss else 1.84) and not e.hit and (not roam or clear_line(n.position+Vector3.UP,player.position+Vector3.UP)) and not conduct.cover.blocks(n.position,player.position,0.):
     e.hit=true
     take_hit(24 if e.boss else 11,e.dir,e)
    if e.cd<=0:
@@ -977,6 +993,8 @@ func record():
   for k in 4:await RenderingServer.frame_post_draw
   get_viewport().get_texture().get_image().save_png(ProjectSettings.globalize_path("res://../Town%d.png"%j))
  get_tree().quit()
+
+
 
 
 
