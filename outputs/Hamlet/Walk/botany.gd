@@ -1,5 +1,8 @@
 extends Node3D
 var rng=RandomNumberGenerator.new()
+const CELL_SIZE=12.0
+var full_batches=[]
+var patches=[]
 func strip(st,p,axis,wide,height,reach,bend,c1,c2,leaf=false):
  var side=Vector3(axis.z,0,-axis.x)
  var last=[]
@@ -79,21 +82,48 @@ func _ready():
   if clump>.6 and rng.randf()<.19:k=2+int(abs(floor(x*.41-z*.11)))%3
   samples[k].append([Vector3(x,-.103,z),sc])
  for k in 5:
-  var batch=MultiMeshInstance3D.new()
-  var mm=MultiMesh.new()
-  mm.transform_format=MultiMesh.TRANSFORM_3D
-  mm.use_custom_data=true
-  mm.mesh=plant(k)
-  mm.instance_count=samples[k].size()
+  var mesh=plant(k)
+  var groups={}
+  var whole=make_batch(mesh,samples[k].size())
+  full_batches.append(whole)
   for j in samples[k].size():
    var a=samples[k][j]
-   mm.set_instance_transform(j,Transform3D(Basis(Vector3.UP,rng.randf()*TAU).scaled(Vector3.ONE*a[1]),a[0]))
-   mm.set_instance_custom_data(j,Color(rng.randf_range(.7,1.18),rng.randf_range(.77,1.13),1))
-  batch.multimesh=mm
-  batch.layers=2
-  batch.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-  add_child(batch)
+   var pose=Transform3D(Basis(Vector3.UP,rng.randf()*TAU).scaled(Vector3.ONE*a[1]),a[0])
+   var tint=Color(rng.randf_range(.7,1.18),rng.randf_range(.77,1.13),1)
+   whole.multimesh.set_instance_transform(j,pose)
+   whole.multimesh.set_instance_custom_data(j,tint)
+   var cell=Vector2i(floori(a[0].x/CELL_SIZE),floori(a[0].z/CELL_SIZE))
+   if not groups.has(cell):groups[cell]=[]
+   groups[cell].append([pose,tint])
+  # Group by location, not source order (which alternates banks and ends in the east garden).
+  for plants in groups.values():
+   var patch=make_batch(mesh,plants.size())
+   patch.hide()
+   for j in plants.size():
+    patch.multimesh.set_instance_transform(j,plants[j][0])
+    patch.multimesh.set_instance_custom_data(j,plants[j][1])
+   patches.append(patch)
 
+func make_batch(mesh,count):
+ var batch=MultiMeshInstance3D.new()
+ var mm=MultiMesh.new()
+ mm.transform_format=MultiMesh.TRANSFORM_3D
+ mm.use_custom_data=true
+ mm.mesh=mesh
+ mm.instance_count=count
+ batch.multimesh=mm
+ batch.layers=2
+ batch.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+ add_child(batch)
+ return batch
 
-
-
+func apply_quality(level):
+ # In original quality use just the five full batches, without a distance cutoff.
+ var cutoff=[18.,34.,0.][level]
+ for batch in full_batches:
+  batch.visible=level==2
+  batch.multimesh.mesh.surface_get_material(0).set_shader_parameter("fade_end",cutoff)
+ for patch in patches:
+  patch.visible=level!=2
+  # The engine tests distance to the patch center, while the shader fades individual plants.
+  patch.visibility_range_end=cutoff+CELL_SIZE*.75+1.

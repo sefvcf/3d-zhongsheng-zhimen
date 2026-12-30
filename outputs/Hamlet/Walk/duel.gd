@@ -5,6 +5,8 @@ var districts=[]
 var sun:DirectionalLight3D
 
 func apply_quality(level):
+ prairie.set_prop_range([650.,1100.,0.][level])
+ sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS if level==2 else DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
  sun.shadow_enabled=level>0
  sun.directional_shadow_max_distance=148. if level==2 else 55.
  for city in districts:

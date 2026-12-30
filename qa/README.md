@@ -72,6 +72,9 @@ try {
   # 真实内存资源检查；这里不加载大型图形场景。
   & $Godot --headless --script (Join-Path $QA 'scripts/CoreTest.gd')
   if ($LASTEXITCODE -ne 0) { throw 'CoreTest 失败' }
+  # 在独立进程对比青岚溪谷桥上三档画质。仅改动隔离副本的设置。
+  & $Godot --resolution 1280x720 --disable-vsync --script (Join-Path $QA 'scripts/VillageQuality.gd')
+  if ($LASTEXITCODE -ne 0) { throw 'VillageQuality 失败' }
   # 独占图形窗口，实际加载 March，不加 -- 或任何游戏参数。
   & $Godot --resolution 960x540 --disable-vsync --script (Join-Path $QA 'scripts/WorldTest.gd')
   if ($LASTEXITCODE -ne 0) { throw 'WorldTest 失败' }

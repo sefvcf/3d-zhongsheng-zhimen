@@ -2,6 +2,7 @@ shader_type spatial;
 uniform bool dusk=false;
 render_mode cull_disabled;
 uniform sampler2D reflection:filter_linear;
+uniform bool live_reflection=true;
 varying vec3 p;
 float hash(vec3 a){a=fract(a*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
 float noise(vec3 a){
@@ -19,7 +20,10 @@ void fragment(){
  float dist=length(CAMERA_POSITION_WORLD-p);
  float fine=1.-smoothstep(34.,126.,dist);
  vec2 offset=vec2(b*.008,a*.025)*(.34+.66*fine);
- vec3 refl=texture(reflection,clamp(vec2(SCREEN_UV.x,1.-SCREEN_UV.y)+offset,.001,.999)).rgb;
+ vec3 refl=dusk?vec3(.035,.055,.11):mix(vec3(.16,.34,.26),vec3(.49,.72,.96),.60+.28*bend+.12*a);
+ if(live_reflection){
+  refl=texture(reflection,clamp(vec2(SCREEN_UV.x,1.-SCREEN_UV.y)+offset,.001,.999)).rgb;
+ }
  float fres=pow(1.-abs(dot(NORMAL,VIEW)),3.);
  float depth=abs(p.z-51.)+bend*5.;
  float shallow=smoothstep(17.,37.,depth);

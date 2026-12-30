@@ -1791,6 +1791,12 @@ func joined_crown(layers):
  var result=ArrayMesh.new()
  result.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,merged,[],lods)
  return result
+# Cull the decorative tree and rock batches without clipping the terrain or skyline.
+var atlas_batches:Array[MultiMeshInstance3D]=[]
+func set_prop_range(distance:float):
+ for batch in atlas_batches:
+  batch.visibility_range_end=distance
+
 func atlas_props():
  atlas_far_crown.shader=preload("res://grove_atlas_far.gdshader")
  var items=preload("res://AtlasItems.res").get_data().to_float32_array()
@@ -1914,5 +1920,6 @@ func atlas_props():
     node.lod_bias=GROVE_FAR_LOD
     node.extra_cull_margin=.25
    else:node.material_override=mat
+   atlas_batches.append(node)
    add_child(node)
 

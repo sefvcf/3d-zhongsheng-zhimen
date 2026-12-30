@@ -6,6 +6,8 @@
 
 > 当前提供的“正式版”是 **2026-12-23 已打包、已校验的 Windows 发行快照**。项目仍在开发；并不意味着完整剧情、商业发布、所有技能、联网或多人服务已经完成。
 
+**核显或低帧率设备**可以试用 [Windows x64 性能测试版（单文件 EXE）](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/tag/performance-v2-20261230)。进入游戏后按 **Esc → 游戏设置 → 画质 → 流畅**。3D 分辨率选「自动」时，流畅、均衡、原画分别使用窗口宽高的 75%、85%、100%。画面偏糊可单独调高，仍卡顿可调到 67% 或 50%。设置自动保存在本机，不影响界面分辨率。
+
 ## 1. 正式版直接下载（先玩游戏）
 
 ### [下载 Windows x64 完整正式版 EXE](https://github.com/sefvcf/3d-zhongsheng-zhimen/releases/download/snapshot-2026-12-23/Zhongsheng-Zhimen-Windows-x64.exe)

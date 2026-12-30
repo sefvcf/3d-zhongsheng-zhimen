@@ -1,7 +1,7 @@
 extends CanvasLayer
 const D=preload("res://ui/lingli_data.gd")
 const FILE="user://qinglan_options.cfg"
-const DEFAULTS={"volume":100,"sense":100,"invert":false,"shake":true,"full":false,"sync":true,"cap":0,"quality":2}
+const DEFAULTS={"volume":100,"sense":100,"invert":false,"shake":true,"full":false,"sync":true,"cap":0,"quality":2,"resolution":0}
 const INK=Color("203e37")
 const JADE=Color("29564c")
 const GOLD=Color("edce8b")
@@ -9,6 +9,9 @@ const MILK=Color("f6f3e4")
 const DIM=Color("607468")
 const LINE=Color("cdd4be")
 const CAPS=[0,30,60,90,120,144,165,240]
+const RESOLUTIONS=[0,50,67,75,85,100]
+const PRESET_RESOLUTION=[75,85,100]
+var applied_quality=-1
 var prefs=DEFAULTS.duplicate()
 var g
 var field=false
@@ -61,6 +64,7 @@ func setup(host,world,network=false):
  prefs.sense=clampi(prefs.sense,25,250)
  prefs.volume=clampi(prefs.volume,0,100)
  if not prefs.cap in CAPS:prefs.cap=0
+ if prefs.resolution not in RESOLUTIONS:prefs.resolution=0
  apply_settings()
  add_child(veil)
  veil.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -96,9 +100,12 @@ func layout():
 
 func apply_settings():
  var view=get_viewport()
- view.scaling_3d_scale=[0.5,0.75,1.0][prefs.quality]
- view.msaa_3d=[Viewport.MSAA_DISABLED,Viewport.MSAA_DISABLED,Viewport.MSAA_4X][prefs.quality]
- g.apply_quality(prefs.quality)
+ view.scaling_3d_scale=(prefs.resolution if prefs.resolution else PRESET_RESOLUTION[prefs.quality])*.01
+ if applied_quality!=prefs.quality:
+  applied_quality=prefs.quality
+  view.mesh_lod_threshold=([5.,3.,1.] if field else [4.,2.,1.])[prefs.quality]
+  view.msaa_3d=Viewport.MSAA_4X if prefs.quality==2 else Viewport.MSAA_DISABLED
+  g.apply_quality(prefs.quality)
  AudioServer.set_bus_volume_db(0,linear_to_db(maxf(.0001,prefs.volume*.01)))
  AudioServer.set_bus_mute(0,prefs.volume==0)
  Engine.max_fps=prefs.cap
@@ -145,11 +152,22 @@ func _process(_dt):
  refresh-=dt
  if refresh>0:return
  refresh=.25
+ # Use the same post-resume frame window for FPS, average time and P95.
  var times=frames.duplicate()
  times.sort()
+ var total_ms=0.
+ for ms in times:total_ms+=ms
+ var mean_ms=total_ms/times.size()
  var body=g.player if field else g.p
  var p=body.position
- monitor.text="%d FPS    %.1f ms    P95 %.1f ms\nXYZ   %.1f   %.1f   %.1f\n速度 %.1f m/s   %s   ×%.2f\n绘制调用 %d    三角图元 %d"%[Engine.get_frames_per_second(),dt*1000,times[int((times.size()-1)*.95)],p.x,p.y,p.z,body.velocity.length(),"地面" if body.is_on_floor() else "空中",Engine.time_scale,Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME)]
+ var view=get_viewport()
+ var main_primitives=view.get_render_info(Viewport.RENDER_INFO_TYPE_VISIBLE,Viewport.RENDER_INFO_PRIMITIVES_IN_FRAME)
+ monitor.text="%d FPS    %.1f ms    P95 %.1f ms\nXYZ   %.1f   %.1f   %.1f\n速度 %.1f m/s   %s   ×%.2f\n绘制调用 %d    总图元 %d\n主视图图元 %d    3D %d%%"%[
+  roundi(1000./maxf(mean_ms,.001)),mean_ms,times[ceili(times.size()*.95)-1],
+  p.x,p.y,p.z,body.velocity.length(),"地面" if body.is_on_floor() else "空中",Engine.time_scale,
+  Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),
+  Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),
+  main_primitives,roundi(view.scaling_3d_scale*100)]
 
 func _input(e):
  if opened and e is InputEventKey and e.pressed and not e.echo and e.keycode==KEY_ESCAPE:
@@ -208,6 +226,7 @@ func resume():
  get_tree().paused=old_pause
  Input.mouse_mode=previous_mouse
  frames.clear()
+ refresh=0.
 
 func back():
  if page==0:resume()
@@ -217,6 +236,7 @@ func toggle_stats():
  metrics=not metrics
  monitor.visible=metrics and not opened
  frames.clear()
+ refresh=0.
 
 func toggle_slow():
  slow=not slow
@@ -353,7 +373,7 @@ func change(key,value):
  write_delay=.3
 
 func settings():
- feedback.text="即时生效，自动保存在本机。"
+ feedback.text="设置自动保存。3D 分辨率选「自动」时随画质调整，也可单独指定。"
  for i in 2:
   var key=["volume","sense"][i]
   var y=113+i*53
@@ -374,18 +394,26 @@ func settings():
   text(["反转镜头纵轴","受击与剑击镜头震动","全屏模式","垂直同步"][i],310,y,410,36)
   var b=btn("开启" if prefs[key] else "关闭",792,y,128,36,func():change(key,not prefs[key]);show_page(1),prefs[key])
   if key=="shake" and not field:b.tooltip_text="影响野外第三人称镜头"
- text("帧率上限",310,411,250,38)
- var opt=OptionButton.new()
- D.apply_button_style(opt,JADE,Color("38695d"),INK,JADE,MILK,7,0,1,12,4)
- D.style_button_font(opt,16,500)
- for n in CAPS:opt.add_item("不限" if n==0 else str(n)+" FPS")
- opt.select(CAPS.find(prefs.cap))
- opt.item_selected.connect(func(i):change("cap",CAPS[i]))
- item(opt,741,411,179,38)
+ text("3D 分辨率",310,411,100,38)
+ var resolution=video_option("resolution",RESOLUTIONS,417)
+ resolution.tooltip_text="只影响 3D 画面，数值越高清晰度越高。选择自动可跟随画质切换。"
+ text("帧率上限",635,411,105,38)
+ video_option("cap",CAPS,741)
  text("画质",310,471,75,37)
  for i in 3:
   btn(["流畅","均衡","原画"][i],400+i*113,471,105,37,func():change("quality",i);show_page(1),prefs.quality==i)
  btn("恢复默认",790,471,130,37,func():prefs=DEFAULTS.duplicate();apply_settings();save();show_page(1))
+
+func video_option(key,values,x):
+ var opt=OptionButton.new()
+ D.apply_button_style(opt,JADE,Color("38695d"),INK,JADE,MILK,7,0,1,12,4)
+ D.style_button_font(opt,16,500)
+ for n in values:
+  if key=="cap":opt.add_item("不限" if n==0 else str(n)+" FPS")
+  else:opt.add_item("自动 ("+str(PRESET_RESOLUTION[prefs.quality])+"%)" if n==0 else str(n)+"%")
+ opt.select(values.find(prefs[key]))
+ opt.item_selected.connect(func(i):change(key,values[i]))
+ return item(opt,x,411,179,38)
 
 func guide():
  var w=610./keys.size()

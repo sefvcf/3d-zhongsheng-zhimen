@@ -34,20 +34,36 @@ func wall(a):
  col.shape.size=Vector3(a[3],a[4],a[5])
 var mirror=SubViewport.new()
 var eye=Camera3D.new()
+var river_material=ShaderMaterial.new()
+var bank_plants=preload("res://botany.gd").new()
+var willows=[]
+var backdrop=[]
+var wildflowers:MeshInstance3D
+var cull_meadow=false
+var full_canopy:Mesh
+var light_canopy:Mesh
 var homes=[]
 var lamps=[]
 var last_name=""
 func _process(_dt):
  if cam.is_inside_tree():
   update_reflection()
+  if cull_meadow:update_meadow()
   last_name=""
   for a in lamps:
    a.visible=a.position.distance_squared_to(cam.global_position)<74
   for m in homes:
    if abs(p.position.x-m[1])<m[4] and abs(p.position.z-m[2])<m[5]:
     last_name=house_name(m)+"   ·   "+str(int((p.position.y+1.4)/3.13)+1)+" 楼"
+func update_meadow():
+ # The gate meadow starts beyond Z=-23. Its merged bounds also include submerged flowers.
+ # Skip the 760k-triangle patch from the bridge and opposite bank in reduced presets.
+ var z=cam.global_position.z
+ if not cull_meadow or z<22.:wildflowers.show()
+ elif z>26.:wildflowers.hide()
+
 func update_reflection():
- if not cam.is_inside_tree():return
+ if not cam.is_inside_tree() or mirror.render_target_update_mode==SubViewport.UPDATE_DISABLED:return
  eye.fov=cam.fov
  var pos=cam.global_position
  pos.y=-9.36-pos.y
@@ -88,6 +104,9 @@ func _ready():
   if obj.name in ["Karst","Horizon"]:obj.scale.y=.67
   if obj.name=="Rice" or obj.name=="Falls":obj.scale.y=.67
   if obj.name in ["Blades","Falls"]:obj.hide()
+  if obj.name=="Wildflowers":wildflowers=obj
+  if obj.name in ["Wildflowers","Prairie","Horizon","Woods","Bamboo","Karst","Meadows","Rice"]:
+   backdrop.append(obj)
   if obj.name=="Quays":material.set_shader_parameter("zone",7)
   if obj.name in ["Woods","Overlook","Bamboo","Meadows","Pass","Rice"]:material.set_shader_parameter("zone",["Woods","Overlook","Bamboo","Meadows","Pass","Rice"].find(str(obj.name))+1)
   if obj.name in ["Blades","Bamboo","Woods"]:obj.layers=2
@@ -148,11 +167,10 @@ func _ready():
   if obj.name.begins_with("Grove") or obj.name.begins_with("Riverside") or obj.name.begins_with("Basin") or obj.name.begins_with("Peaks"):obj.visible=false
   elif obj.name=="River":
    obj.layers=2
-   var mat=ShaderMaterial.new()
-   mat.shader=load("res://water.gdshader")
-   evening.track(mat)
-   mat.set_shader_parameter("reflection",mirror.get_texture())
-   obj.material_override=mat
+   river_material.shader=load("res://water.gdshader")
+   evening.track(river_material)
+   river_material.set_shader_parameter("reflection",mirror.get_texture())
+   obj.material_override=river_material
   else:
    for j in obj.mesh.get_surface_count():
     var sh=ShaderMaterial.new()
@@ -255,7 +273,7 @@ func _ready():
    sprout.position=foot
    sprout.rotation.y=angle
    sprout.scale=Vector3.ONE*(1.28+.67*cos(i*.85))
- add_child(preload("res://botany.gd").new())
+ add_child(bank_plants)
  for a in JSON.parse_string(FileAccess.get_file_as_string("res://walls.json")):wall(a)
  for bank in [0,102]:
   var sign_dir=1 if bank==0 else -1
@@ -346,6 +364,14 @@ func _ready():
   inst.position=Vector3(x,-.34,z)
   inst.rotation.y=randf()*TAU
   inst.scale=Vector3.ONE*randf_range(.93,1.85)
+ # Both willow assets share the same branch layout and five leaf materials.
+ for item in get_children():
+  if item.scene_file_path=="res://tree.glb":
+   var crown=item.get_node("Arched willow leaves")
+   willows.append(crown)
+   full_canopy=crown.mesh
+  elif item.scene_file_path=="res://sapling.glb" and not light_canopy:
+   light_canopy=item.get_node("Arched willow leaves").mesh
  var sun=DirectionalLight3D.new()
  add_child(sun)
  sun.rotation_degrees=Vector3(-46,-54,0)
@@ -632,6 +658,18 @@ func _ready():
    ui.modulate.a=0.
    wild.info.modulate.a=0.
 func apply_quality(level):
+ # A live reflection draws the valley again, including its shadow passes.
+ mirror.render_target_update_mode=SubViewport.UPDATE_ALWAYS if level==2 else SubViewport.UPDATE_DISABLED
+ river_material.set_shader_parameter("live_reflection",level==2)
+ if level==2:update_reflection()
+ for crown in willows:
+  crown.mesh=full_canopy if level==2 else light_canopy
+ for part in backdrop:
+  part.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_ON if level==2 else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+ cull_meadow=level!=2
+ update_meadow()
+ evening.keylight.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS if level==2 else DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
+ bank_plants.apply_quality(level)
  evening.keylight.shadow_enabled=level>0
  evening.keylight.directional_shadow_max_distance=195. if level==2 else 55.
  evening.env.ssao_enabled=level==2
