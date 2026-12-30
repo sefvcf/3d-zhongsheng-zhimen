@@ -631,6 +631,13 @@ func _ready():
     devbench.setup(self,false)
    ui.modulate.a=0.
    wild.info.modulate.a=0.
+func apply_quality(level):
+ evening.keylight.shadow_enabled=level>0
+ evening.keylight.directional_shadow_max_distance=195. if level==2 else 55.
+ evening.env.ssao_enabled=level==2
+ evening.allow_glow=level>0
+ evening.env.glow_enabled=evening.dusk and evening.allow_glow
+
 var vista=false
 func _input(ev):
  if pause_ui.is_inside_tree() and pause_ui.handle(ev):return

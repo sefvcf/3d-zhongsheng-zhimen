@@ -1,7 +1,7 @@
 extends CanvasLayer
 const D=preload("res://ui/lingli_data.gd")
 const FILE="user://qinglan_options.cfg"
-const DEFAULTS={"volume":100,"sense":100,"invert":false,"shake":true,"full":false,"sync":true,"cap":0}
+const DEFAULTS={"volume":100,"sense":100,"invert":false,"shake":true,"full":false,"sync":true,"cap":0,"quality":2}
 const INK=Color("203e37")
 const JADE=Color("29564c")
 const GOLD=Color("edce8b")
@@ -57,6 +57,7 @@ func setup(host,world,network=false):
   for key in prefs:
    var val=cfg.get_value("play",key,prefs[key])
    if typeof(val)==typeof(prefs[key]):prefs[key]=val
+ if prefs.quality<0 or prefs.quality>2:prefs.quality=DEFAULTS.quality
  prefs.sense=clampi(prefs.sense,25,250)
  prefs.volume=clampi(prefs.volume,0,100)
  if not prefs.cap in CAPS:prefs.cap=0
@@ -94,6 +95,10 @@ func layout():
  notice.position=Vector2(size.x*.5-150,size.y-84)
 
 func apply_settings():
+ var view=get_viewport()
+ view.scaling_3d_scale=[0.5,0.75,1.0][prefs.quality]
+ view.msaa_3d=[Viewport.MSAA_DISABLED,Viewport.MSAA_DISABLED,Viewport.MSAA_4X][prefs.quality]
+ g.apply_quality(prefs.quality)
  AudioServer.set_bus_volume_db(0,linear_to_db(maxf(.0001,prefs.volume*.01)))
  AudioServer.set_bus_mute(0,prefs.volume==0)
  Engine.max_fps=prefs.cap
@@ -377,6 +382,9 @@ func settings():
  opt.select(CAPS.find(prefs.cap))
  opt.item_selected.connect(func(i):change("cap",CAPS[i]))
  item(opt,741,411,179,38)
+ text("画质",310,471,75,37)
+ for i in 3:
+  btn(["流畅","均衡","原画"][i],400+i*113,471,105,37,func():change("quality",i);show_page(1),prefs.quality==i)
  btn("恢复默认",790,471,130,37,func():prefs=DEFAULTS.duplicate();apply_settings();save();show_page(1))
 
 func guide():

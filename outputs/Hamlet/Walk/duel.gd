@@ -2,6 +2,18 @@ extends Node3D
 var devbench=preload("res://runtime/dev_bench.gd").new()
 var pause_ui=preload("res://runtime/pause_menu.gd").new()
 var districts=[]
+var sun:DirectionalLight3D
+
+func apply_quality(level):
+ sun.shadow_enabled=level>0
+ sun.directional_shadow_max_distance=148. if level==2 else 55.
+ for city in districts:
+  for lamp in city.lum:lamp.shadow_enabled=level==2
+ camera.environment.glow_enabled=level>0
+ if level<2:
+  camera.environment.ssao_enabled=false
+  camera.environment.volumetric_fog_enabled=false
+
 var prairie=preload("res://commons.gd").new()
 var survey_input=Vector3.ZERO
 var touring=false
@@ -270,7 +282,7 @@ func _ready():
  camera.fov=55
  add_child(prairie)
  prairie.build()
- var sun=DirectionalLight3D.new()
+ sun=DirectionalLight3D.new()
  add_child(sun)
  sun.rotation_degrees=Vector3(-39,-128,0)
  sun.shadow_enabled=true
@@ -876,8 +888,9 @@ func _physics_process(dt):
   offset.y+=.46*w
  canopy=move_toward(canopy,shade,dt*2.)
  var env=camera.environment
- if env.ssao_enabled!=in_street:env.ssao_enabled=in_street
- env.volumetric_fog_enabled=canopy>.001
+ var detailed=pause_ui.prefs.quality==2
+ env.ssao_enabled=detailed and in_street
+ env.volumetric_fog_enabled=detailed and canopy>.001
  env.volumetric_fog_density=.008*canopy
  env.volumetric_fog_length=52.
  # On an exposed downhill slope the longer illuminated path washes out the trail.

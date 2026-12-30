@@ -1,5 +1,6 @@
 extends Node
 var dusk=false
+var allow_glow=true
 var keylight
 var env
 var shaders=[]
@@ -49,7 +50,7 @@ func change(enabled):
  env.ambient_light_color=Color("8cadf4" if dusk else "ffecd4")
  env.ambient_light_energy=.23 if dusk else .35
  env.adjustment_saturation=1.07 if dusk else 1.18
- env.glow_enabled=dusk
+ env.glow_enabled=dusk and allow_glow
  env.glow_intensity=.53
  env.glow_bloom=.024
  for mat in shaders:mat.set_shader_parameter("dusk",enabled)
