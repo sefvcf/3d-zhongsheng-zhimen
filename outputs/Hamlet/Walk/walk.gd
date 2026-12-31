@@ -85,6 +85,31 @@ func dress_bank_trees():
      m.set_shader_parameter("base",src.albedo_color)
      mats[src]=m
     piece.set_surface_override_material(j,mats[src])
+# Join the unfinished Dwellings rails to the offset first EastLane post.
+func join_quay(section):
+ var start=Vector3(39.60,0,13.92)
+ var end=Vector3(42.37,0,13.79)
+ var span=end-start
+ var stone
+ var wood
+ for j in section.mesh.get_surface_count():
+  match section.mesh.surface_get_material(j).resource_name:
+   "706d64":stone=section.get_surface_override_material(j)
+   "693926":wood=section.get_surface_override_material(j)
+ quay_piece(section,start+Vector3.UP*.51,Vector3(.24,1.02,.24),0.,stone)
+ for height in [.4195,.88]:
+  quay_piece(section,(start+end)*.5+Vector3.UP*height,Vector3(span.length(),.119,.114),atan2(-span.z,span.x),wood)
+
+func quay_piece(section,center,size_3d,yaw_angle,material):
+ var piece=MeshInstance3D.new()
+ var box=BoxMesh.new()
+ box.size=size_3d
+ box.material=material
+ piece.mesh=box
+ piece.position=center
+ piece.rotation.y=yaw_angle
+ section.add_child(piece)
+
 func _ready():
  dress_bank_trees.call_deferred()
  add_child(evening)
@@ -197,6 +222,7 @@ func _ready():
     shader.set_shader_parameter("room",Vector4(row[1],row[2],row[4],row[5]))
     shader.set_shader_parameter("seed_id",float(row[0]))
    section.set_surface_override_material(j,shader)
+  if section.name=="Stone quay and stalls":join_quay(section)
  wall([65.47,-.046,7.44,5.942,.22,5.92,0])
  for side in [-1,1]:
   wall([65.55,1,7.44+side*2.28,5.34,2.,.69,0])
